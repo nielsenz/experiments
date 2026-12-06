@@ -1,0 +1,50 @@
+{
+  "set_dir": "/home/user/experiments/pokemon-cards/data/sv-scarlet-violet-151",
+  "sealed_only": true,
+  "days": [
+    "2024-02-08",
+    "2026-12-05"
+  ],
+  "n_days": 1032,
+  "n_cards": 35,
+  "eligible_card_days": 26209,
+  "eligible_cards": 33,
+  "share_of_card_days_with_gap_ge_30pct": 0.022435041397993054,
+  "signals": {
+    "n": 78,
+    "win_rate": 0.44871794871794873,
+    "median_roi": -0.08142284747852896,
+    "mean_roi": 0.07713575166099886,
+    "signals_total": 80,
+    "cards_with_signal": 18,
+    "next_day_low_still_there": 0.625
+  },
+  "baseline_buy_at_market_every_day": {
+    "n": 25274,
+    "win_rate": 0.005104059507794571,
+    "median_roi": -0.23096870579111084,
+    "mean_roi": -0.26442139010374544
+  },
+  "baseline_buy_low_every_day": {
+    "n": 25285,
+    "win_rate": 0.018588095708918333,
+    "median_roi": -0.2872239909113583,
+    "mean_roi": -0.29921240498791607
+  },
+  "params": {
+    "half_life": 7,
+    "min_fair": 20.0,
+    "priced": "20/30",
+    "signal_gap": 0.3,
+    "cooldown_days": 14,
+    "sales_tax": 0.08375,
+    "ship_in": 3.0,
+    "ebay_fee": 0.1325,
+    "ebay_fixed": 0.4,
+    "ship_out": 5.0,
+    "resale_window": [
+      7,
+      30
+    ]
+  }
+}

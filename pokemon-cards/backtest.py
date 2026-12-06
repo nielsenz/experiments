@@ -3,6 +3,7 @@ profit after tax, fees and shipping?
 
     python backtest.py                               # data/sv-scarlet-violet-151
     python backtest.py --set-dir data/<set-slug> --out results/<set-slug>
+    python backtest.py --sealed-only                 # sealed products only
 
 Uses the daily snapshots from fetch_tcgcsv.py. Reads local files only.
 """
@@ -92,14 +93,22 @@ def stats(r):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--set-dir", default=str(HERE / "data" / "sv-scarlet-violet-151"))
-    ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>)")
+    ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>[-sealed])")
+    ap.add_argument("--sealed-only", action="store_true",
+                    help="only sealed products (those TCGplayer lists with no rarity)")
     args = ap.parse_args()
-    out = Path(args.out or HERE / "results" / Path(args.set_dir).name)
+    suffix = "-sealed" if args.sealed_only else ""
+    out = Path(args.out or HERE / "results" / (Path(args.set_dir).name + suffix))
     out.mkdir(parents=True, exist_ok=True)
 
     market, low, products = load(args.set_dir)
     rarity = pd.Series({k: (products.get(int(k.split("|")[0]), {}).get("rarity") or "Unknown")
                         for k in market.columns})
+    if args.sealed_only:
+        # Sealed products are the ones with no rarity. They form one index group
+        # of their own either way, so their fair values match the full run.
+        keep = rarity.index[rarity == "Unknown"]
+        market, low, rarity = market[keep], low[keep], rarity[keep]
 
     log_m = np.log(market)
     index = group_index(log_m, rarity)
@@ -138,17 +147,22 @@ def main():
         signals.insert(3, "rarity", signals["key"].map(rarity))
         signals["day"] = signals["day"].dt.date
 
+    sig_bucket = (signals["bucket"] if len(signals) else pd.Series(dtype=object)).astype(str)
     by_gap = []
     for label, g in long.groupby("bucket", observed=False):
         s = stats(g["roi"])
+        sg = stats(signals.loc[sig_bucket == label, "roi"]) if len(signals) else stats(pd.Series(dtype=float))
         by_gap.append({"gap": label, "card_days": int(len(g)), "with_outcome": s["n"],
                        "win_rate": s["win_rate"], "median_roi": s["median_roi"], "mean_roi": s["mean_roi"],
                        "next_day_low_still_there": float(g["next_day_low_still_there"].mean())
-                       if g["next_day_low_still_there"].notna().any() else None})
+                       if g["next_day_low_still_there"].notna().any() else None,
+                       "signal_trades": sg["n"], "signal_win_rate": sg["win_rate"],
+                       "signal_median_roi": sg["median_roi"]})
     by_gap = pd.DataFrame(by_gap)
 
     summary = {
         "set_dir": str(args.set_dir),
+        "sealed_only": bool(args.sealed_only),
         "days": [str(market.index.min().date()), str(market.index.max().date())],
         "n_days": int(len(market)),
         "n_cards": int(market.shape[1]),

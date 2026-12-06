@@ -1,5 +1,6 @@
 {
   "set_dir": "/home/user/experiments/pokemon-cards/data/sv-scarlet-violet-151",
+  "sealed_only": false,
   "days": [
     "2024-02-08",
     "2026-12-05"

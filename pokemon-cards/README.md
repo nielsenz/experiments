@@ -14,6 +14,7 @@ It does not sign in, bid or buy anywhere.
 pip install -r requirements.txt        # 7-Zip on PATH (7z/7zz) makes extraction ~4x faster
 python fetch_tcgcsv.py                 # downloads data/ (about 3 GB of archives for 151)
 python backtest.py                     # writes results/sv-scarlet-violet-151/
+python backtest.py --sealed-only       # sealed products only, results/sv-scarlet-violet-151-sealed/
 ```
 
 `fetch_tcgcsv.py --group <id>` or `--name "<set name>"` picks another set, and
@@ -92,9 +93,51 @@ trade breaks even:
 A gap that big is rare: 2.6% of eligible card-days were 30% or more under fair value,
 and only 1.3% were 40% or more. Most of the 40%+ wins come from a handful of sealed
 products. Blooming Waters Premium Collection and the 151 Binder Collection account for
-26 of the 72 signals at 40%+. Sealed products won 79% of their 40%+ signals; single
-cards won 45%, with a median ROI of about 0%. A single card listed at half of fair
+26 of the 72 signals at 40%+. Sealed products won 83% of their 40%+ signals; single
+cards won 47%, with a median ROI of about 0%. A single card listed at half of fair
 value is usually a played copy (see Caveats).
+
+### Sealed products only
+
+`python backtest.py --sealed-only` keeps only the products TCGplayer lists with no
+rarity. For 151 those are 34 sealed products: booster products, tins, collections and
+cases. Their fair values are the same as in the full run, because sealed products
+already form their own index group. Output is in `results/sv-scarlet-violet-151-sealed/`.
+
+33 sealed products were eligible, over 26,209 card-days. 2.2% of those card-days were
+30% or more under fair value.
+
+| | trades | win rate | median ROI |
+|---|---:|---:|---:|
+| All sealed signals (≥30% under) | 78 | 45% | −8% |
+| 30–40% under | 42 | 12% | −20% |
+| 40–50% under | 24 | 75% | +32% |
+| 50%+ under | 12 | 100% | +34% |
+| Baseline: buy the low every eligible day | 25,285 | 1.9% | −29% |
+| Baseline: buy at market every eligible day | 25,274 | 0.5% | −23% |
+
+Two products account for 24 of the 36 trades at 40%+ under, and all 24 won:
+
+- **Blooming Waters Premium Collection: 13 trades, 13 wins, median +40%.** The low
+  price was exactly $181.98 every day from April to December 2026, while the market
+  price stayed between $315 and $376. That is one listing that nobody bought for eight
+  months, even though it sat 42–52% under market. That points to a listing you couldn't
+  actually buy at that price, or one that wasn't for the product as described. It
+  doesn't look like a bargain that kept coming back.
+- **151 Binder Collection: 11 trades, 11 wins, median +22%.** The low sat around $19–23
+  against a market price of $38–45 from March to August 2024, then closed in as prices
+  rose. That is again persistent rather than fleeting, so treat it with the same
+  suspicion.
+
+The other 12 trades at 40%+ under won 6 times, with a median ROI of −5%. At 40–50%
+under, 1 of 7 won (median −20%). At 50%+ under, all 5 won, but each is a single trade
+in a different product. One is a Sam's Club bundle listed at $40 against a $220 fair
+value, which returned +310% and looks like a mislisting.
+
+**In short:** the sealed-product "edge" comes almost entirely from two products whose
+cheap listings stayed up for months. A real bargain would have sold, so those listings
+probably couldn't be bought at that price. Without them, sealed products look like
+singles: profitable only by luck at a gap of 40% or more.
 
 ## Caveats
 
