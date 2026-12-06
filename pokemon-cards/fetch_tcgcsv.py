@@ -35,10 +35,26 @@ session = requests.Session()
 session.headers["User-Agent"] = USER_AGENT
 
 
-def get_json(url):
-    r = session.get(url, timeout=60)
+def polite_get(url, tries=8):
+    """GET with the base pause; on 429/5xx wait (Retry-After, else 30s doubling) and retry."""
+    wait = 30
+    for attempt in range(tries):
+        r = session.get(url, timeout=300)
+        time.sleep(PAUSE)
+        if r.status_code != 429 and r.status_code < 500:
+            return r
+        retry_after = r.headers.get("Retry-After", "")
+        delay = int(retry_after) if retry_after.isdigit() else wait
+        print(f"  {r.status_code} on {url.rsplit('/', 1)[-1]}, waiting {delay}s", flush=True)
+        time.sleep(delay)
+        wait = min(wait * 2, 900)
     r.raise_for_status()
-    time.sleep(PAUSE)
+    return r
+
+
+def get_json(url):
+    r = polite_get(url)
+    r.raise_for_status()
     return r.json()
 
 
@@ -78,8 +94,7 @@ def download_archive(day):
     path = arch_dir / f"prices-{day}.ppmd.7z"
     if path.exists():
         return path, False
-    r = session.get(f"{BASE}/archive/tcgplayer/prices-{day}.ppmd.7z", timeout=300)
-    time.sleep(PAUSE)
+    r = polite_get(f"{BASE}/archive/tcgplayer/prices-{day}.ppmd.7z")
     if r.status_code == 404:
         return None, True
     r.raise_for_status()
