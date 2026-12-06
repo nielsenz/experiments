@@ -15,6 +15,7 @@ pip install -r requirements.txt        # 7-Zip on PATH (7z/7zz) makes extraction
 python fetch_tcgcsv.py                 # downloads data/ (about 3 GB of archives for 151)
 python backtest.py                     # writes results/sv-scarlet-violet-151/
 python backtest.py --sealed-only       # sealed products only, results/sv-scarlet-violet-151-sealed/
+python backtest.py --max-stuck-days 14 # drop lows stuck at one value >14 days (combine with --sealed-only)
 ```
 
 `fetch_tcgcsv.py --group <id>` or `--name "<set name>"` picks another set, and
@@ -138,6 +139,58 @@ value, which returned +310% and looks like a mislisting.
 cheap listings stayed up for months. A real bargain would have sold, so those listings
 probably couldn't be bought at that price. Without them, sealed products look like
 singles: profitable only by luck at a gap of 40% or more.
+
+### Stuck listings filtered out
+
+A low price that sits at exactly the same value for weeks, while the card is supposedly
+30–50% under fair value, probably isn't buyable. A real bargain would sell. Blooming
+Waters at $181.98 from April to December 2026 is the clearest case.
+
+`--max-stuck-days N` drops every eligible card-day whose low price had been exactly
+unchanged for more than N days. Up to 3 missing snapshot days in a row don't reset the
+count. Signals are then picked from what's left, so the 14-day cooldown isn't used up
+by a stuck day. Each signal row now records `low_unchanged_days`. Most signals (181 of
+244) came on a day the low had just changed. Every Blooming Waters signal came after its
+low had been stuck for 21 to 217 days.
+
+Results with N = 14 (`results/sv-scarlet-violet-151-unstuck14/` and `-sealed-unstuck14/`):
+
+| | gap | trades | win rate | median ROI | unfiltered |
+|---|---|---:|---:|---:|---|
+| All products | 40–50% | 30 | 47% | −8% | 42 trades, 62%, +19% |
+| All products | 50%+ | 25 | 72% | +18% | 30 trades, 70%, +18% |
+| Sealed only | 40–50% | 13 | 46% | −11% | 24 trades, 75%, +32% |
+| Sealed only | 50%+ | 10 | 100% | +28% | 12 trades, 100%, +34% |
+
+The cutoff barely matters. With N = 7, 40–50% gaps win 44% (median −11%) for all
+products and 36% (median −18%) for sealed. With N = 30 they win 50% (−3%) and 57%
+(+7%). In every case 50%+ stays at 69–73% for all products and 100% for sealed.
+
+**What's left driving the results:**
+
+- **Blooming Waters drops out entirely.**
+- **151 Binder Collection, early 2024: 10 trades, all won.** It accounts for 5 of the 13
+  sealed trades at 40–50% and 5 of the 10 at 50%+. Its low price moved often (about
+  $19–23), so the filter doesn't catch it. It is still a single product in one stretch of
+  months, not a repeatable pattern.
+- **The rest of 50%+ sealed is three one-off trades at extreme gaps:**
+  - 151 Mini Tin Display Case at $750 against a $1,967 fair value
+  - 151 Poster Collection Case at $171 against $444
+  - Sam's Club bundle at $40 against $220
+
+  All three won big, and all look more like mislistings or partial lots than buyable
+  bargains.
+- **Singles at 50%+ include junk listings.** For example, Pikachu 173/165 at $1 against
+  a $29 fair value (+399%). Leaving out the Binder Collection and gaps over 60%, the 50%+
+  bucket for all products is 15 trades, 8 won, median +1%.
+
+**Does the edge hold?** At 40–50% under fair value, no. Once stuck listings are removed,
+fewer than half the trades make money and the median trade loses 8–11%, for sealed
+products and for all products. At 50%+ under, the win rates stay high on paper. But the
+sample is tiny (10 sealed trades, 25 overall), and it rests on one product's 2024
+stretch plus a few extreme gaps that probably weren't buyable at that price. Without
+those, it's a coin flip with a median of about +1% before any of the caveats below. That
+isn't an edge you could rely on.
 
 ## Caveats
 

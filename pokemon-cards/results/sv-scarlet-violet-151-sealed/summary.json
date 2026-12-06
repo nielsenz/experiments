@@ -1,6 +1,8 @@
 {
   "set_dir": "/home/user/experiments/pokemon-cards/data/sv-scarlet-violet-151",
   "sealed_only": true,
+  "max_stuck_days": null,
+  "card_days_dropped_as_stuck": 0,
   "days": [
     "2024-02-08",
     "2026-12-05"

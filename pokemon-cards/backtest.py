@@ -4,6 +4,7 @@ profit after tax, fees and shipping?
     python backtest.py                               # data/sv-scarlet-violet-151
     python backtest.py --set-dir data/<set-slug> --out results/<set-slug>
     python backtest.py --sealed-only                 # sealed products only
+    python backtest.py --max-stuck-days 14           # drop lows unchanged for >14 days
 
 Uses the daily snapshots from fetch_tcgcsv.py. Reads local files only.
 """
@@ -68,6 +69,16 @@ def group_index(log_m, groups):
     return idx
 
 
+def unchanged_days(low):
+    """Days the low price has sat at exactly its current value, up to and including t.
+    Up to 3 missing snapshot days in a row don't break the run."""
+    lf = low.ffill(limit=3)
+    runs = (lf != lf.shift()).cumsum()
+    days = pd.DataFrame({c: lf[c].groupby(runs[c]).cumcount() + 1 for c in lf.columns},
+                        index=lf.index)
+    return days.where(low.notna())
+
+
 def resale(market):
     """Median market price over days t+7..t+30; NaN if the window runs past the data."""
     fwd = market.shift(-HOLD_FROM).rolling(HOLD_TO - HOLD_FROM + 1, min_periods=1).median()
@@ -96,8 +107,12 @@ def main():
     ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>[-sealed])")
     ap.add_argument("--sealed-only", action="store_true",
                     help="only sealed products (those TCGplayer lists with no rarity)")
+    ap.add_argument("--max-stuck-days", type=int, default=None,
+                    help="drop card-days whose low price has sat at exactly the same value "
+                         "for more than this many days (likely not buyable)")
     args = ap.parse_args()
-    suffix = "-sealed" if args.sealed_only else ""
+    suffix = ("-sealed" if args.sealed_only else "") + \
+        (f"-unstuck{args.max_stuck_days}" if args.max_stuck_days is not None else "")
     out = Path(args.out or HERE / "results" / (Path(args.set_dir).name + suffix))
     out.mkdir(parents=True, exist_ok=True)
 
@@ -116,6 +131,12 @@ def main():
     fair = np.exp(level + index).shift(1)                       # as of t-1
     priced = market.notna().rolling(LOOKBACK, min_periods=1).sum().shift(1)
     eligible = (fair >= MIN_FAIR) & (priced >= MIN_PRICED) & low.notna()
+    stuck = unchanged_days(low)
+    dropped_stuck = 0
+    if args.max_stuck_days is not None:
+        too_long = eligible & (stuck > args.max_stuck_days)
+        dropped_stuck = int(too_long.sum().sum())
+        eligible &= ~too_long
 
     gap = 1 - low / fair
     fwd = resale(market)
@@ -127,7 +148,8 @@ def main():
     st = lambda f, name: f.where(eligible).stack().rename(name)
     long = pd.concat([st(gap, "gap"), st(fair, "fair"), st(low, "low"), st(market, "market"),
                       st(fwd, "resale"), st(roi_low, "roi"), st(roi_mkt, "roi_market"),
-                      st(still_there.astype(float), "next_day_low_still_there")], axis=1)
+                      st(still_there.astype(float), "next_day_low_still_there"),
+                      st(stuck, "low_unchanged_days")], axis=1)
     long.index.names = ["day", "key"]
     long = long.reset_index().dropna(subset=["gap"])
     long["bucket"] = pd.cut(long["gap"], BUCKETS, labels=LABELS, right=False)
@@ -163,6 +185,8 @@ def main():
     summary = {
         "set_dir": str(args.set_dir),
         "sealed_only": bool(args.sealed_only),
+        "max_stuck_days": args.max_stuck_days,
+        "card_days_dropped_as_stuck": dropped_stuck,
         "days": [str(market.index.min().date()), str(market.index.max().date())],
         "n_days": int(len(market)),
         "n_cards": int(market.shape[1]),
