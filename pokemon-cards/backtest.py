@@ -1,0 +1,180 @@
+"""Backtest: how often did TCGplayer listings sit far enough under fair value to
+profit after tax, fees and shipping?
+
+    python backtest.py                               # data/sv-scarlet-violet-151
+    python backtest.py --set-dir data/<set-slug> --out results/<set-slug>
+
+Uses the daily snapshots from fetch_tcgcsv.py. Reads local files only.
+"""
+
+import argparse
+import glob
+import json
+import os
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent
+
+# --- model ---
+HALF_LIFE = 7            # days, EMA of card level vs. group index
+MIN_GROUP = 5            # rarities with fewer cards use the whole-set index
+# --- eligibility / signal ---
+MIN_FAIR = 20.0
+LOOKBACK, MIN_PRICED = 30, 20
+SIGNAL_GAP = 0.30
+COOLDOWN = 14
+# --- costs ---
+SALES_TAX = 0.08375
+SHIP_IN = 3.00
+EBAY_FEE, EBAY_FIXED, SHIP_OUT = 0.1325, 0.40, 5.00
+HOLD_FROM, HOLD_TO = 7, 30
+BUCKETS = [-np.inf, 0, .10, .20, .25, .30, .40, .50, np.inf]
+LABELS = ["<0%", "0-10%", "10-20%", "20-25%", "25-30%", "30-40%", "40-50%", "50%+"]
+
+
+def load(set_dir):
+    rows = []
+    for f in sorted(glob.glob(os.path.join(set_dir, "prices", "*.json"))):
+        day = Path(f).stem
+        for r in json.load(open(f))["results"]:
+            rows.append((day, f"{r['productId']}|{r['subTypeName']}",
+                         r.get("marketPrice"), r.get("lowPrice")))
+    df = pd.DataFrame(rows, columns=["day", "key", "market", "low"])
+    df["day"] = pd.to_datetime(df["day"])
+    days = pd.date_range(df["day"].min(), df["day"].max(), freq="D")
+    market = df.pivot_table(index="day", columns="key", values="market", aggfunc="first").reindex(days)
+    low = df.pivot_table(index="day", columns="key", values="low", aggfunc="first").reindex(days)
+    low = low.reindex(columns=market.columns)
+    market = market.where(market > 0)
+    low = low.where(low > 0)
+    products = {p["productId"]: p for p in json.load(open(os.path.join(set_dir, "products.json")))}
+    return market, low, products
+
+
+def group_index(log_m, groups):
+    """Chain-linked median daily log change per group, aligned to log_m's columns."""
+    chg = log_m.diff()
+    whole = chg.median(axis=1).fillna(0).cumsum()
+    idx = pd.DataFrame(index=log_m.index, columns=log_m.columns, dtype=float)
+    for g, cols in groups.groupby(groups).groups.items():
+        cols = list(cols)
+        series = whole if len(cols) < MIN_GROUP else chg[cols].median(axis=1).fillna(0).cumsum()
+        for c in cols:
+            idx[c] = series
+    return idx
+
+
+def resale(market):
+    """Median market price over days t+7..t+30; NaN if the window runs past the data."""
+    fwd = market.shift(-HOLD_FROM).rolling(HOLD_TO - HOLD_FROM + 1, min_periods=1).median()
+    fwd = fwd.shift(-(HOLD_TO - HOLD_FROM))
+    fwd.iloc[len(fwd) - HOLD_TO:] = np.nan
+    return fwd
+
+
+def roi(cost_price, sale_price):
+    cost = cost_price * (1 + SALES_TAX) + SHIP_IN
+    proceeds = sale_price * (1 - EBAY_FEE) - EBAY_FIXED - SHIP_OUT
+    return proceeds / cost - 1
+
+
+def stats(r):
+    r = r.dropna()
+    return {"n": int(len(r)),
+            "win_rate": float((r > 0).mean()) if len(r) else None,
+            "median_roi": float(r.median()) if len(r) else None,
+            "mean_roi": float(r.mean()) if len(r) else None}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--set-dir", default=str(HERE / "data" / "sv-scarlet-violet-151"))
+    ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>)")
+    args = ap.parse_args()
+    out = Path(args.out or HERE / "results" / Path(args.set_dir).name)
+    out.mkdir(parents=True, exist_ok=True)
+
+    market, low, products = load(args.set_dir)
+    rarity = pd.Series({k: (products.get(int(k.split("|")[0]), {}).get("rarity") or "Unknown")
+                        for k in market.columns})
+
+    log_m = np.log(market)
+    index = group_index(log_m, rarity)
+    level = (log_m - index).ewm(halflife=HALF_LIFE, ignore_na=False).mean()
+    fair = np.exp(level + index).shift(1)                       # as of t-1
+    priced = market.notna().rolling(LOOKBACK, min_periods=1).sum().shift(1)
+    eligible = (fair >= MIN_FAIR) & (priced >= MIN_PRICED) & low.notna()
+
+    gap = 1 - low / fair
+    fwd = resale(market)
+    roi_low = roi(low, fwd)
+    roi_mkt = roi(market, fwd)
+    still_there = (low.shift(-1) <= low).where(low.shift(-1).notna())
+
+    # long table of eligible card-days
+    st = lambda f, name: f.where(eligible).stack().rename(name)
+    long = pd.concat([st(gap, "gap"), st(fair, "fair"), st(low, "low"), st(market, "market"),
+                      st(fwd, "resale"), st(roi_low, "roi"), st(roi_mkt, "roi_market"),
+                      st(still_there.astype(float), "next_day_low_still_there")], axis=1)
+    long.index.names = ["day", "key"]
+    long = long.reset_index().dropna(subset=["gap"])
+    long["bucket"] = pd.cut(long["gap"], BUCKETS, labels=LABELS, right=False)
+
+    # signals: gap >= 30%, one per card per 14 days
+    sigs = []
+    for key, g in long[long["gap"] >= SIGNAL_GAP].sort_values("day").groupby("key"):
+        last = None
+        for _, r in g.iterrows():
+            if last is None or (r["day"] - last).days >= COOLDOWN:
+                sigs.append(r)
+                last = r["day"]
+    signals = pd.DataFrame(sigs).reset_index(drop=True)
+    if len(signals):
+        pid = signals["key"].str.split("|").str[0].astype(int)
+        signals.insert(2, "name", pid.map(lambda p: products.get(p, {}).get("name")))
+        signals.insert(3, "rarity", signals["key"].map(rarity))
+        signals["day"] = signals["day"].dt.date
+
+    by_gap = []
+    for label, g in long.groupby("bucket", observed=False):
+        s = stats(g["roi"])
+        by_gap.append({"gap": label, "card_days": int(len(g)), "with_outcome": s["n"],
+                       "win_rate": s["win_rate"], "median_roi": s["median_roi"], "mean_roi": s["mean_roi"],
+                       "next_day_low_still_there": float(g["next_day_low_still_there"].mean())
+                       if g["next_day_low_still_there"].notna().any() else None})
+    by_gap = pd.DataFrame(by_gap)
+
+    summary = {
+        "set_dir": str(args.set_dir),
+        "days": [str(market.index.min().date()), str(market.index.max().date())],
+        "n_days": int(len(market)),
+        "n_cards": int(market.shape[1]),
+        "eligible_card_days": int(len(long)),
+        "eligible_cards": int(long["key"].nunique()),
+        "share_of_card_days_with_gap_ge_30pct": float((long["gap"] >= SIGNAL_GAP).mean()),
+        "signals": {**(stats(signals["roi"]) if len(signals) else {"n": 0}),
+                    "signals_total": int(len(signals)),
+                    "cards_with_signal": int(signals["key"].nunique()) if len(signals) else 0,
+                    "next_day_low_still_there": float(signals["next_day_low_still_there"].mean())
+                    if len(signals) else None},
+        "baseline_buy_at_market_every_day": stats(long["roi_market"]),
+        "baseline_buy_low_every_day": stats(long["roi"]),
+        "params": {"half_life": HALF_LIFE, "min_fair": MIN_FAIR, "priced": f"{MIN_PRICED}/{LOOKBACK}",
+                   "signal_gap": SIGNAL_GAP, "cooldown_days": COOLDOWN, "sales_tax": SALES_TAX,
+                   "ship_in": SHIP_IN, "ebay_fee": EBAY_FEE, "ebay_fixed": EBAY_FIXED,
+                   "ship_out": SHIP_OUT, "resale_window": [HOLD_FROM, HOLD_TO]},
+    }
+    (out / "summary.json").write_text(json.dumps(summary, indent=2))
+    by_gap.to_csv(out / "by_gap.csv", index=False, float_format="%.4f")
+    signals.to_csv(out / "signals.csv", index=False, float_format="%.4f")
+
+    print(json.dumps(summary, indent=2))
+    print(by_gap.to_string(index=False, float_format=lambda x: f"{x:.3f}"))
+    print(f"wrote {out}/summary.json, by_gap.csv, signals.csv")
+
+
+if __name__ == "__main__":
+    main()

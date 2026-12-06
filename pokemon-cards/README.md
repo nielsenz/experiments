@@ -1,0 +1,78 @@
+# pokemon-cards
+
+How often did TCGplayer listings for a Pokémon set sit far enough under "fair value"
+that buying the cheapest copy and reselling it on eBay would have made money after
+sales tax, fees and shipping?
+
+This is a backtest on public daily price snapshots from [TCGCSV](https://tcgcsv.com),
+run here on **Scarlet & Violet 151** (TCGplayer group 23237). It reads snapshots only.
+It does not sign in, bid or buy anywhere.
+
+## Run it
+
+```sh
+pip install -r requirements.txt        # 7-Zip on PATH (7z/7zz) makes extraction ~4x faster
+python fetch_tcgcsv.py                 # downloads data/ (about 3 GB of archives for 151)
+python backtest.py                     # writes results/sv-scarlet-violet-151/
+```
+
+`fetch_tcgcsv.py --group <id>` or `--name "<set name>"` picks another set, and
+`--start/--end` set the date range. `backtest.py --set-dir data/<set-slug>` runs it.
+
+### fetch_tcgcsv.py
+
+1. Finds the set in the category 3 (Pokémon) groups list.
+2. Saves its products (`productId`, name, rarity, number) to `data/<set-slug>/products.json`.
+3. Downloads each daily archive `archive/tcgplayer/prices-YYYY-MM-DD.ppmd.7z`, starting
+   2024-02-08, into `data/archive/`. It sends its own User-Agent, pauses 0.25 s between
+   requests, and never downloads an archive that is already on disk.
+4. Extracts only `<date>/3/<groupId>/prices` to `data/<set-slug>/prices/<date>.json`.
+
+`data/` is gitignored.
+
+### backtest.py
+
+- **Prices.** `marketPrice` and `lowPrice` are pivoted by day and card, where a card is a
+  `productId|subTypeName` pair (Normal, Holofoil and Reverse Holofoil are separate cards).
+- **Group index.** Chain-linked median daily log change of market price, computed per
+  rarity. A rarity with fewer than 5 cards uses the whole-set index instead.
+- **Card level.** EMA, with a 7-day half-life, of log market price minus the group index.
+- **Fair value** on day *t* = exp(level + index), taken as of *t*−1, so it never uses
+  day *t*'s prices.
+- **Eligible card-days.** Fair value is at least $20, and the card has a market price on
+  at least 20 of the previous 30 days.
+- **Gap** = 1 − lowPrice / fair value.
+- **Signal.** Gap of 30% or more. At most one signal per card per 14 days.
+- **Outcome.**
+  - Buy at the low price, plus 8.375% sales tax and $3 shipping in.
+  - Resell at the median market price over days 7–30 after the buy, minus the 13.25%
+    eBay fee, $0.40 and $5 shipping out.
+  - ROI = proceeds / cost − 1. Days within 30 days of the end of the data have no outcome.
+- **Baselines.** Buy at market on every eligible card-day, and buy the low on every
+  eligible card-day.
+- **Gap buckets** (<0, 0–10, 10–20, 20–25, 25–30, 30–40, 40–50, 50%+) report:
+  - card-days
+  - win rate
+  - median and mean ROI
+  - share of card-days where the next day's low was still at or below that day's low,
+    a rough check of whether the listing would still have been there to buy.
+
+Outputs in `results/<set-slug>/`:
+
+- `summary.json`: the date range, signal results and both baselines.
+- `by_gap.csv`: one row per gap bucket.
+- `signals.csv`: every signal with its fair value, low price, resale price and ROI.
+
+## Caveats
+
+- **`lowPrice` covers every condition.** The cheapest listing is often a Moderately
+  Played, Heavily Played or Damaged copy. Many "bargains" are just worse cards, and they
+  won't resell at a Near Mint market price.
+- **`marketPrice` is not sold comps.** It is TCGplayer's own estimate of recent sales,
+  mostly raw Near Mint. It is not an eBay sold price and says nothing about graded
+  copies. The resale leg assumes you can sell on eBay at TCGplayer's market price, which
+  is optimistic.
+- **Daily snapshots miss most listings.** A listing that appeared and sold within a day
+  never shows up. A low that persists in the snapshots may be one a buyer would avoid.
+- **TCGCSV discourages using its data for live profit tools.** This project is a
+  historical backtest only. Don't turn it into a live sniping bot against their service.
