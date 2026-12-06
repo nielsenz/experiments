@@ -63,6 +63,39 @@ Outputs in `results/<set-slug>/`:
 - `by_gap.csv`: one row per gap bucket.
 - `signals.csv`: every signal with its fair value, low price, resale price and ROI.
 
+## Results: Scarlet & Violet 151, 2024-02-08 to 2026-12-05
+
+1,032 daily snapshots and 403 cards (counting each printing separately). 59 cards
+were ever eligible (fair value at least $20), giving 43,041 eligible card-days.
+
+| | trades | win rate | median ROI | mean ROI |
+|---|---:|---:|---:|---:|
+| Signals (low ≥30% under fair, 14-day cooldown) | 239 | 27% | −14% | −4% |
+| Baseline: buy the low every eligible day | 41,547 | 2.8% | −27% | −28% |
+| Baseline: buy at market every eligible day | 41,536 | 1.0% | −29% | −30% |
+
+The costs add up to about 30% of the price: tax and shipping in, plus the eBay fee and
+shipping out. A listing has to be roughly 40% under fair value before the typical
+trade breaks even:
+
+| gap | card-days | win rate | median ROI | next day's low still there |
+|---|---:|---:|---:|---:|
+| <0% | 14,027 | 0.4% | −35% | 89% |
+| 0–10% | 10,858 | 1.6% | −24% | 84% |
+| 10–20% | 12,691 | 2.8% | −25% | 76% |
+| 20–25% | 3,103 | 4.3% | −25% | 71% |
+| 25–30% | 1,231 | 5.2% | −25% | 68% |
+| 30–40% | 572 | 9.3% | −21% | 62% |
+| 40–50% | 335 | 74% | +35% | 85% |
+| 50%+ | 224 | 62% | +7% | 86% |
+
+A gap that big is rare: 2.6% of eligible card-days were 30% or more under fair value,
+and only 1.3% were 40% or more. Most of the 40%+ wins come from a handful of sealed
+products. Blooming Waters Premium Collection and the 151 Binder Collection account for
+26 of the 72 signals at 40%+. Sealed products won 79% of their 40%+ signals; single
+cards won 45%, with a median ROI of about 0%. A single card listed at half of fair
+value is usually a played copy (see Caveats).
+
 ## Caveats
 
 - **`lowPrice` covers every condition.** The cheapest listing is often a Moderately
