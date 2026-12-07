@@ -156,6 +156,8 @@ def main():
     CATEGORY = args.category
     if args.all_groups:
         groups = all_groups()
+        DATA.mkdir(exist_ok=True)
+        (DATA / f"{PREFIX.get(CATEGORY, f'c{CATEGORY}-')}groups.json").write_text(json.dumps(groups, indent=1))
     elif args.name:
         groups = [find_group(name=n) for n in args.name]
     else:

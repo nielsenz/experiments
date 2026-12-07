@@ -4,7 +4,8 @@ singles vs sealed, for both exits (7-30 days and ~6 months).
     python report.py results/<set>-unstuck14 ...      # one folder per set; writes results/pooled-unstuck14/
 
 Reads the signals.csv and summary.json that backtest.py wrote for each set.
-Sealed products are the ones with no card number. Two kinds of signal are flagged:
+Sealed products: no rarity, no card number, and a sealed word in the name (see
+backtest.is_sealed). Two kinds of signal are flagged:
 
 - likely mislisting: 70% or more under fair value (--max-gap). Left out of the table and
   listed in junk_signals.csv; on the English sets these were placeholder prices such as a
@@ -56,7 +57,8 @@ def main():
     for d in map(Path, args.dirs):
         summary = json.loads((d / "summary.json").read_text())
         set_name = Path(summary["set_dir"]).name
-        s = pd.read_csv(d / "signals.csv")
+        f = d / "signals.csv"
+        s = pd.read_csv(f) if f.stat().st_size > 2 else pd.DataFrame()
         if len(s):
             s["set"] = set_name
             frames.append(s)

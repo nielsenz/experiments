@@ -1,0 +1,1059 @@
+set,kind,name,possible_played_copy,trades,wins,median_roi,median_roi_6m
+jp-expansion-pack,singles,Hitmonchan,False,32,27,0.1562,0.1750
+jp-mystery-of-the-fossils,singles,Aerodactyl,False,28,13,-0.0209,-0.0418
+jp-expansion-pack,singles,Ninetales,False,27,13,-0.0024,-0.0268
+jp-expansion-pack,singles,Chansey,False,25,24,0.1462,0.2300
+jp-pokemon-jungle,singles,Jolteon,False,25,24,0.1920,0.3563
+jp-expansion-pack,singles,Poliwrath,False,25,4,-0.1276,-0.0427
+jp-expansion-pack,singles,Charizard,True,24,24,0.5584,1.0203
+jp-pokemon-jungle,singles,Snorlax,False,24,24,0.4430,1.0290
+jp-expansion-pack,singles,Gyarados,False,23,20,0.5112,1.3618
+jp-expansion-pack,singles,Nidoking,False,23,8,-0.0585,0.0111
+jp-city-gym-decks,singles,Sabrina,False,22,21,0.1372,0.1218
+jp-mystery-of-the-fossils,singles,Zapdos,False,22,12,0.0904,0.0552
+jp-expansion-pack,singles,Mewtwo,False,22,14,0.0857,0.1460
+jp-dp3-shining-darkness,singles,Ho-Oh,False,21,18,0.3514,0.7620
+jp-11th-movie-commemoration-set,singles,Reverse World's Giratina,False,18,15,0.4454,0.0584
+jp-mystery-of-the-fossils,singles,Moltres,False,18,3,-0.0769,0.0374
+jp-city-gym-decks,singles,Brock,False,17,6,-0.0084,-0.0982
+jp-xy-by-collection-y,singles,M Blastoise EX,False,17,16,0.5050,0.4186
+jp-corocoro-promotional-cards,singles,Lt. Surge's Jolteon,False,17,17,0.2455,1.2661
+jp-crossing-the-ruins,singles,Ursaring,False,17,0,-0.0932,-0.3394
+jp-gold-silver-to-a-new-world,singles,Typhlosion,False,17,15,0.1362,-0.0742
+jp-mystery-of-the-fossils,singles,Mew,False,17,17,0.4745,0.6441
+jp-expansion-pack,singles,Dugtrio,False,16,3,-0.0879,-0.1836
+jp-expansion-pack,singles,Raichu,False,15,10,0.0526,0.6215
+jp-vending-machine-cards-series-1-blue,singles,Squirtle,False,15,15,0.5783,1.1730
+jp-city-gym-decks,singles,Lt. Surge's Raichu,False,15,1,-0.1986,-0.2445
+jp-vending-machine-cards-series-2-red,singles,Zapdos,False,15,15,0.4282,0.9534
+jp-vending-machine-cards-series-2-red,singles,Jynx,False,15,13,0.1961,1.2648
+jp-southern-island,singles,Mew,False,15,15,0.4268,0.7883
+jp-pokemon-jungle,singles,Vaporeon,False,15,11,0.0211,0.5695
+jp-darkness-and-to-light,singles,Light Vaporeon,False,15,14,0.1099,0.2079
+jp-challenge-from-the-darkness,singles,_____'s Chansey,False,14,2,-0.1497,-0.1361
+jp-vending-machine-cards-series-2-red,singles,Moltres,False,14,14,0.5838,0.8509
+jp-vending-machine-cards-series-2-red,singles,Flash,False,13,13,0.5217,0.4239
+jp-mystery-of-the-fossils,singles,Haunter,False,13,12,0.0816,0.6816
+jp-rulers-of-the-heavens,singles,Flygon,False,13,13,0.1364,0.8054
+jp-movie-commemoration-vs-pack-sea-s-manaphy,singles,Samiya's Mantyke,False,12,7,0.0374,0.2959
+jp-corocoro-promotional-cards,singles,Scizor,False,12,10,0.2606,-0.0544
+jp-vending-machine-cards-series-3-green,singles,Weezing,False,12,8,0.2071,0.3306
+jp-rocket-gang,singles,Dark Dragonite,False,12,12,0.3317,1.6080
+jp-crossing-the-ruins,singles,Politoed,False,12,4,-0.0219,0.1565
+jp-expansion-pack,singles,Machamp,False,12,12,0.2907,0.9222
+jp-vending-machine-cards-series-1-blue,singles,Abra,False,12,7,0.1486,1.1814
+jp-expansion-pack,singles,Zapdos,False,11,10,0.0692,0.3209
+jp-vending-machine-cards-series-3-green,singles,Vulpix,False,11,8,0.4278,1.4284
+jp-bw-p-promotional-cards,singles,Landorus - 112/BW-P,False,11,10,0.0918,-0.7385
+jp-vending-machine-cards-series-1-blue,singles,Mr. Mime,False,11,7,0.1687,0.2599
+jp-city-gym-decks,singles,Blaine,False,11,3,-0.0530,-0.3309
+jp-10th-movie-commemoration-set,singles,Timeless Celebi,False,11,11,0.2550,0.3903
+jp-corocoro-promotional-cards,singles,Cubone,False,11,11,0.3018,1.3957
+jp-rocket-gang,singles,Dark Alakazam,False,11,1,-0.1553,-0.2274
+jp-dp5-cry-from-the-mysterious,singles,Dragonite,False,11,11,0.4440,1.8024
+jp-dp3-shining-darkness,singles,Raikou,False,11,11,0.1702,0.4347
+jp-vending-machine-cards-series-3-green,singles,Gastly,False,11,8,0.0910,0.4466
+jp-city-gym-decks,singles,Sabrina's Gengar,False,11,11,0.5390,1.2902
+jp-sm-p-sun-moon-promos,singles,Armored Mewtwo - 365/SM-P,False,11,9,0.1284,2.1980
+jp-10th-movie-commemoration-set,singles,Alto Mare's Latios,False,11,11,0.2962,0.3170
+jp-corocoro-promotional-cards,singles,Imakuni?,False,10,10,0.6301,0.4196
+jp-corocoro-promotional-cards,singles,Giovanni's Nidoking,False,10,10,0.5029,0.9826
+jp-rocket-gang,singles,Dark Gyarados,False,10,8,0.0215,0.2392
+jp-corocoro-promotional-cards,singles,Meowth (1999),False,10,8,0.2919,0.0450
+jp-rocket-gang,singles,Dark Blastoise,False,10,10,0.3071,0.9244
+jp-shiny-collection,singles,Growlithe,False,10,10,0.1871,0.3014
+jp-10th-movie-commemoration-set,singles,Seven Nights Jirachi,False,10,10,0.3690,0.8080
+jp-neo-premium-file-2,singles,Umbreon,False,10,8,0.5133,0.8935
+jp-vending-machine-cards-series-2-red,singles,Magneton,False,10,6,0.2430,0.4107
+jp-vending-machine-cards-series-2-red,singles,Articuno,False,10,10,0.8379,1.8151
+jp-awakening-legends,singles,Raikou,False,10,10,0.3635,0.3070
+jp-the-town-on-no-map,singles,Togetic - 062/092,False,10,10,0.3924,0.1395
+jp-pcg-p-promotional-cards,singles,PokePark's Celebi - 044/PCG-P,False,10,8,0.0711,2.6731
+jp-corocoro-promotional-cards,singles,Wooper,False,10,10,0.4361,1.6633
+jp-sm-p-sun-moon-promos,singles,Mimikyu - 294/SM-P,False,10,10,0.1874,0.3018
+jp-leaders-stadium,singles,Misty's Gyarados,False,9,8,0.0946,0.4080
+jp-pt1-galactic-s-conquest,singles,Blastoise,False,9,9,0.4200,0.1874
+jp-lightning-quick-construction-pack,singles,Raichu ex,False,9,9,0.3384,0.3788
+jp-vending-machine-cards-series-1-blue,singles,Mewtwo,False,9,9,0.5866,0.6211
+jp-movie-commemoration-random-pack,singles,Staraptor M - 018/022,False,9,5,0.0304,0.4899
+jp-leaders-stadium,singles,Misty's Tears,False,9,9,0.2653,0.3573
+jp-vending-machine-cards-series-2-red,singles,Hitmonchan,False,9,9,0.3330,1.0925
+jp-leaders-stadium,singles,Erika's Dragonair,False,9,4,-0.0677,-0.0248
+jp-vending-machine-cards-series-2-red,singles,Aerodactyl,False,9,8,0.1068,0.8440
+jp-city-gym-decks,singles,Misty's Tears,False,9,9,0.3900,0.1347
+jp-dp2-secret-of-the-lakes,singles,Celebi,False,9,9,0.3583,-0.0267
+jp-pt2-bonds-to-the-end-of-time,singles,Snorlax,False,9,9,0.1303,0.4860
+jp-infernape-vs-gallade-sp-deck-kit-gallade,singles,Gallade E4 LV.X,False,9,9,0.1000,-0.1638
+jp-xy-p-xy-promos,singles,Charizard EX - 030/XY-P,False,9,7,0.2353,2.2313
+jp-corocoro-promotional-cards,singles,Erika's Bulbasaur,False,9,9,0.4409,0.4923
+jp-darkness-and-to-light,singles,Dark Feraligatr,False,9,8,0.2639,0.7594
+jp-awakening-legends,singles,Ho-Oh,False,9,8,0.4524,0.8042
+jp-sv8a-terastal-fest-ex,singles,Sylveon (Master Ball Pattern),False,9,1,-0.0901,-0.7737
+jp-expansion-pack,singles,Electabuzz,False,9,9,0.5058,
+jp-expansion-pack,singles,Venusaur,False,9,9,0.3068,1.3911
+jp-10th-movie-commemoration-set,singles,Striking Back Mewtwo,False,8,8,0.3401,0.7369
+jp-vending-machine-cards-series-2-red,singles,Machoke,False,8,5,0.0322,0.2622
+jp-vending-machine-cards-series-2-red,singles,Raichu,False,8,8,0.4082,1.3915
+jp-vending-machine-cards-series-1-blue,singles,Wigglytuff,False,8,4,0.0207,0.2993
+jp-vending-machine-cards-series-1-blue,singles,Charmander,False,8,8,0.4938,0.6897
+jp-leaders-stadium,singles,Rocket's Moltres,False,8,2,-0.0622,0.6762
+jp-pt2-bonds-to-the-end-of-time,singles,Alakazam 4 LV.X,False,8,8,0.3900,0.4225
+jp-crossing-the-ruins,singles,Magnemite,False,8,7,0.0896,0.2814
+jp-crossing-the-ruins,singles,Poliwrath,False,8,0,-0.1999,-0.1147
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Shaymin - 004/036,False,8,8,0.4801,0.8335
+jp-bw9-megalo-cannon,singles,Jirachi EX - 079/076,False,8,8,0.3467,-0.1994
+jp-city-gym-decks,singles,Erika,False,8,6,0.0620,0.3287
+jp-expansion-pack,singles,Blastoise,False,8,8,0.4417,0.6399
+jp-corocoro-promotional-cards,singles,Misty's Tentacool,False,8,5,0.0633,0.0476
+jp-corocoro-promotional-cards,singles,Unown,False,8,8,0.3162,0.9429
+jp-l-p-legends-promos,singles,Teddiursa - 010/L-P,False,8,4,0.0669,0.2880
+jp-vending-machine-cards-series-2-red,singles,Voltorb,False,8,5,0.1649,0.2533
+jp-xya-m-charizard-ex-mega-battle-deck,singles,M Charizard EX,False,8,8,0.2831,0.8198
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Natu,False,7,3,-0.1189,-0.2147
+jp-10th-movie-commemoration-set,singles,Explosive Birth Lugia,False,7,7,0.7549,1.5869
+jp-xy-bx-collection-x,singles,M Venusaur EX,False,7,7,0.3704,1.1368
+jp-expansion-pack,singles,Pidgeotto,False,7,7,0.3346,
+jp-typhlosion-constructed-starter-deck,singles,Typhlosion ex,False,7,7,0.6871,0.6078
+jp-vending-machine-cards-series-1-blue,singles,Eevee,False,7,6,0.4884,0.2389
+jp-split-earth,singles,Magcargo - 020/088,False,7,7,0.2870,1.3164
+jp-movie-commemoration-vs-pack-aura-s-lucario,singles,Ash's Phanpy,False,7,5,0.1764,0.0197
+jp-challenge-from-the-darkness,singles,Blaine's Moltres,False,7,1,-0.0591,0.1471
+jp-dp5-cry-from-the-mysterious,singles,Rayquaza,False,7,7,0.0662,-0.2848
+jp-dp5-cry-from-the-mysterious,singles,Giratina,False,7,6,0.1964,0.4665
+jp-dp3-shining-darkness,singles,Charizard,False,7,6,0.2488,-0.4059
+jp-mystery-of-the-fossils,singles,Ditto,False,7,7,0.1229,
+jp-mystery-of-the-fossils,singles,Gengar,False,7,7,0.5729,2.2926
+jp-p-promotional-cards,singles,Ho-Oh - 010/P,False,7,6,0.0177,0.0246
+jp-sm-the-best-of-xy,singles,M Sceptile EX,False,7,7,0.4917,0.4911
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Victini - 007/036,False,7,7,0.4206,1.3435
+jp-cp2-legendary-shine-collection,singles,Zekrom,False,7,7,0.3778,
+jp-corocoro-promotional-cards,singles,Farfetch'd,False,7,7,0.5216,1.6897
+jp-rocket-gang,singles,Dark Charizard,False,7,7,0.5998,0.9917
+jp-rocket-gang,singles,Here Comes Team Rocket!,False,7,7,0.1957,0.9027
+jp-salamence-constructed-starter-deck,singles,Latias ex,False,7,1,-0.1179,-0.6057
+jp-crossing-the-ruins,singles,Scizor,False,7,0,-0.1257,-0.2919
+jp-11th-movie-commemoration-set,singles,Regigigas,False,7,6,0.3673,
+jp-xy2-wild-blaze,singles,Pokemon Center Lady - 086/080,True,7,7,1.3810,-0.3535
+jp-vending-machine-cards-series-3-green,singles,Growlithe,False,7,7,0.2302,0.3111
+jp-base-expansion-pack,singles,Raichu - 081/128,False,7,7,0.4150,-0.4057
+jp-vending-machine-cards-series-3-green,singles,Tauros,False,6,4,0.0987,-0.5636
+jp-base-expansion-pack,singles,Blastoise - 108/128,True,6,6,0.7062,
+jp-base-expansion-pack,singles,Butterfree - 098/128,True,6,6,1.0471,
+jp-corocoro-promotional-cards,singles,Jynx,False,6,6,0.3788,1.4309
+jp-10th-movie-commemoration-set,singles,Wave-Guiding Hero Lucario,False,6,2,-0.1632,0.4326
+jp-vending-machine-cards-series-2-red,singles,Koffing,False,6,6,0.1563,0.8237
+jp-vending-machine-cards-series-2-red,singles,Kabuto,True,6,6,0.5404,
+jp-vending-machine-cards-series-2-red,singles,Ditto,False,6,6,0.5164,0.7128
+jp-arceus-lv-x-deck-grass-fire,singles,Arceus - 008/017,False,6,3,0.0103,0.0360
+jp-xy3-rising-fist,singles,Mega Lucario EX - 053/096,False,6,6,0.4072,
+jp-l-p-legends-promos,singles,Gyarados,False,6,6,0.9705,1.4642
+jp-xy-p-xy-promos,singles,Hoopa - 155/XY-P,False,6,6,0.4495,0.8629
+jp-shiny-collection,singles,Shaymin EX,True,6,4,0.2399,-0.2944
+jp-city-gym-decks,singles,Lt. Surge's Pikachu (LV.15),False,6,5,0.1215,0.3788
+jp-city-gym-decks,singles,Misty,False,6,3,0.0071,0.0711
+jp-sm-p-sun-moon-promos,singles,Playing in the Sea Pikachu - 392/SM-P,False,6,6,0.6054,1.4937
+jp-silver-deck-kit,singles,Rocket's Articuno ex,False,6,6,0.7760,0.7124
+jp-cp2-legendary-shine-collection,singles,Palkia,False,6,6,0.3254,0.6800
+jp-sv8a-terastal-fest-ex,singles,Espeon (Master Ball Pattern),False,6,0,-0.2417,-0.7283
+jp-movie-commemoration-random-pack,singles,Spiky-eared Pichu M - 010/022,False,6,6,0.4137,0.5394
+jp-sv8a-terastal-fest-ex,singles,Jolteon (Master Ball Pattern),False,6,0,-0.1850,-0.8797
+jp-sv8a-terastal-fest-ex,singles,Glaceon (Master Ball Pattern),False,6,1,-0.2225,-0.7373
+jp-the-town-on-no-map,singles,Hypno - 042/092,False,6,1,-0.0253,0.8027
+jp-vending-machine-cards-series-1-blue,singles,Pikachu,False,6,5,1.2284,1.4719
+jp-movie-commemoration-vs-pack,singles,Butler's Salamence,False,6,5,0.3340,0.9826
+jp-movie-commemoration-random-pack,singles,Totodile M - 006/022,False,6,2,-0.1145,-0.1143
+jp-dp4-dawn-dash,singles,Gardevoir,False,6,6,0.4687,1.3612
+jp-pcg-p-promotional-cards,singles,Latios (Delta Species) - 122/PCG-P,False,6,3,0.0800,-0.7633
+jp-movie-commemoration-vs-pack-sea-s-manaphy,singles,Shep's Walrein,False,6,3,-0.0131,
+jp-mystery-of-the-fossils,singles,Gengar,True,6,6,0.5242,1.1282
+jp-dp3-shining-darkness,singles,Blastoise,False,6,4,0.0547,-0.4499
+jp-pokemon-vs,singles,Lance's Dragonite,True,6,6,0.9172,0.8401
+jp-pcg-p-promotional-cards,singles,Totodile - 030/PCG-P,False,6,6,0.7180,
+jp-pt2-bonds-to-the-end-of-time,singles,Jirachi,False,6,6,0.3546,0.5220
+jp-sm10-double-blaze,singles,Marshadow & Machamp GX - 101/095,False,6,6,0.3515,0.4460
+jp-vending-machine-cards-series-1-blue,singles,Parasect,False,6,5,0.0576,-0.8966
+jp-unnumbered-promotional-cards,singles,Dragonite (Pokemon TCG Game Boy Game),False,6,6,0.2783,0.8774
+jp-flight-of-legends,singles,Nidoqueen,False,6,6,0.3971,
+jp-miracle-of-the-desert,singles,Pikachu,False,6,3,0.1279,
+jp-bw-p-promotional-cards,singles,Rayquaza - 144/BW-P,True,6,6,0.9961,1.6819
+jp-bw2-red-collection,singles,Virizion - 067/066,False,6,5,0.3387,-0.2029
+jp-sv2a-pokemon-card-151,singles,Charmander - 168/165,False,6,4,0.0342,-0.0458
+jp-sv-p-promotional-cards,singles,Paldean Wooper - 193/SV-P,False,6,0,-0.1225,-0.4153
+jp-bw4-dark-rush,singles,Umbreon,False,6,6,0.2157,
+jp-corocoro-promotional-cards,singles,Surfing Pikachu,False,5,3,0.0909,0.4602
+jp-pt4-advent-of-arceus,singles,Arceus - 060/090,False,5,5,0.4228,1.0462
+jp-cp2-legendary-shine-collection,singles,Latias,False,5,5,0.8227,1.0465
+jp-pokemon-vs,singles,Clair's Politoed,False,5,4,0.1639,1.0109
+jp-pcg-p-promotional-cards,singles,PokePark's Mudkip - 048/PCG-P,True,5,5,0.7431,
+jp-cp2-legendary-shine-collection,singles,Latios,False,5,5,0.3525,0.3747
+jp-vending-machine-cards-series-3-green,singles,The Last Cave - Cerulean!,False,5,5,0.1535,0.2478
+jp-corocoro-promotional-cards,singles,Lt. Surge's Electabuzz,False,5,4,0.2465,
+jp-xy-p-xy-promos,singles,Darkrai - 037/XY-P,False,5,5,0.2501,
+jp-xy8-br-red-flash,singles,Mega Houndoom EX - 010/059,False,5,5,0.3281,0.5387
+jp-l-p-legends-promos,singles,Entei - 059/L-P,False,5,3,0.6052,-0.3676
+jp-corocoro-promotional-cards,singles,Flying Pikachu,False,5,4,0.2887,3.1935
+jp-city-gym-decks,singles,Sabrina's Gaze,False,5,2,-0.0085,0.6993
+jp-rulers-of-the-heavens,singles,Ampharos ex,False,5,5,0.2994,
+jp-s4-amazing-volt-tackle,singles,Nessa - 111/100,False,5,5,0.1176,0.0407
+jp-cp2-legendary-shine-collection,singles,Regigigas,False,5,4,0.0980,-0.2581
+jp-xy-p-xy-promos,singles,Mega Metagross EX - 102/XY-P,False,5,5,0.5757,1.1280
+jp-xy2-wild-blaze,singles,M Charizard EX - 055/080,True,5,5,0.3710,1.0910
+jp-vending-machine-cards-series-2-red,singles,Dewgong,False,5,3,0.0119,0.0534
+jp-intro-pack-bulbasaur,singles,Bulbasaur - 1,False,5,5,0.2994,0.0223
+jp-vending-machine-cards-series-3-green,singles,Kadabra (Miki Tanaka),False,5,5,0.4472,0.6427
+jp-vending-machine-cards-series-3-green,singles,Omanyte,False,5,5,0.1706,
+jp-vending-machine-cards-series-3-green,singles,Violence in the Safari Zone!,False,5,4,0.0696,-0.0239
+jp-xyd-m-rayquaza-ex-mega-battle-deck,singles,M Rayquaza EX,False,5,5,0.3548,
+jp-adv-expansion-pack,singles,Mightyena,False,5,2,-0.0463,
+jp-vending-machine-cards-series-1-blue,singles,Lickitung,False,5,1,-0.1303,0.3282
+jp-the-town-on-no-map,singles,Muk - 005/092,False,5,5,0.1264,-0.2510
+jp-split-earth,singles,Kadabra,False,5,0,-0.1992,-0.4530
+jp-split-earth,singles,Jolteon - 037/088,False,5,4,0.4029,-0.2941
+jp-vending-machine-cards-series-1-blue,singles,Chansey,True,5,5,0.5134,0.9501
+jp-black-deck-kit,singles,Rocket's Moltres ex,False,5,5,0.3751,0.5462
+jp-vending-machine-cards-series-1-blue,singles,Caterpie,False,5,2,-0.0848,0.8486
+jp-vending-machine-cards-series-1-blue,singles,Bulbasaur,False,5,5,0.7870,1.1585
+jp-10th-movie-commemoration-set,singles,Alto Mare's Latias,False,5,5,0.3341,0.3862
+jp-mc-start-deck-100-battle-collection,singles,Salazzle -744/742,False,5,2,-0.1024,-0.5562
+jp-expansion-pack-no-rarity,singles,Metapod,False,5,0,-0.0463,
+jp-expansion-pack,singles,Super Energy Removal,False,5,4,0.0391,-0.1611
+jp-movie-commemoration-random-pack,singles,Arceus - 021/022,False,5,4,0.1044,0.0416
+jp-vending-machine-cards-series-1-blue,singles,Porygon,False,5,5,0.0657,1.9131
+jp-sv8a-terastal-fest-ex,singles,Eevee (Master Ball Pattern),False,5,0,-0.3460,-0.9056
+jp-pcg-p-promotional-cards,singles,Lugia - 038/PCG-P,False,5,5,0.9921,0.4763
+jp-p-promotional-cards,singles,Zapdos - 024/P,False,5,3,0.3189,1.0040
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,Ash's Torkoal,False,5,5,0.1867,
+jp-movie-commemoration-vs-pack-aura-s-lucario,singles,Kidd's Weavile - 009/020,False,5,5,0.3817,
+jp-movie-commemoration-vs-pack-aura-s-lucario,singles,Rota's Bonsly,False,5,4,0.3319,-0.2528
+jp-dp5-temple-of-anger,singles,Kingdra,False,5,0,-0.1541,-0.5574
+jp-mystery-of-the-fossils,singles,Lapras,False,5,4,0.1402,
+jp-darkness-and-to-light,singles,Light Arcanine,False,5,5,0.3215,1.1132
+jp-mystery-of-the-fossils,singles,Dragonite,False,5,5,0.2457,0.4821
+jp-dp1-space-time-creation,singles,Lucario,False,5,2,-0.0219,0.8040
+jp-pokemon-vs,singles,Clair's Technical Machine 01,False,5,5,0.2263,
+jp-pokemon-vs,singles,Chuck's Poliwrath,False,5,3,0.0724,0.2736
+jp-pokemon-vs,singles,Will's Espeon,True,5,5,0.6856,0.9944
+jp-crossing-the-ruins,singles,Houndoom,False,5,3,0.1151,0.3418
+jp-sm-p-sun-moon-promos,singles,Shaymin - 225/SM-P,False,5,0,-0.0668,
+jp-sv8a-terastal-fest-ex,singles,Umbreon (Master Ball Pattern),True,5,5,0.1874,-0.6196
+jp-bw7-plasma-gale,singles,Lugia EX (Team Plasma) - 059/070,False,5,4,0.0711,0.2814
+jp-movie-commemoration-random-pack,singles,Piplup M - 007/022,False,5,5,0.6166,0.7024
+jp-movie-commemoration-vs-pack,singles,Forina's Linoone,False,5,5,0.0706,
+jp-pt3-beat-of-the-frontier,singles,Venusaur,False,5,5,0.3693,
+jp-pokemon-vs,singles,Pryce's Lapras,False,5,4,0.0511,1.0474
+jp-pokemon-vs,singles,Lance's Technical Machine 01,False,5,3,0.0581,0.5597
+jp-smh-gx-starter-decks,singles,Arcanine,False,4,0,-0.1620,
+jp-split-earth,singles,Abra,False,4,4,0.2623,
+jp-rulers-of-the-heavens,singles,Salamence,False,4,3,0.1704,-0.6870
+jp-cp2-legendary-shine-collection,singles,Dialga,False,4,4,0.3100,1.0170
+jp-11th-movie-commemoration-set,singles,Piplup,False,4,4,0.3762,0.3595
+jp-clash-of-the-blue-sky,singles,Manectric ex,False,4,4,0.1347,0.4714
+jp-pt4-advent-of-arceus,singles,Arceus - 058/090,False,4,4,0.1064,
+jp-corocoro-promotional-cards,singles,Mew,False,4,4,0.8073,0.8528
+jp-corocoro-promotional-cards,singles,"Pikachu, Jigglypuff, and Clefairy (Jumbo)",False,4,4,0.2707,0.1040
+jp-gold-silver-to-a-new-world,singles,Arcade Game,False,4,1,-0.0498,-0.0403
+jp-holon-research-tower-water-quarter-deck,singles,Vaporeon ex,False,4,4,0.3635,0.2581
+jp-intro-pack-bulbasaur,singles,Pikachu - 13,False,4,4,0.2420,
+jp-xy11-bb-fever-burst-fighter,singles,Xerneas BREAK,False,4,1,-0.1541,
+jp-vending-machine-cards-series-2-red,singles,Venomoth,False,4,0,-0.1255,-0.0479
+jp-vending-machine-cards-series-3-green,singles,Kangaskhan,False,4,0,-0.1649,-0.1409
+jp-intense-fight-in-the-destroyed-sky,singles,Sceptile,False,4,2,0.0935,-0.2691
+jp-vending-machine-cards-series-3-green,singles,Arbok,False,4,3,0.0086,0.3578
+jp-xy3-rising-fist,singles,Sylveon,False,4,4,0.1040,0.5178
+jp-xy-p-xy-promos,singles,Vaporeon EX - 194/XY-P,False,4,4,0.3126,
+jp-xy-p-xy-promos,singles,Hoopa - 155/XY-P,True,4,4,0.6625,0.9850
+jp-wind-from-the-sea,singles,Vileplume - 004/087,False,4,4,0.7571,0.3632
+jp-silver-deck-kit,singles,Dark Gyarados,False,4,4,0.0717,0.3421
+jp-pts-shaymin-lv-x-collection-pack,singles,Glaceon,False,4,4,0.8666,
+jp-rocket-gang,singles,Dark Charizard,True,4,4,0.4381,0.7250
+jp-adv-p-promotional-cards,singles,Squirtle - 055/ADV-P,False,4,4,0.1716,-0.5128
+jp-sm11a-remix-bout,singles,Charizard & Braixen GX - 067/064,False,4,4,0.2455,0.3384
+jp-sm3h-to-have-seen-the-battle-rainbow,singles,Charizard GX - 011/051,False,4,1,-0.0342,-0.2147
+jp-sm6a-dragon-storm,singles,Reshiram GX - 054/053,False,4,4,0.2616,
+jp-dpt-p-promotional-cards,singles,Mismagius GL LV.X - 011/DPt-P,False,4,3,0.0415,0.1553
+jp-dp5-temple-of-anger,singles,Deoxys Normal Forme,False,4,4,0.1507,
+jp-dp4-moonlit-pursuit,singles,Honchkrow LV.X,False,4,3,0.6905,
+jp-dp3-shining-darkness,singles,Lugia,False,4,4,0.7376,-0.5587
+jp-dp3-shining-darkness,singles,Mew,False,4,4,0.5216,0.0711
+jp-p-promotional-cards,singles,Rocket's Sneasel - 003/P,False,4,4,0.2405,
+jp-p-promotional-cards,singles,Rapidash - 011/P,False,4,3,0.1308,
+jp-pcg-p-promotional-cards,singles,PokePark's Munchlax - 040/PCG-P,False,4,0,-0.0545,-0.1453
+jp-pcg-p-promotional-cards,singles,Deoxys - 032/PCG-P,False,4,4,0.1771,0.9734
+jp-neo-premium-file-3,singles,Celebi,False,4,4,0.1677,0.5126
+jp-neo-premium-file-2,singles,Pichu,False,4,0,-0.1691,0.1083
+jp-offense-and-defense-of-the-furthest-ends,singles,Feraligatr (Delta Species),False,4,4,0.7148,0.7148
+jp-crossing-the-ruins,singles,Beedrill,False,4,3,0.2611,0.0822
+jp-pokemon-vs,singles,Rocket's Tyranitar,False,4,4,0.9845,1.2434
+jp-pt1-galactic-s-conquest,singles,Ampharos,False,4,3,0.4742,-0.8298
+jp-pt2-bonds-to-the-end-of-time,singles,Flygon,False,4,4,0.0243,0.8048
+jp-cp4-premium-champion-pack,singles,Pikachu,False,4,2,0.0168,-0.7633
+jp-cp2-legendary-shine-collection,singles,White Kyurem,False,4,4,0.3322,1.7145
+jp-crossing-the-ruins,singles,Butterfree,False,4,4,0.1226,0.6543
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Volcanion - 009/036,False,4,0,-0.0494,
+jp-pokemon-vs,singles,Karen's Flareon,False,4,4,0.4105,1.1810
+jp-pokemon-vs,singles,Clair's Kingdra,False,4,4,0.2984,2.4384
+jp-pokemon-vs,singles,Karen's Technical Machine 02,False,4,1,-0.1463,-0.2002
+jp-pokemon-vs,singles,Lance's Gyarados,True,4,4,0.5391,0.1003
+jp-dp2-secret-of-the-lakes,singles,Alakazam,False,4,2,-0.0077,
+jp-dp3-shining-darkness,singles,Dialga LV.X,False,4,3,0.2319,-0.7558
+jp-dp-p-promotional-cards,singles,Torterra LV.X - 076/DP-P,False,4,2,0.0848,0.2077
+jp-darkness-and-to-light,singles,Light Togetic,False,4,3,0.0376,0.8780
+jp-darkness-and-to-light,singles,Dark Gengar,True,4,4,0.5808,0.6728
+jp-movie-commemoration-random-pack,singles,Croagunk M - 013/022,False,4,2,0.0692,0.1516
+jp-movie-commemoration-vs-pack,singles,Butler's Mightyena,False,4,3,0.0426,
+jp-movie-commemoration-vs-pack-sea-s-manaphy,singles,Ash's Aipom,False,4,4,0.0117,0.5387
+jp-southern-island,singles,Wartortle,False,4,4,0.1535,
+jp-sv-p-promotional-cards,singles,Meowth,False,4,4,0.2888,-0.2098
+jp-sv-p-promotional-cards,singles,Pikachu - 242,False,4,0,-0.1886,-0.4075
+jp-split-earth,singles,Alakazam - 042/088,False,4,4,0.1768,0.9838
+jp-sv2d-clay-burst,singles,Iono - 091/071,False,4,0,-0.1179,-0.5305
+jp-challenge-from-the-darkness,singles,Lt. Surge's Raichu,False,4,0,-0.1214,-0.3274
+jp-bw6-freeze-bolt,singles,Landorus EX - 061/059,False,4,3,0.4897,-0.7751
+jp-bw8-thunder-knuckle,singles,Umbreon (Team Plasma),False,4,3,0.3784,1.1264
+jp-challenge-from-the-darkness,singles,Rocket's Snorlax,False,4,4,0.2052,
+jp-sv8a-terastal-fest-ex,singles,Umbreon (Master Ball Pattern),False,4,3,0.1974,0.1231
+jp-challenge-from-the-darkness,singles,Erika's Venusaur,False,4,4,0.2414,0.6494
+jp-bw8-spiral-force,singles,Latios EX - 054/051,False,4,4,0.8335,-0.2101
+jp-split-earth,singles,Eevee,False,4,4,0.2124,-0.0695
+jp-vending-machine-cards-series-1-blue,singles,Pidgey,False,4,3,0.1029,1.4127
+jp-vending-machine-cards-series-1-blue,singles,Rapidash,False,4,3,0.0321,0.2727
+jp-torchic-constructed-starter-deck,singles,Torchic - 002/019,False,4,4,0.6826,0.7573
+jp-unnumbered-promotional-cards,singles,Venusaur (Trade Please campaign),True,4,4,0.5816,0.3890
+jp-vending-machine-cards-series-1-blue,singles,Doduo,False,4,1,-0.0458,0.1306
+jp-vending-machine-cards-series-1-blue,singles,Pinsir,False,4,4,0.0888,
+jp-vending-machine-cards-series-1-blue,singles,Metapod,False,4,3,0.5129,1.4184
+jp-bw-p-promotional-cards,singles,Umbreon - 115/BW-P,False,4,3,0.1609,0.2760
+jp-expansion-pack,singles,Dragonair,False,4,3,0.1464,
+jp-expansion-pack,singles,Alakazam,False,4,2,0.0333,0.0163
+jp-flight-of-legends,singles,Cloyster,False,4,4,0.1808,-0.1202
+jp-m4-ninja-spinner,singles,Mega Greninja ex - 114/083,True,4,4,0.0590,
+jp-xy-by-collection-y,singles,Blastoise EX - 014/060,False,4,3,0.2780,-0.5897
+jp-m-p-promotional-cards,singles,Mega Slowbro ex - 071/M-P (GYM),False,4,0,-0.1974,
+jp-world-hobby-fair,singles,Mew,False,4,4,0.5953,2.9250
+jp-10th-movie-commemoration-set,singles,Prince of the Sea Manaphy,False,4,2,0.0999,-0.0895
+jp-pokemon-vs,singles,Jasmine's Magneton,False,3,3,0.0944,
+jp-crossing-the-ruins,singles,Tyranitar,False,3,3,0.3377,0.7760
+jp-arceus-lv-x-deck-grass-fire,singles,Arceus LV.X,False,3,3,0.5022,0.2416
+jp-xy-p-xy-promos,singles,Rayquaza EX - 123/XY-P,False,3,3,0.2776,
+jp-crossing-the-ruins,singles,Houndour (HR),False,3,2,0.0363,1.2732
+jp-cp6-expansion-pack-20th-anniversary,singles,Starmie BREAK,False,3,0,-0.0555,-0.0612
+jp-xy-p-xy-promos,singles,Mega Mawile Ex - 186/XY-P,False,3,3,0.8919,
+jp-pt3-beat-of-the-frontier,singles,Moltres,False,3,3,0.4641,
+jp-pt3-beat-of-the-frontier,singles,Garchomp,False,3,1,-0.2286,
+jp-pt3-beat-of-the-frontier,singles,Absol G,False,3,2,0.0141,-0.1753
+jp-vending-machine-cards-series-2-red,singles,Magnemite,False,3,1,-0.0393,
+jp-vending-machine-cards-series-2-red,singles,Marowak,False,3,3,0.1950,0.0209
+jp-pcg-p-promotional-cards,singles,Rota's Weavile - 089/PCG-P,False,3,3,0.5191,
+jp-pokemon-vs,singles,Whitney's Furret,False,3,3,0.3298,
+jp-pokemon-jungle,singles,Flareon,False,3,2,0.0306,0.4290
+jp-infernape-vs-gallade-sp-deck-kit-infernape,singles,Infernape E4 LV.X,False,3,2,0.3140,
+jp-golden-sky-silvery-ocean,singles,Sunflora,False,3,3,0.0243,
+jp-pokemon-vs,singles,Whitney's Wigglytuff,False,3,0,-0.2100,-0.0452
+jp-pcg-p-promotional-cards,singles,Rayquaza (Delta Species) - 103/PCG-P,False,3,1,-0.0372,-0.5639
+jp-ptm-mewtwo-lv-x-collection-pack,singles,Mewtwo LV.X,False,3,3,0.4325,0.4983
+jp-darkness-and-to-light,singles,Dark Espeon,False,3,3,0.4659,1.3664
+jp-pokemon-vs,singles,Rocket's Raikou,False,3,3,0.6498,0.1331
+jp-vending-machine-cards-series-1-blue,singles,Poliwhirl,False,3,3,0.6582,2.6208
+jp-vending-machine-cards-series-1-blue,singles,Rattata,False,3,3,0.0912,
+jp-unnumbered-promotional-cards,singles,Hungry Snorlax,False,3,3,0.3251,1.9915
+jp-unnumbered-promotional-cards,singles,Murkrow,False,3,3,0.1296,0.2296
+jp-vending-machine-cards-series-1-blue,singles,Snorlax,True,3,3,0.3916,2.0554
+jp-base-expansion-pack,singles,Fearow - 124/128,False,3,0,-0.0373,-0.1138
+jp-awakening-legends,singles,Magneton,False,3,1,-0.0802,-0.2938
+jp-awakening-legends,singles,Ampharos,False,3,3,0.3494,
+jp-awakening-legends,singles,Celebi,False,3,3,0.1590,0.7726
+jp-vending-machine-cards-series-3-green,singles,Mewtwo,False,3,3,0.5216,3.7981
+jp-awakening-legends,singles,Starmie,False,3,2,0.1343,0.4536
+jp-vending-machine-cards-series-2-red,singles,Shellder,False,3,3,0.2711,
+jp-s11a-incandescent-arcana,singles,Serperior V - 084/068,False,3,3,0.1341,0.4050
+jp-s12a-vstar-universe,singles,Elesa's Sparkle - 246/172,False,3,1,-0.0668,-0.4245
+jp-s12a-vstar-universe,singles,Raikou V - 218/172,False,3,1,-0.0704,-0.2843
+jp-s3a-legendary-heartbeat,singles,Rayquaza,False,3,3,0.6473,
+jp-shockwave-tyranitar-ex-constructed-standard-deck,singles,Tyranitar ex (Delta Species),False,3,2,0.1936,0.1939
+jp-pcg-p-promotional-cards,singles,Mew - 085/PCG-P,True,3,3,1.1641,
+jp-cp2-legendary-shine-collection,singles,Pikachu EX,False,3,3,0.4433,-0.3679
+jp-cp2-legendary-shine-collection,singles,Reshiram,False,3,3,0.5147,1.6220
+jp-pokemon-vs,singles,Bugsy's Butterfree,False,3,2,0.1939,0.1171
+jp-pcg-p-promotional-cards,singles,Samiya's Mantyke - 137/PCG-P,False,3,3,0.1347,
+jp-pokemon-vs,singles,Brock's Kabutops,False,3,3,0.1670,
+jp-pcg-p-promotional-cards,singles,Charmander (Delta Species) - 132/PCG-P,False,3,1,-0.0641,
+jp-l3-clash-at-the-summit,singles,Rapidash,False,3,3,0.1180,
+jp-m-p-promotional-cards,singles,Lillie's Determination - 007/M-P (GYM),False,3,3,0.3900,-1.0153
+jp-intense-fight-in-the-destroyed-sky,singles,Gyarados,False,3,3,0.6793,
+jp-bw8-spiral-force,singles,Latios EX - 054/051,True,3,3,0.2152,
+jp-challenge-from-the-darkness,singles,Giovanni's Gyarados,False,3,2,0.0035,0.5651
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Phanpy,False,3,3,0.2219,0.3596
+jp-mc-start-deck-100-battle-collection,singles,Scorbunny -745/742,False,3,3,0.1722,
+jp-mc-start-deck-100-battle-collection,singles,Umbreon ex (Mirror Holo),False,3,0,-0.0048,
+jp-battle-theme-deck-victini,singles,Victini - 001/021,False,3,2,0.8596,-0.4147
+jp-bw-p-promotional-cards,singles,Black Kyurem - 216/BW-P,False,3,2,0.2963,
+jp-bw-p-promotional-cards,singles,Eevee - 235/BW-P,False,3,3,0.2755,0.5705
+jp-unnumbered-promotional-cards,singles,Dragonite (Pokemon TCG Game Boy Game),True,3,3,1.1438,
+jp-sv9-battle-partners,singles,Iono's Bellibolt ex - 130/100,False,3,0,-0.3358,-0.7463
+jp-vending-machine-cards-series-1-blue,singles,Bulbasaur,True,3,3,0.8405,
+jp-shiny-collection,singles,Cinccino,False,3,2,0.0248,0.0602
+jp-shiny-collection,singles,Pikachu,False,3,3,0.3718,0.6926
+jp-sm-p-sun-moon-promos,singles,Eevee - 326/SM-P,False,3,2,0.0697,
+jp-sm-p-sun-moon-promos,singles,Gentlemanly Pikachu - 210/SM-P,True,3,3,0.2773,0.5392
+jp-corocoro-promotional-cards,singles,Shining Mew,True,3,3,0.6321,1.3378
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,LaRousse's Munchlax,False,3,3,0.7468,
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,Rebecca's Metagross,False,3,3,0.6649,
+jp-sm10b-sky-legend,singles,Moltres & Zapdos & Articuno GX - 066/054,False,3,3,0.8303,0.7689
+jp-dp-p-promotional-cards,singles,Dialga LV.X - 107/DP-P,False,3,3,0.3700,-0.6852
+jp-pcg-p-promotional-cards,singles,PokePark's Jirachi - 050/PCG-P,False,3,3,0.2092,0.3342
+jp-sm-the-best-of-xy,singles,M Lucario EX - 063/171,False,3,3,0.3632,1.2227
+jp-sm11a-remix-bout,singles,Blastoise & Piplup GX - 069/064,False,3,0,-0.0433,-0.0086
+jp-sm8-super-burst-impact,singles,Suicune GX - 106/095,False,3,3,0.2045,-0.2614
+jp-sm3n-darkness-that-consumes-light,singles,Wicke - 057/051,True,3,2,0.5017,-0.6591
+jp-snp-raichu-break-evolution-pack,singles,Raichu BREAK,False,3,0,-0.1451,-0.1483
+jp-city-gym-decks,singles,Erika's Vileplume,False,3,1,-0.0352,-0.5661
+jp-clash-of-the-blue-sky,singles,Mightyena,False,3,2,0.3949,
+jp-clash-of-the-blue-sky,singles,Ninjask,False,3,3,0.4156,
+jp-sv-p-promotional-cards,singles,Latias - 119/SV-P,False,3,3,0.0698,0.1766
+jp-split-earth,singles,Sandshrew+A78,False,3,3,0.4090,
+jp-flight-of-legends,singles,Marowak,False,3,2,0.0496,
+jp-miracle-of-the-desert,singles,Mawile,False,3,3,0.1827,
+jp-split-earth,singles,Kabuto,False,3,1,-0.0767,-0.3276
+jp-corocoro-promotional-cards,singles,Cleffa,False,3,2,0.0467,
+jp-mysterious-mountains,singles,Lapras,False,3,3,0.4228,
+jp-mysterious-mountains,singles,Machamp - 053/088,False,3,3,0.1413,-0.1561
+jp-dpt-p-promotional-cards,singles,Toxicroak G - 008/DPt-P,False,3,3,0.0711,
+jp-dragon-selection,singles,Rayquaza,False,3,1,-0.0641,-0.3816
+jp-neo-premium-file-2,singles,Charizard,False,3,3,0.3726,0.6947
+jp-sv7-stellar-miracle,singles,Terapagos ex - 130/102,False,3,0,-0.1312,-0.6112
+jp-magma-vs-aqua-two-ambitions,singles,Arcanine,False,3,3,0.5648,-0.0715
+jp-magma-vs-aqua-two-ambitions,singles,Espeon,False,3,3,0.3185,0.2590
+jp-movie-commemoration-vs-pack-aura-s-lucario,singles,Aura's Lucario,False,3,3,0.1562,1.2222
+jp-dp4-dawn-dash,singles,Leafeon LV.X,False,3,3,0.0693,-0.0841
+jp-challenge-from-the-darkness,singles,Koga's Beedrill,False,3,2,0.1192,-0.6450
+jp-challenge-from-the-darkness,singles,Koga's Ninja Trick,False,3,3,1.0430,2.1674
+jp-challenge-from-the-darkness,singles,Imakuni?'s Doduo,False,3,2,0.0958,0.7776
+jp-sv2a-pokemon-card-151,singles,Alakazam ex - 203/165,False,3,3,0.3429,0.2140
+jp-s-p-sword-shield-promos,singles,Shibuya's Pikachu - 002/S-P,False,3,3,0.3749,0.9225
+jp-s-p-sword-shield-promos,singles,Shibuya's Pikachu - 002/S-P,True,3,3,0.2681,0.3603
+jp-rocket-gang,singles,Dark Slowbro,False,3,2,0.1297,
+jp-pt1-galactic-s-conquest,singles,Giratina,False,3,3,1.0792,
+jp-rulers-of-the-heavens,singles,Minun,False,3,3,0.0698,2.0979
+jp-l1-soulsilver-collection,singles,Ninetales,False,3,1,-0.0372,1.4328
+jp-l2-revival-legends,singles,Espeon,False,3,3,0.9007,
+jp-gold-silver-to-a-new-world,singles,Lugia,False,3,3,0.2971,0.5857
+jp-gold-silver-to-a-new-world,singles,Pikachu,False,3,2,0.2915,
+jp-l-p-legends-promos,singles,Raikou - 061/L-P,False,3,3,0.1929,
+jp-l3-clash-at-the-summit,singles,Ditto,False,3,2,0.1282,0.2391
+jp-l3-clash-at-the-summit,singles,Kyogre & Groudon Legend - 071/080,False,3,2,0.2406,-0.1908
+jp-l1-heartgold-collection,singles,Ho-Oh Legend - 015/070,False,3,3,0.2713,
+jp-l-p-legends-promos,singles,Ho-Oh - 048/L-P,False,3,3,0.2363,
+jp-intro-pack-bulbasaur,singles,Venusaur,True,3,3,0.5835,
+jp-base-expansion-pack,singles,Pichu - 082/128,False,3,3,0.7478,
+jp-base-expansion-pack,singles,Pikachu,False,3,3,0.0759,
+jp-intro-pack-squirtle,singles,Wartortle - 3,False,3,3,0.1983,0.1983
+jp-battle-starter-deck-blastoise,singles,Blastoise,False,3,3,0.5656,-0.1301
+jp-intro-pack-neo-totodile,singles,Feraligatr,False,3,3,0.1837,
+jp-intro-pack-squirtle,singles,Blastoise,True,3,1,-0.0377,
+jp-wind-from-the-sea,singles,Victreebel - 011/087,False,3,3,0.5216,0.5216
+jp-bw-p-promotional-cards,singles,Rayquaza - 144/BW-P,False,3,3,0.4781,4.2848
+jp-wind-from-the-sea,singles,Octillery - 040/087,False,3,3,0.0876,0.6083
+jp-base-expansion-pack,singles,Rapidash - 105/128,False,3,3,0.2621,-0.0837
+jp-wind-from-the-sea,singles,Sudowoodo - 058/087,False,3,3,0.7768,
+jp-vending-machine-cards-series-3-green,singles,Seadra,False,2,2,0.1121,0.1335
+jp-vending-machine-cards-series-3-green,singles,Slowbro,False,2,2,0.3877,
+jp-vending-machine-cards-series-3-green,singles,Venonat,False,2,0,-0.0430,
+jp-wind-from-the-sea,singles,Kingdra - 041/087,False,2,2,0.1352,
+jp-base-expansion-pack,singles,Poliwrath - 109/128,False,2,2,0.3938,0.2270
+jp-world-hobby-fair,singles,Mew,True,2,2,0.6293,
+jp-world-hobby-fair,singles,Mewtwo,False,2,2,0.3972,1.4042
+jp-bw-p-promotional-cards,singles,N - 218/BW-P,False,2,2,0.3563,0.3988
+jp-bw4-dark-rush,singles,Darkrai EX - 072/069,False,2,2,0.1961,-0.4417
+jp-bw-p-promotional-cards,singles,Liepard - 066/BW-P,False,2,2,0.1393,
+jp-bw-p-promotional-cards,singles,Lucario - 203/BW-P,False,2,2,0.3044,
+jp-grass-quick-construction-pack,singles,Cacturne ex,False,2,2,0.8301,
+jp-heatran-vs-regigigas-deck-kit,singles,Mewtwo LV.X,False,2,1,0.1172,
+jp-holon-phantom,singles,Latias (Delta Species),False,2,2,0.0425,-0.6257
+jp-holon-research-tower,singles,Mewtwo (Delta Species),False,2,2,0.2975,
+jp-intro-pack-neo-chikorita,singles,Meganium,False,2,2,0.2440,
+jp-japanese-cd-promo,singles,Charizard,True,2,2,0.6130,
+jp-base-expansion-pack,singles,Mewtwo - 086/128,False,2,2,0.3675,
+jp-base-expansion-pack,singles,Ninetales - 104/128,False,2,2,0.4261,-0.2075
+jp-m4-ninja-spinner,singles,Mega Greninja ex - 120/083,True,2,2,0.2963,
+jp-m5-abyss-eye,singles,Gwynn - 117/081,False,2,0,-0.3240,
+jp-m6-storm-emeralda,singles,Mega Rayquaza ex - 113/076,True,2,1,-0.0138,
+jp-m2-inferno-x,singles,Mega Charizard X ex - 116/080,True,2,2,0.3397,0.2122
+jp-l-p-legends-promos,singles,Suicune - 060/L-P,False,2,2,0.4214,1.8222
+jp-garchomp-vs-charizard-sp-deck-kit-charizard,singles,Charizard G,False,2,0,-0.0600,0.3903
+jp-gold-silver-to-a-new-world,singles,Skarmory,False,2,1,-0.0229,-0.5777
+jp-vending-machine-cards-series-1-blue,singles,Fossil Excavation,False,2,2,0.0832,
+jp-vending-machine-cards-series-1-blue,singles,Moon Stone,False,2,2,0.2258,
+jp-vending-machine-cards-series-1-blue,singles,Nidoran f,False,2,1,0.0099,
+jp-bw-p-promotional-cards,singles,Victini - 109/BW-P,False,2,2,0.3382,
+jp-bw-p-promotional-cards,singles,Zekrom - 052/BW-P,False,2,0,-0.0905,
+jp-rocket-gang-strikes-back,singles,Rocket's Wobbuffet,False,2,2,0.0260,
+jp-rulers-of-the-heavens,singles,Plusle,False,2,2,0.6746,
+jp-s-p-sword-shield-promos,singles,Marnie - 140/S-P,False,2,2,0.2326,
+jp-rocket-gang,singles,Grimer,False,2,0,-0.1734,0.0397
+jp-pt1-galactic-s-conquest,singles,Rampardos,False,2,2,0.1288,
+jp-pt2-bonds-to-the-end-of-time,singles,Arcanine,False,2,2,0.2054,0.8780
+jp-pt2-bonds-to-the-end-of-time,singles,Charon's Choice,False,2,2,0.1112,
+jp-challenge-from-the-darkness,singles,Koga's Ditto,False,2,0,-0.0949,0.2041
+jp-challenge-from-the-darkness,singles,Sabrina's Alakazam,False,2,1,-0.0048,0.3926
+jp-sv2a-pokemon-card-151,singles,Gengar (Poke Ball Pattern),False,2,0,-0.2443,
+jp-sv2a-pokemon-card-151,singles,Mew ex - 195/165,False,2,0,-0.2696,-0.4416
+jp-movie-commemoration-vs-pack,singles,Forina's Absol,False,2,2,0.1135,
+jp-movie-commemoration-vs-pack,singles,Forina's Altaria,False,2,2,0.0373,
+jp-movie-commemoration-vs-pack-sea-s-manaphy,singles,Brock's Marshtomp,False,2,2,0.8599,
+jp-dp4-dawn-dash,singles,Glaceon LV.X,False,2,2,0.6592,0.4778
+jp-dp4-dawn-dash,singles,Leafeon,False,2,2,0.0793,
+jp-dp4-moonlit-pursuit,singles,Darkrai,False,2,2,0.1143,
+jp-movie-commemoration-vs-pack,singles,Butler's Dusclops,False,2,2,0.0905,
+jp-m6a-mega-expansion-30th-celebration,singles,Rayquaza EX,False,2,0,-0.6033,
+jp-dp3-shining-darkness,singles,Venusaur,False,2,1,-0.0483,
+jp-dp4-dawn-dash,singles,Gardevoir LV.X,False,2,2,0.6793,0.5667
+jp-magma-vs-aqua-two-ambitions,singles,Team Magma's Houndoom,False,2,2,0.8059,
+jp-mc-start-deck-100-battle-collection,singles,Larry's Staraptor -756/742,False,2,0,-0.1137,
+jp-mc-start-deck-100-battle-collection,singles,Marill -748/742,False,2,2,0.0131,
+jp-m6a-mega-expansion-30th-celebration,singles,Mew ex - 135/103,False,2,0,-0.4650,
+jp-sv8a-terastal-fest-ex,singles,Flareon (Master Ball Pattern),False,2,0,-0.1555,-0.6862
+jp-sv4a-shiny-treasure-ex,singles,Pikachu - 236/190,False,2,1,0.0350,
+jp-corocoro-promotional-cards,singles,Hama-chan's Slowking,False,2,2,0.1129,0.8103
+jp-southern-island,singles,Tentacruel,False,2,2,0.3113,
+jp-split-earth,singles,Flareon - 017/088,False,2,2,0.2953,
+jp-corocoro-promotional-cards,singles,Erika's Dratini,False,2,1,2.6111,0.7425
+jp-neo-premium-file-3,singles,Ho-oh,False,2,1,0.0052,
+jp-offense-and-defense-of-the-furthest-ends,singles,Heracross (Delta Species),False,2,1,-0.0207,
+jp-mudkip-constructed-starter-deck,singles,Mudkip - 003/019,False,2,2,0.3637,
+jp-neo-premium-file-1,singles,Feraligatr,False,2,1,-0.0490,
+jp-movie-commemoration-random-pack,singles,Meowth M - 017/022,False,2,2,0.3823,1.2543
+jp-movie-commemoration-random-pack,singles,Spiky-eared Pichu M - 009/022,False,2,2,0.4790,1.0008
+jp-movie-commemoration-random-pack,singles,Spiky-eared Pichu M - 011/022,False,2,2,0.2486,-0.1274
+jp-feraligatr-constructed-starter-deck,singles,Feraligatr ex,False,2,2,0.4060,0.5504
+jp-sv-p-promotional-cards,singles,Detective Pikachu - 098/SV-P,True,2,2,0.4095,0.3857
+jp-sv-p-promotional-cards,singles,Eevee - 062/SV-P,False,2,2,0.2975,0.5917
+jp-sv-p-promotional-cards,singles,Hiroshima's Pikachu - 261/SV-P,True,2,2,0.6937,0.1631
+jp-sv-p-promotional-cards,singles,Quagsire - 122/SV-P,False,2,2,0.2172,-0.5777
+jp-smd-ash-vs-team-rocket-deck-kit,singles,Stufful,False,2,2,0.0352,
+jp-city-gym-decks,singles,Lt. Surge,False,2,1,0.1152,
+jp-corocoro-promotional-cards,singles,Blaine's Growlithe,False,2,2,0.1119,0.1119
+jp-sm9-tag-bolt,singles,Latias & Latios GX - 114/095,False,2,2,0.1918,0.4494
+jp-sm-p-sun-moon-promos,singles,Yokohama's Pikachu - 283/SM-P,True,2,2,0.5631,
+jp-sm0-pikachu-s-new-friends,singles,Pikachu,False,2,1,-0.1963,-0.7643
+jp-sm10-double-blaze,singles,Snorlax,False,2,2,0.0820,0.2485
+jp-sm11a-remix-bout,singles,Venusaur & Snivy GX - 065/064,False,2,0,-0.1132,
+jp-darkness-and-to-light,singles,Dark Scizor,False,2,0,-0.0631,-0.0551
+jp-darkness-and-to-light,singles,Dark Tyranitar,False,2,2,0.1889,0.1605
+jp-darkness-and-to-light,singles,Light Azumarill,False,2,2,0.3289,-0.4889
+jp-dp-p-promotional-cards,singles,Darkrai - 046/DP-P,False,2,2,0.2220,
+jp-darkness-and-to-light,singles,Dark Houndoom,False,2,1,0.0333,0.2853
+jp-dpt-p-promotional-cards,singles,Lucario - 015/DPt-P,False,2,2,0.2143,-0.0776
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,Rafe's Blaziken,False,2,2,0.8831,
+jp-dp4-moonlit-pursuit,singles,Rotom,False,2,2,0.2278,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Misty & Lorelei - 191/173,True,2,2,0.5079,0.5643
+jp-sm3-shining-legends,singles,Shining Arceus,False,2,2,0.5720,
+jp-sm11b-dream-league,singles,Reshiram & Zekrom GX - 036/049,False,2,2,0.1925,0.2145
+jp-shiny-collection,singles,Kirlia,False,2,2,0.5313,0.2480
+jp-sm-p-sun-moon-promos,singles,Cherry Blossom Afro Pikachu - 211/SM-P,True,2,2,0.5016,0.6963
+jp-pokemon-vs,singles,Bruno's Steelix,True,2,2,0.8596,0.9776
+jp-bw-p-promotional-cards,singles,Battle City - 107/BW-P,False,2,2,0.7846,
+jp-sv9-battle-partners,singles,Volcanion ex - 124/100,False,2,0,-0.5017,-0.8195
+jp-the-town-on-no-map,singles,Blissey - 066/092,False,2,2,4.1928,
+jp-the-town-on-no-map,singles,Eevee,False,2,1,-0.0124,
+jp-bw6-freeze-bolt,singles,Cheren,True,2,2,0.3926,
+jp-sv8a-terastal-fest-ex,singles,Leafeon (Master Ball Pattern),False,2,0,-0.2548,-0.6864
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Chinchou,False,2,1,0.1639,-0.0148
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Marill,False,2,2,0.3156,-0.3710
+jp-magma-vs-aqua-two-ambitions,singles,Jolteon,False,2,2,0.4173,
+jp-ex-battle-boost,singles,Charizard,False,2,2,0.1389,-0.4831
+jp-expansion-pack,singles,Blastoise,True,2,2,0.4679,
+jp-expansion-pack,singles,Jynx,False,2,1,0.1161,
+jp-mc-start-deck-100-battle-collection,singles,Mightyena -753/742,False,2,0,-0.1143,
+jp-intense-fight-in-the-destroyed-sky,singles,Regigigas,False,2,1,0.0010,
+jp-l2-revival-legends,singles,Steelix,False,2,0,-0.6873,
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Sandshrew,False,2,2,0.0448,
+jp-leaders-stadium,singles,Rocket's Scyther,False,2,2,0.1584,0.6180
+jp-m1l-mega-brave,singles,Lillie's Determination - 091/063,False,2,2,0.3520,
+jp-pokemon-vs,singles,Bugsy's Technical Machine 01,False,2,0,-0.2374,
+jp-play-promotional-cards,singles,Minun,False,2,2,0.4226,0.2709
+jp-pokemon-vs,singles,Falkner's Delibird,False,2,2,0.4366,
+jp-pokemon-vs,singles,Falkner's Skarmory,False,2,1,0.0676,1.4349
+jp-pokemon-vs,singles,Clair's Dragonite,False,2,2,0.3845,1.0536
+jp-pcg-p-promotional-cards,singles,Latias (Delta Species) - 120/PCG-P,False,2,2,0.0684,
+jp-pcg-p-promotional-cards,singles,Mewtwo (Delta Species) - 107/PCG-P,False,2,2,0.1350,
+jp-pcg-p-promotional-cards,singles,Phanpy - 071/PCG-P,False,2,2,0.7707,
+jp-offense-and-defense-of-the-furthest-ends,singles,Nidoqueen (Delta Species),False,2,2,0.0518,
+jp-cp4-premium-champion-pack,singles,Cubone,False,2,2,0.2903,
+jp-cp4-premium-champion-pack,singles,Giratina EX,False,2,0,-0.2520,
+jp-cp4-premium-champion-pack,singles,Primal Groudon EX,False,2,2,0.3585,0.5003
+jp-cp2-legendary-shine-collection,singles,Arceus,False,2,2,0.1407,-0.1033
+jp-cp2-legendary-shine-collection,singles,Hoopa EX,False,2,1,-0.0772,
+jp-s11a-incandescent-arcana,singles,Serena - 081/068,False,2,1,-0.0060,-0.2815
+jp-s11a-incandescent-arcana,singles,Serena - 089/068,False,2,0,-0.1501,
+jp-s12a-vstar-universe,singles,Giratina VSTAR - 261/172,True,2,2,0.3228,
+jp-s1a-vmax-rising,singles,Sonia - 077/070,False,2,2,0.3844,0.4728
+jp-s5i-single-strike-master,singles,Single Strike Urshifu V - 075/070,False,2,2,0.1614,
+jp-s12a-vstar-universe,singles,Turtwig - 206/172,False,2,0,-0.2447,-0.6250
+jp-base-expansion-pack,singles,Magikarp,False,2,2,0.1042,1.0239
+jp-base-expansion-pack,singles,Alakazam - 116/128,False,2,2,0.6734,0.7619
+jp-base-expansion-pack,singles,Arbok - 067/128,False,2,1,0.0435,
+jp-base-expansion-pack,singles,Arbok - 099/128,False,2,2,0.6342,
+jp-vending-machine-cards-series-2-red,singles,Seel,False,2,2,0.0466,
+jp-base-expansion-pack,singles,Cubone,False,2,2,0.2846,0.5508
+jp-base-expansion-pack,singles,Machamp - 121/128,False,2,2,0.8312,-0.1202
+jp-awakening-legends,singles,Blissey,False,2,2,0.6660,
+jp-xy-p-xy-promos,singles,Ash-Greninja EX - 290/XY-P,True,2,2,0.3794,
+jp-adv-p-promotional-cards,singles,Torchic - 018/ADV-P,False,2,2,0.1876,
+jp-aqua-deck-kit,singles,Raikou ex,False,2,0,-0.0388,
+jp-arceus-lv-x-deck-grass-fire,singles,Arceus - 005/017,False,2,1,0.0513,
+jp-how-i-became-a-pokemon-card,singles,Mankey,False,2,2,0.4564,
+jp-vending-machine-cards-series-1-blue,singles,Weedle,False,2,2,0.2450,
+jp-bw5-dragon-blast,singles,Giratina EX - 039/050,False,2,2,0.2764,-0.3351
+jp-the-town-on-no-map,singles,Suicune - 031/092,False,2,2,0.3236,
+jp-the-town-on-no-map,singles,Zapdos - 037/092,False,2,1,0.0121,-0.5158
+jp-theater-limited-vs-pack,singles,Alto Mare's Aerodactyl,False,2,2,0.1096,0.3090
+jp-unnumbered-promotional-cards,singles,Blastoise,False,2,2,0.4579,
+jp-unnumbered-promotional-cards,singles,Venusaur (Trade Please campaign),False,2,2,0.9390,0.1223
+jp-darkness-and-to-light,singles,Dark Espeon,True,2,2,1.5581,
+jp-rayquaza-constructed-starter-deck,singles,Rayquaza ex,False,2,2,0.0693,0.0693
+jp-darkness-and-to-light,singles,Dark Ampharos,False,2,2,0.0920,1.3588
+jp-pokemon-vs,singles,Pryce's Sneasel,False,2,2,0.4839,0.1002
+jp-pokemon-vs,singles,Whitney's Clefable,False,2,0,-0.1502,-0.0962
+jp-pokemon-vs,singles,Will's Xatu,False,2,2,0.0285,
+jp-ppp-promotional-cards,singles,Manaphy,False,2,0,-0.0641,-0.6047
+jp-pokemon-vs,singles,Morty's Murkrow,False,2,2,0.5712,1.5341
+jp-pokemon-vs,singles,Morty's Ninetales,False,2,2,0.3303,2.0509
+jp-dp1-space-time-creation,singles,Empoleon LV.X,False,2,2,0.2339,0.0987
+jp-dp2-secret-of-the-lakes,singles,Tyranitar,False,2,2,0.5775,
+jp-pokemon-jungle,singles,Nidoqueen,False,2,1,-0.0343,
+jp-intense-fight-in-the-destroyed-sky,singles,Charmander,False,2,2,0.1618,-0.6049
+jp-vending-machine-cards-series-2-red,singles,Lapras,False,2,2,0.5073,
+jp-vending-machine-cards-series-2-red,singles,Omanyte,False,2,2,0.1783,0.4905
+jp-l1-soulsilver-collection,singles,Pichu,False,2,2,0.5191,0.7674
+jp-holon-research-tower-fire-quarter-deck,singles,Flareon ex,False,2,2,0.7412,0.0468
+jp-vending-machine-cards-series-3-green,singles,3 vs 3 Dugtrio Team Battle,False,2,0,-0.1177,1.0403
+jp-vending-machine-cards-series-3-green,singles,Haunter (Nobuyuki Habu),False,2,2,0.1229,1.3004
+jp-vending-machine-cards-series-2-red,singles,Hitmonlee,False,2,2,0.0623,0.1612
+jp-xy7-bandit-ring,singles,Mega Sceptile EX - 008/081,False,2,2,0.3042,
+jp-xyc-super-legend-set-xerneas-ex-yveltal-ex,singles,Yveltal EX - 006/023,False,2,2,0.3528,0.4319
+jp-adv-expansion-pack,singles,Chansey ex,False,2,1,0.1144,-0.4759
+jp-pt3-beat-of-the-frontier,singles,Murkrow,False,2,1,-0.3297,
+jp-pt1-galactic-s-conquest,singles,Drapion LV.X,False,2,2,0.3344,
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Keldeo - 014/036,False,2,2,0.1212,-0.1173
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Manaphy - 012/036,False,2,2,0.4532,0.9276
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Meloetta - 019/036,False,2,2,0.4683,
+jp-xy-p-xy-promos,singles,Mega Diancie EX - 093/XY-P,False,2,2,0.1382,
+jp-crossing-the-ruins,singles,Dark Raichu,False,2,2,0.6179,0.7590
+jp-crossing-the-ruins,singles,Espeon,False,2,2,0.3040,0.8984
+jp-xy-p-xy-promos,singles,Mega Salamence Ex - 257/XY-P,False,2,2,0.2447,0.3964
+jp-xy-p-xy-promos,singles,Rayquaza - 232/XY-P,True,2,2,0.9980,
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Darkrai - 024/036,False,2,2,0.4365,
+jp-cp6-expansion-pack-20th-anniversary,singles,Charizard EX - 012/087,False,2,1,-0.0470,
+jp-cp6-expansion-pack-20th-anniversary,singles,Exeggutor,False,2,0,-0.2511,-0.2506
+jp-pokemon-vs,singles,Lance's Kingdra,False,2,2,0.3317,0.3971
+jp-pokemon-vs,singles,Morty's Gengar,True,2,2,0.8863,0.7430
+jp-vending-machine-cards-series-2-red,singles,Sandshrew,False,2,1,0.0513,
+jp-pokemon-vs,singles,Jasmine's Raichu,False,2,2,0.5817,
+jp-xy10-awakening-psychic-king,singles,Glaceon EX - 018/078,False,1,1,0.4250,
+jp-adv-p-promotional-cards,singles,Flygon - 032/ADV-P,False,1,1,0.1864,
+jp-adv-p-promotional-cards,singles,May's Torchic - 037/ADV-P,False,1,1,0.1192,0.4226
+jp-adv-p-promotional-cards,singles,Torchic - 004/ADV-P,False,1,0,-0.8680,0.2463
+jp-awakening-legends,singles,Aerodactyl,False,1,1,0.4264,0.9487
+jp-awakening-legends,singles,Ho-Oh,True,1,1,0.2871,
+jp-xy-p-xy-promos,singles,Hawlucha EX - 038/XY-P,False,1,1,0.6601,
+jp-base-expansion-pack,singles,Butterfree - 066/128,False,1,1,0.1880,
+jp-base-expansion-pack,singles,Clefable - 125/128,False,1,1,0.1799,0.4923
+jp-base-expansion-pack,singles,Dragonite - 094/128,False,1,1,0.4285,
+jp-base-expansion-pack,singles,Dugtrio - 120/128,False,1,0,-0.0412,-0.0368
+jp-base-expansion-pack,singles,Kingler - 111/128,False,1,1,0.0706,
+jp-awakening-legends,singles,Kingdra,False,1,1,0.1036,0.4278
+jp-awakening-legends,singles,Misdreavus,False,1,0,-0.0100,
+jp-awakening-legends,singles,Suicune,False,1,1,0.2805,0.6025
+jp-vending-machine-cards-series-3-green,singles,Mewtwo,True,1,1,0.5521,
+jp-vending-machine-cards-series-3-green,singles,Nidorina,False,1,1,0.0107,
+jp-vending-machine-cards-series-3-green,singles,Nidorino,False,1,1,0.2448,
+jp-vending-machine-cards-series-3-green,singles,Pidgeotto,False,1,1,0.1054,
+jp-base-expansion-pack,singles,Magby - 107/128,False,1,1,0.2184,
+jp-base-expansion-pack,singles,Meganium - 102/128,False,1,1,0.2728,0.2718
+jp-base-expansion-pack,singles,Poliwhirl,False,1,0,-0.1414,
+jp-intro-pack-squirtle,singles,Wartortle - 10,False,1,1,0.3514,
+jp-japanese-cd-promo,singles,Venusaur,True,1,1,0.2866,
+jp-vending-machine-cards-series-2-red,singles,Grimer,False,1,1,0.4509,
+jp-vending-machine-cards-series-2-red,singles,Machop,False,1,0,-0.0217,0.6570
+jp-holon-research-tower-lightning-quarter-deck,singles,Jolteon ex,False,1,1,0.3632,-0.1641
+jp-how-i-became-a-pokemon-card,singles,Jynx,False,1,1,0.3250,
+jp-how-i-became-a-pokemon-card,singles,Mankey,True,1,1,0.6722,
+jp-intense-fight-in-the-destroyed-sky,singles,Gengar,False,1,1,0.1771,
+jp-golden-sky-silvery-ocean,singles,Porygon2,False,1,1,0.9721,
+jp-holon-research-tower,singles,Drowzee,False,1,1,0.2345,
+jp-m2a-high-class-pack-mega-dream-ex,singles,Mega Gengar ex - 230/193,False,1,1,0.5707,-0.5173
+jp-m2a-high-class-pack-mega-dream-ex,singles,Mega Hawlucha ex - 239/193,False,1,0,-0.4061,-0.4923
+jp-m3-nihil-zero,sealed,Mega Special Card Set: Mega Gallade ex,False,1,1,0.0721,
+jp-m4-ninja-spinner,singles,AZ's Tranquility - 118/083,False,1,0,-0.5401,-0.9447
+jp-vending-machine-cards-series-3-green,singles,Deck Exchange,False,1,1,0.2876,
+jp-vending-machine-cards-series-3-green,singles,Kadabra (Shin-ichi Yoshida),False,1,0,-0.1723,
+jp-vending-machine-cards-series-3-green,singles,Kingler,False,1,1,0.3855,
+jp-awakening-legends,singles,Houndoom,False,1,1,0.3237,1.0306
+jp-m4-ninja-spinner,singles,Roxie's Performance - 119/083,False,1,0,-0.5451,-0.9748
+jp-m5-abyss-eye,singles,Gwynn - 111/081,False,1,0,-0.5249,
+jp-m5-abyss-eye,singles,Mega Darkrai ex - 118/081,True,1,1,0.2045,
+jp-m6a-mega-expansion-30th-celebration,singles,Darkrai & Cresselia Legend (Top),False,1,0,-0.7452,
+jp-m6a-mega-expansion-30th-celebration,singles,Greninja ex - 125/103,False,1,0,-0.6933,
+jp-m6a-mega-expansion-30th-celebration,singles,Metagross,False,1,0,-0.4830,
+jp-m1s-mega-symphonia,singles,Mega Kangaskhan ex - 089/063,False,1,1,0.0346,-0.1897
+jp-m2-inferno-x,singles,Rotom ex - 112/080,False,1,0,-0.6427,-0.8322
+jp-bw6-cold-flare,singles,Blastoise,False,1,1,0.4917,
+jp-bw6-cold-flare,singles,Keldeo EX - 061/059,False,1,1,0.2038,0.0916
+jp-vending-machine-cards-series-1-blue,singles,Geodude,False,1,0,-0.0628,
+jp-gold-silver-to-a-new-world,singles,Slowking,False,1,0,-0.3238,-0.4468
+jp-l-p-legends-promos,singles,Shopping Pikachu,False,1,1,0.3045,-0.2894
+jp-l1-heartgold-collection,singles,Arcanine,False,1,1,0.5028,
+jp-l1-heartgold-collection,singles,Blissey - 054/070,False,1,0,-0.0849,
+jp-l1-heartgold-collection,singles,Slowking,False,1,0,-0.0730,-1.1396
+jp-pokemon-vs,singles,Lance's Gyarados,False,1,1,0.5547,1.3479
+jp-ptr-regigigas-lv-x-collection-pack,singles,Time-Space Distortion,False,1,1,0.3881,
+jp-pts-shaymin-lv-x-collection-pack,singles,Eevee,False,1,1,1.2914,
+jp-pts-shaymin-lv-x-collection-pack,singles,Pikachu,False,1,1,0.0240,
+jp-random-constructed-starter-decks-venusaur-charizard-blastoise,singles,Venusaur ex,False,1,1,0.8017,
+jp-rocket-gang,singles,Dark Arbok,False,1,0,-0.2354,
+jp-pt4-advent-of-arceus,singles,Arceus - 076/090,False,1,1,1.8190,
+jp-pt4-advent-of-arceus,singles,Froslass,False,1,1,0.0448,
+jp-pokemon-vs,singles,Whitney's Lickitung,False,1,1,0.1204,
+jp-pokemon-vs,singles,Will's Slowking,False,1,1,0.1387,1.6123
+jp-pokemon-web,singles,Nidorino,False,1,1,0.0117,
+jp-ppp-promotional-cards,singles,Piplup,False,1,1,0.0802,0.2531
+jp-pokemon-vs,singles,Rocket's Entei,False,1,0,-0.7038,
+jp-pokemon-vs,singles,Rocket's Tyranitar,True,1,1,1.3106,
+jp-pokemon-vs,singles,Rocket's Wobbuffet,False,1,1,0.7411,0.2253
+jp-pokemon-vs,singles,Lance's Dragonite,False,1,1,1.7145,1.9959
+jp-pokemon-e-starter-deck,singles,Bulbasaur - 002/029,False,1,1,0.5390,
+jp-pokemon-e-starter-deck,singles,Chikorita - 005/029,False,1,1,0.7771,
+jp-pokemon-jungle,singles,Mr. Mime,False,1,0,-0.0768,
+jp-pokemon-jungle,singles,Pidgeot,False,1,0,-0.0927,
+jp-dp-p-promotional-cards,singles,Pikachu - 095/DP-P,False,1,1,0.4276,
+jp-dp1-space-time-creation,singles,Dialga,False,1,1,0.2782,
+jp-dp1-space-time-creation,singles,Infernape LV.X,False,1,0,-0.0836,
+jp-dp2-secret-of-the-lakes,singles,Garchomp,False,1,0,-0.0430,
+jp-s-p-sword-shield-promos,singles,Lugia V - 324/S-P,False,1,0,-0.0209,
+jp-s-p-sword-shield-promos,singles,Pikachu - 208/S-P,False,1,1,0.1181,0.8390
+jp-s-p-sword-shield-promos,singles,Rescue Team DX's Pikachu - 036/S-P,True,1,1,0.4563,0.6806
+jp-rocket-gang-strikes-back,singles,Dark Ampharos,False,1,1,0.2707,
+jp-rulers-of-the-heavens,singles,Dratini,False,1,1,0.2881,
+jp-rulers-of-the-heavens,singles,Shedinja,False,1,1,0.3620,
+jp-ptm-mewtwo-lv-x-collection-pack,singles,Time-Space Distortion,False,1,1,0.1497,
+jp-ptr-regigigas-lv-x-collection-pack,singles,Regigigas LV.X,False,1,1,0.0283,
+jp-cp3-pokekyun-collection,singles,Raichu,False,1,1,0.2548,
+jp-cp3-pokekyun-collection,singles,Wobbuffet,False,1,0,-0.0262,
+jp-cp4-premium-champion-pack,singles,Gengar EX,False,1,1,0.2881,
+jp-cp4-premium-champion-pack,singles,Groudon EX,False,1,1,0.0095,
+jp-cp4-premium-champion-pack,singles,Mega Beedrill EX,False,1,1,0.3105,
+jp-cp3-pokekyun-collection,singles,Altaria,False,1,1,0.8090,0.9921
+jp-cp3-pokekyun-collection,singles,Charmander,False,1,0,-0.1460,0.6280
+jp-cp3-pokekyun-collection,singles,Diancie,False,1,1,0.0197,
+jp-s12a-vstar-universe,singles,Glaceon VSTAR,False,1,1,0.1028,
+jp-s12a-vstar-universe,singles,Hisuian Zoroark VSTAR - 234/172,False,1,0,-0.0124,-0.0563
+jp-s12a-vstar-universe,singles,Mew - 183/172,False,1,1,0.1352,0.5908
+jp-s10a-dark-phantasma,singles,Pikachu - 073/071,False,1,1,0.2690,
+jp-s10b-pokemon-go,singles,Mewtwo VSTAR - 091/071,False,1,1,0.1406,
+jp-s10p-space-juggler,singles,Origin Forme Palkia VSTAR - 081/067,False,1,0,-0.1404,-0.2614
+jp-s11a-incandescent-arcana,singles,Alolan Vulpix VSTAR - 087/068,False,1,0,-0.2129,
+jp-s12a-vstar-universe,singles,Charizard V - 211/172,False,1,1,0.0110,0.4324
+jp-s8a-25th-anniversary-collection,singles,Mew - 002/028 (Mirror Holofoil),False,1,0,-0.0064,
+jp-s12a-vstar-universe,singles,Suicune V - 215/172,False,1,1,0.1738,
+jp-s12a-vstar-universe,singles,Zeraora VMAX - 219/172,False,1,1,0.0517,
+jp-s1h-shield,singles,Snorlax VMAX - 046/060,False,1,0,-0.0183,0.1901
+jp-s1h-shield,singles,Snorlax VMAX - 070/060,False,1,1,0.1758,
+jp-s1w-sword,singles,Lapras VMAX - 069/060,False,1,1,0.0574,
+jp-s12a-vstar-universe,singles,Deoxys VMAX,False,1,0,-0.1710,
+jp-s12a-vstar-universe,singles,Deoxys VSTAR,False,1,1,0.1544,
+jp-pt4-advent-of-arceus,singles,Salamence,False,1,0,-0.1762,-0.4241
+jp-ptm-mewtwo-lv-x-collection-pack,singles,Lucario,False,1,1,0.1981,
+jp-s5a-peerless-fighters,singles,Galarian Zapdos V - 076/070,False,1,1,0.0512,0.0739
+jp-s5a-peerless-fighters,singles,Klara - 090/070,False,1,0,-0.0373,
+jp-s5i-single-strike-master,singles,Phoebe - 080/070,False,1,1,0.0596,0.0249
+jp-s5r-rapid-strike-master,singles,Cheryl,False,1,0,-0.2017,
+jp-s6a-eevee-heroes,singles,Jolteon V - 079/069,False,1,1,0.1853,0.0893
+jp-s7r-blue-sky-stream,singles,Shauna - 077/067,False,1,1,0.0260,0.0224
+jp-s9-star-birth,singles,Cynthia's Ambition - 114/100,False,1,0,-0.1176,
+jp-shiny-collection,singles,Gardevoir,False,1,1,0.4498,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Sightseer - 192/173,True,1,1,0.7710,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Umbreon & Darkrai GX - 181/173,True,1,1,0.2822,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Welder - 200/173,False,1,1,0.1178,
+jp-sm1m-collection-moon,singles,Umbreon GX - 063/060,False,1,1,0.6165,
+jp-sm1s-collection-sun,singles,Espeon GX - 068/060,False,1,0,-0.0590,-0.2377
+jp-sm3-shining-legends,singles,Entei GX - 073/072,False,1,1,0.3962,0.3226
+jp-pokemon-vs,singles,Bruno's Hitmontop,False,1,1,0.2648,0.4480
+jp-pokemon-vs,singles,Bugsy's Beedrill,False,1,1,0.0034,0.9889
+jp-pokemon-vs,singles,Chuck's Donphan,False,1,0,-0.1282,
+jp-corocoro-promotional-cards,singles,Sabrina's Abra,False,1,0,-0.1946,
+jp-corocoro-promotional-cards,singles,Togepi,False,1,0,-0.0017,
+jp-s8b-vmax-climax,singles,Acerola's Premonition - 255/184,False,1,0,-0.2203,
+jp-s8b-vmax-climax,singles,Friends in Galar - 258/184,False,1,0,-0.0182,-0.0990
+jp-s8b-vmax-climax,singles,Mimikyu V - 233/184,False,1,1,0.0717,0.3241
+jp-p-promotional-cards,singles,Pikachu - 004/P,False,1,1,0.2872,
+jp-pcg-p-promotional-cards,singles,Blastoise - 001/PCG-P,False,1,1,0.3833,
+jp-pokemon-vs,singles,Clair's Blastoise,False,1,1,0.6576,0.8591
+jp-pokemon-vs,singles,Falkner's Pidgeot,False,1,1,0.2316,
+jp-pokemon-vs,singles,Janine's Crobat,False,1,1,0.2423,
+jp-pokemon-vs,singles,Jasmine's Ampharos,False,1,1,0.2400,1.6325
+jp-pokemon-vs,singles,Jasmine's Electabuzz,False,1,1,0.3934,
+jp-pokemon-vs,singles,Blaine's Typhlosion,False,1,1,0.6583,1.5055
+jp-cp3-pokekyun-collection,singles,Jirachi,False,1,1,0.0373,0.0828
+jp-sm-p-sun-moon-promos,singles,Alolan Vulpix - 206/SM-P,False,1,1,0.1871,-0.0682
+jp-pcg-p-promotional-cards,singles,Mew - 085/PCG-P,False,1,1,0.7822,0.7822
+jp-pcg-p-promotional-cards,singles,Mew - 091/PCG-P,False,1,1,2.0429,
+jp-offense-and-defense-of-the-furthest-ends,singles,Kingdra ex (Delta Species),False,1,1,0.8902,
+jp-offense-and-defense-of-the-furthest-ends,singles,Snorlax (Delta Species),False,1,1,0.2863,
+jp-p-promotional-cards,singles,Celebi - 006/P,False,1,1,0.4362,
+jp-p-promotional-cards,singles,Larvitar - 005/P,False,1,1,0.5202,
+jp-darkness-and-to-light,singles,Light Dragonite,False,1,1,0.5464,
+jp-darkness-and-to-light,singles,Light Slowbro,False,1,1,0.0203,
+jp-pcg-p-promotional-cards,singles,Deoxys - 017/PCG-P,False,1,1,0.0711,
+jp-pcg-p-promotional-cards,singles,LaRousse's Munchlax - 020/PCG-P,False,1,1,0.1352,
+jp-sm10b-sky-legend,singles,Rowlet & Alolan Exeggutor GX - 056/054,False,1,1,0.1881,0.4172
+jp-sm11-miracle-twin,singles,Mewtwo & Mew GX - 029/094,False,1,0,-0.0044,
+jp-sm11a-remix-bout,singles,Blastoise & Piplup GX - 016/064,False,1,1,0.2280,0.4566
+jp-sm11b-dream-league,singles,Lillie's Full Force - 068/049,True,1,1,0.7937,0.7637
+jp-dpt-gift-box-piplup,singles,Piplup,False,1,0,-0.1737,
+jp-darkness-and-to-light,singles,Psyduck,False,1,0,-0.1547,
+jp-dialga-lv-x-constructed-standard-deck,singles,Dialga LV.X,False,1,1,0.3863,
+jp-dp-p-promotional-cards,singles,Bidoof - 014/DP-P,False,1,1,0.1356,
+jp-dp-p-promotional-cards,singles,Charmander - 124/DP-P,False,1,1,0.2419,
+jp-dp-p-promotional-cards,singles,Luxray - 086/DP-P,False,1,1,0.5597,
+jp-dp-p-promotional-cards,singles,Palkia LV.X - 105/DP-P,False,1,1,0.1772,2.0604
+jp-darkness-and-to-light,singles,Dark Typhlosion,False,1,1,0.0834,
+jp-entry-pack-dpt-giratina,singles,Giratina,False,1,1,0.6273,
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,Sid's Blastoise,False,1,1,0.3186,
+jp-movie-commemoration-vs-pack-sky-splitting-deoxys,singles,Sky-Splitting Deoxys - 001/019,False,1,1,1.7664,
+jp-dp4-moonlit-pursuit,singles,Swampert,False,1,1,0.0262,
+jp-dp5-cry-from-the-mysterious,singles,Rayquaza,True,1,0,-0.6103,
+jp-dp5-temple-of-anger,singles,Luxray,False,1,0,-0.0982,
+jp-dp5-temple-of-anger,singles,Porygon-Z LV.X,False,1,1,0.4310,
+jp-dpt-gift-box-pikachu,singles,Pikachu,False,1,1,0.3138,
+jp-sm3n-darkness-that-consumes-light,singles,Super Scoop Up - 062/051,False,1,1,0.2887,
+jp-sm11b-dream-league,singles,Vileplume GX - 062/049,False,1,1,0.1709,0.2548
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Espeon & Deoxys GX - 177/173,False,1,1,0.2483,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Hapu,False,1,0,-0.2204,-0.2921
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Jirachi GX - 214/173,False,1,1,0.4266,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Mewtwo & Mew GX - 052/173,False,1,1,0.0888,
+jp-sm12a-tag-team-gx-tag-all-stars,singles,Reshiram & Charizard GX - 016/173,False,1,0,-0.0445,
+jp-sm10b-sky-legend,singles,Moltres & Zapdos & Articuno GX - 060/054,True,1,1,0.4736,
+jp-sm6b-champion-road,singles,Articuno GX - 067/066,False,1,0,-0.5589,
+jp-sm6b-champion-road,singles,Bill's Maintenance - 076/066,False,1,1,0.0117,-0.3403
+jp-sv-p-promotional-cards,singles,Umbreon - 067/SV-P,True,1,1,0.3645,0.5421
+jp-sv11b-black-bolt,singles,Seismitoad - 109/086,False,1,1,0.1025,0.3993
+jp-sv11b-black-bolt,singles,Solosis - 123/086,False,1,0,-0.2985,-0.4355
+jp-sv11b-black-bolt,singles,Victini - 097/086,False,1,0,-0.6416,-0.6955
+jp-sv1a-triplet-beat,sealed,Triple Beat Booster Box,False,1,1,0.3649,0.8298
+jp-sv1v-violet-ex,singles,Miriam - 105/078,False,1,1,0.3424,
+jp-sm8b-gx-ultra-shiny,singles,Quagsire - 170/150,False,1,1,0.1803,
+jp-sm9-tag-bolt,singles,Eevee & Snorlax GX - 106/095,False,1,1,0.2928,0.2684
+jp-sm9-tag-bolt,singles,Gengar & Mimikyu GX - 038/095,False,1,1,0.6465,
+jp-sm4-gx-battle-boost,singles,Pikachu,False,1,1,0.8503,
+jp-sm4s-awakened-heroes,singles,Gengar,False,1,1,0.4233,
+jp-sm5-ultra-force,singles,Arceus Prism Star,False,1,0,-0.0033,
+jp-sm6-forbidden-light,singles,Eevee - 070/094,False,1,0,-0.0975,
+jp-sm6-forbidden-light,singles,Xerneas GX - 106/094,False,1,1,0.0324,-0.1645
+jp-sm9b-full-metal-wall,singles,Lucario & Melmetal GX - 059/054,False,1,1,0.3520,
+jp-smd-ash-vs-team-rocket-deck-kit,singles,Team Rocket's Harassment,False,1,1,0.6943,1.2835
+jp-smp2-great-detective-pikachu,singles,Greninja GX,False,1,0,-0.0969,
+jp-southern-island,singles,Butterfree,False,1,1,0.3155,
+jp-sm7-sky-splitting-charisma,singles,Altaria GX - 108/096,False,1,1,0.1794,
+jp-sm7b-fairy-rise,singles,Mimikyu GX - 060/050,True,1,1,0.2681,-0.2676
+jp-sm8-super-burst-impact,singles,Tyranitar GX - 107/095,False,1,1,0.4060,1.1267
+jp-sm8b-gx-ultra-shiny,singles,Mewtwo GX,False,1,1,0.3954,
+jp-cp4-premium-champion-pack,singles,Swampert,False,1,1,0.1166,
+jp-sm-p-sun-moon-promos,singles,Pretend Tea Ceremony Pikachu - 325/SM-P,True,1,1,1.4800,
+jp-sm10-double-blaze,singles,Gengar,False,1,0,-0.0653,
+jp-sm10b-sky-legend,singles,Gladion,False,1,0,-0.1683,
+jp-southern-island,singles,Jigglypuff,False,1,1,0.5857,
+jp-southern-island,singles,Lapras,False,1,0,-0.0360,
+jp-city-gym-decks,singles,Sabrina's Alakazam,False,1,0,-0.0587,
+jp-sm9-tag-bolt,singles,Magikarp & Wailord GX - 019/095,False,1,1,0.0540,0.3900
+jp-split-earth,singles,Raichu - 035/088,False,1,1,1.2395,0.5228
+jp-split-earth,singles,Raikou - 038/088,False,1,0,-0.2316,
+jp-split-earth,singles,Rhydon - 055/088,False,1,1,0.8010,0.1294
+jp-corocoro-promotional-cards,singles,Jigglypuff,False,1,1,0.3965,
+jp-corocoro-promotional-cards,singles,Meowth (1997),False,1,1,0.2462,
+jp-southern-island,singles,Marill,False,1,1,0.2848,
+jp-southern-island,singles,Slowking,False,1,1,0.8984,3.8828
+jp-sv7a-paradise-dragona,singles,Alolan Exeggutor ex - 089/064,False,1,1,0.0015,0.0780
+jp-neo-premium-file-2,singles,Charizard,True,1,1,0.5818,
+jp-neo-premium-file-3,singles,Lugia,False,1,1,0.5607,
+jp-mp1-start-deck-100-battle-collection-corociao-version,singles,Influencer's Introduction,False,1,0,-0.1231,-0.2524
+jp-mysterious-mountains,singles,Arcanine - 017/088,False,1,1,0.8774,
+jp-mysterious-mountains,singles,Magneton - 072/088,False,1,1,0.8334,
+jp-mysterious-mountains,singles,Ursaring,False,1,1,0.6705,
+jp-mystery-of-the-fossils,singles,Kabutops,False,1,1,0.0604,
+jp-split-earth,singles,Politoed - 030/088,False,1,0,-0.0836,
+jp-movie-commemoration-random-pack,singles,Pikachu M - 012/022,False,1,1,0.7166,0.7166
+jp-fighting-quick-construction-pack,singles,Medicham ex,False,1,0,-0.1476,
+jp-flight-of-legends,singles,Cubone,False,1,1,0.2738,
+jp-flight-of-legends,singles,Dewgong,False,1,1,0.4905,
+jp-flight-of-legends,singles,Gyarados ex,False,1,1,0.8017,-0.3360
+jp-miracle-of-the-desert,singles,Ludicolo,False,1,1,0.7223,
+jp-mystery-of-the-fossils,singles,Raichu,False,1,0,-0.0649,0.4141
+jp-neo-premium-file-1,singles,Typhlosion,False,1,1,0.2330,0.3980
+jp-sv2a-pokemon-card-151,sealed,Pokemon Card 151 Booster Pack,False,1,0,-0.1997,
+jp-split-earth,singles,Starmie - 045/088,False,1,1,0.1936,
+jp-sv-p-promotional-cards,singles,Flareon - 065/SV-P,False,1,1,0.3199,0.6891
+jp-sv-p-promotional-cards,singles,Pikachu - 218/SV-P,False,1,1,0.1288,
+jp-southern-island,singles,Togepi,False,1,1,0.1199,
+jp-special-box-collections,sealed,Special BOX Pokemon Center Fukuoka,False,1,1,0.0293,
+jp-movie-commemoration-random-pack,singles,Arceus - 022/022,False,1,1,0.3933,
+jp-movie-commemoration-random-pack,singles,Buneary M - 019/022,False,1,1,0.1869,-0.3175
+jp-movie-commemoration-vs-pack-sea-s-manaphy,singles,Sea's Manaphy,False,1,1,0.1871,
+jp-dp3-shining-darkness,singles,Gallade,False,1,1,0.1780,
+jp-miracle-of-the-desert,singles,Wailord ex,False,1,1,0.3134,
+jp-mirage-forest,singles,Wailord,False,1,1,0.0113,
+jp-sv2a-pokemon-card-151,singles,Vaporeon (Master Ball Pattern),False,1,1,0.0119,-0.3928
+jp-sv2a-pokemon-card-151,singles,Zapdos ex - 204/165,False,1,1,0.6351,
+jp-sv2d-clay-burst,sealed,Clay Burst Booster Box,False,1,1,0.3746,0.5915
+jp-sv3-ruler-of-the-black-flame,sealed,Ruler of the Black Flame Booster Box,False,1,1,0.6058,1.2353
+jp-mc-start-deck-100-battle-collection,singles,Mega Emboar ex -762/742,False,1,1,0.2668,
+jp-m6a-mega-expansion-30th-celebration,singles,Mewtwo ex - 134/103,False,1,0,-0.5873,
+jp-m6a-mega-expansion-30th-celebration,singles,N (Supporter),False,1,0,-0.7506,
+jp-m6a-mega-expansion-30th-celebration,singles,Pikachu - 136/103,False,1,0,-0.4966,
+jp-magma-deck-kit,singles,Team Magma's Groudon,False,1,1,0.0117,
+jp-dp4-moonlit-pursuit,singles,Cresselia,False,1,0,-0.0328,
+jp-dp4-moonlit-pursuit,singles,Cresselia LV.X,False,1,1,0.5697,
+jp-movie-commemoration-vs-pack,singles,Butler's Kirlia,False,1,0,-0.1796,
+jp-sv5k-wild-force,singles,Gengar ex - 088/071,False,1,1,0.0824,0.8786
+jp-sv5k-wild-force,singles,Morty's Conviction - 097/071,False,1,0,-0.0540,-0.0360
+jp-sv7-stellar-miracle,singles,Dachsbun ex - 129/102,False,1,1,0.7635,
+jp-sv7-stellar-miracle,singles,Hydrapple ex - 127/102,False,1,0,-0.0766,
+jp-sv2a-pokemon-card-151,singles,Psyduck - 054/165 (Master Ball Pattern),False,1,1,0.5858,
+jp-sv2a-pokemon-card-151,singles,Slowpoke (Master Ball Pattern),False,1,1,0.0564,0.2470
+jp-mbd-mega-starter-set-mega-diancie-ex,sealed,MEGA Starter Set Mega Diancie ex,False,1,0,-0.1609,
+jp-mc-start-deck-100-battle-collection,sealed,Start Deck 100 Battle Collection,False,1,1,0.2309,
+jp-sv8-super-electric-breaker,singles,Pikachu ex - 122/106,False,1,0,-0.1706,
+jp-sv8-super-electric-breaker,singles,Pikachu ex - 136/106,False,1,1,0.2408,
+jp-sv8a-terastal-fest-ex,singles,Eevee ex - 223/187,False,1,1,0.0891,
+jp-sv8a-terastal-fest-ex,singles,Flareon ex - 202/187,False,1,1,0.1474,0.2934
+jp-sv8a-terastal-fest-ex,singles,Jirachi (Master Ball Pattern),False,1,0,-0.2225,-0.8826
+jp-sv4m-future-flash,singles,Iron Valiant ex - 089/066,False,1,1,0.1181,
+jp-sv5a-crimson-haze,singles,Bloodmoon Ursaluna ex - 091/066,False,1,1,0.3884,-0.0051
+jp-sv5a-crimson-haze,singles,Greninja ex - 090/066,True,1,1,0.4629,0.4220
+jp-l2-revival-legends,singles,Tyranitar,False,1,0,-0.8116,-0.3142
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Totodile,False,1,1,0.4846,1.0462
+jp-mcdonald-s-pok-mon-e-minimum-pack,singles,Vulpix,False,1,1,0.8334,
+jp-miracle-crystal,singles,Charmeleon,False,1,0,-0.1542,
+jp-entry-pack-dpt-giratina,singles,Torterra,False,1,1,0.1771,
+jp-mc-start-deck-100-battle-collection,singles,Mega Meganium ex -761/742,True,1,1,0.3817,
+jp-mc-start-deck-100-battle-collection,singles,Sprigatito ex -757/742,False,1,0,-0.3038,-0.1032
+jp-magma-vs-aqua-two-ambitions,singles,Omastar,False,1,1,0.6165,
+jp-sv9a-heat-wave-arena,singles,Ethan's Adventure - 084/063,False,1,0,-0.7734,-1.1551
+jp-the-town-on-no-map,singles,Arcanine - 016/092,False,1,1,0.0697,
+jp-l3-clash-at-the-summit,singles,Yanmega - 006/080,False,1,1,0.0203,-0.1364
+jp-m-p-promotional-cards,sealed,McDonald's Japan Promo Booster (2025),False,1,0,-0.2701,-0.2337
+jp-intense-fight-in-the-destroyed-sky,singles,Magikarp,False,1,0,-0.2431,-0.8225
+jp-intense-fight-in-the-destroyed-sky,singles,Shaymin LV.X,False,1,0,-0.0908,-0.6870
+jp-intro-pack-bulbasaur,singles,Ivysaur - 22,False,1,1,0.0853,
+jp-l2-revival-legends,singles,Scizor,False,1,1,0.4153,
+jp-challenge-from-the-darkness,singles,Sabrina's Gaze,False,1,1,0.0323,0.3022
+jp-challenge-from-the-darkness,singles,Sabrina's Gengar,False,1,1,0.2097,0.6607
+jp-bw6-freeze-bolt,singles,Cresselia EX - 060/059,False,1,0,-0.0264,
+jp-bw7-plasma-gale,singles,Cobalion EX - 073/070,False,1,1,0.5390,
+jp-bw7-plasma-gale,singles,Snorlax (Team Plasma),False,1,0,-0.6170,-0.5254
+jp-bw8-spiral-force,singles,Glaceon (Team Plasma),False,1,1,0.5997,
+jp-challenge-from-the-darkness,singles,Blaine's Charizard,True,1,1,0.8203,1.0480
+jp-challenge-from-the-darkness,singles,Giovanni's Nidoking,False,1,0,-0.1347,
+jp-sv3a-raging-surf,singles,Minun - 066/062,False,1,0,-0.1236,-0.2971
+jp-sv4a-shiny-treasure-ex,singles,Iono - 350/190,False,1,0,-0.0330,
+jp-sv2a-pokemon-card-151,singles,Bulbasaur - 001/165 (Master Ball Pattern),False,1,1,0.1706,
+jp-sv2a-pokemon-card-151,singles,Mew ex - 205/165,False,1,1,0.5033,1.0276
+jp-sv2a-pokemon-card-151,singles,Mew ex - 208/165,False,1,0,-0.2141,-0.4842
+jp-sv2a-pokemon-card-151,singles,Mewtwo - 183/165,False,1,0,-0.1873,
+jp-sv2a-pokemon-card-151,singles,Pikachu - 025/165 (Master Ball Pattern),False,1,1,0.3085,1.2448
+jp-challenge-from-the-darkness,singles,Giovanni's Persian,False,1,0,-0.0298,
+jp-the-town-on-no-map,singles,Suicune - 031/092,True,1,1,0.6261,
+jp-the-town-on-no-map,singles,Zapdos - 038/092,True,1,1,0.4180,
+jp-theater-limited-vs-pack,singles,Brock's Crobat,False,1,1,0.3134,
+jp-vending-machine-cards-series-1-blue,singles,Squirtle,True,1,1,0.5262,
+jp-vending-machine-cards-series-1-blue,singles,Zubat,False,1,1,0.0158,
+jp-vending-machine-cards-series-2-red,singles,Electabuzz,False,1,1,0.6882,
+jp-vending-machine-cards-series-2-red,singles,Graveler,False,1,1,0.0974,
+jp-bw5-dragon-blast,singles,Giratina EX - 053/050,True,1,1,0.3113,
+jp-theater-limited-vs-pack,singles,Ross's Wailmer,False,1,1,0.4585,1.5130
+jp-treecko-constructed-starter-deck,singles,Treecko - 003/019,False,1,1,0.7491,-0.2893
+jp-undone-seal,singles,Banette,False,1,1,0.1764,
+jp-undone-seal,singles,Claydol,False,1,1,0.1350,
+jp-undone-seal,singles,Electrode,False,1,1,0.0121,
+jp-undone-seal,singles,Metagross ex,False,1,1,0.0269,
+jp-challenge-from-the-darkness,singles,Sabrina's Gengar,True,1,1,0.3772,
+jp-city-gym-decks,singles,Blaine's Arcanine,False,1,1,0.0181,0.3831
+jp-vending-machine-cards-series-1-blue,singles,Chansey,False,1,1,1.9120,2.3938
+jp-bw-p-promotional-cards,singles,Genesect - 231/BW-P,False,1,0,-0.0416,-0.2004
+jp-bw-p-promotional-cards,singles,Genesect - 232/BW-P,False,1,1,0.0171,
+jp-unnumbered-promotional-cards,singles,Cool Porygon,False,1,0,-0.3071,-0.2653
+jp-unnumbered-promotional-cards,singles,Mewtwo,False,1,1,0.0177,
+jp-unnumbered-promotional-cards,singles,Team Rocket's Meowth,False,1,1,1.0676,
+jp-unnumbered-promotional-cards,singles,Venusaur (Pokemon Trading Card Game Guidebook),False,1,1,0.3849,
+jp-theater-limited-vs-pack,singles,Oakley's Ariados,False,1,1,0.3629,0.5390
+jp-the-town-on-no-map,singles,Azumarill - 025/092,False,1,0,-0.1542,
+jp-the-town-on-no-map,singles,Azumarill - 026/092,False,1,1,0.0813,
+jp-the-town-on-no-map,singles,Jynx,False,1,0,-0.2322,
+jp-sv8a-terastal-fest-ex,singles,Pikachu ex,False,1,1,0.7263,0.7796
+jp-sv8a-terastal-fest-ex,singles,Sylveon ex - 212/187,False,1,1,0.0267,0.8665
+jp-sv8a-terastal-fest-ex,singles,Vaporeon (Master Ball Pattern),False,1,0,-0.2241,-0.6260
+jp-sv9-battle-partners,singles,Iris's Fighting Spirit - 121/100,False,1,0,-0.6510,-1.1678
+jp-sv9a-heat-wave-arena,singles,Arven's Mabosstiff ex - 088/063,False,1,0,-0.4424,-0.4210
+jp-adv-expansion-pack,singles,Sneasel ex,False,1,1,0.6133,
+jp-10th-movie-commemoration-set,singles,Visitor Deoxys,False,1,1,0.4679,1.0105
+jp-10th-movie-commemoration-set,singles,Tree of Beginning's Mew,False,1,1,0.4407,0.8861
+jp-xy-p-xy-promos,singles,Professor Sycamore - 246/XY-P,False,1,1,0.0867,
+jp-10th-movie-commemoration-set,singles,Crystal Tower's Entei,False,1,1,0.3212,
+jp-xy-bx-collection-x,singles,Pikachu,False,1,1,1.2237,
+jp-xy-p-xy-promos,singles,Rayquaza EX - 158/XY-P,True,1,1,0.5858,
+jp-l-p-legends-promos,singles,Chikorita - 005/L-P,False,1,1,0.2011,
+jp-vending-machine-cards-series-3-green,singles,Rhydon,False,1,1,0.2809,
+jp-wind-from-the-sea,singles,Lanturn - 044/087,False,1,1,0.5216,
+jp-xy4-phantom-gate,singles,Mega Gengar EX - 034/088,True,1,1,0.4115,
+jp-xy6-emerald-break,singles,Mega Rayquaza EX - 062/078,True,1,1,0.6441,
+jp-xy7-bandit-ring,singles,Gyarados - 021/081,False,1,1,0.1881,
+jp-adv-p-promotional-cards,singles,Brock's Mudkip - 038/ADV-P,False,1,1,0.1711,-0.0348
+jp-adv-expansion-pack,singles,Swampert,False,1,1,0.6128,
+jp-intro-pack-bulbasaur,singles,Ivysaur - 32,False,1,1,0.0530,0.1176
+jp-bw-p-promotional-cards,singles,Meloetta - 160/BW-P,False,1,0,-0.1037,
+jp-bw-p-promotional-cards,singles,Reshiram EX - 158/BW-P,True,1,1,0.7720,0.7765
+jp-bw-p-promotional-cards,singles,Salamence - 195/BW-P,False,1,1,0.2837,
+jp-wind-from-the-sea,singles,Scizor - 075/087,False,1,1,0.1842,
+jp-wind-from-the-sea,singles,Scyther - 016/087,False,1,0,-0.0709,
+jp-world-hobby-fair,singles,Pikachu,False,1,1,0.1961,
+jp-xy-p-xy-promos,singles,Lucario EX - 066/XY-P,False,1,0,-1.0189,
+jp-vending-machine-cards-series-3-green,singles,Pokemon Tower,False,1,0,-0.2220,
+jp-holon-research-tower,singles,Vaporeon (Delta Species),False,1,1,1.2667,
+jp-l1-soulsilver-collection,singles,Raichu,False,1,0,-0.0205,
+jp-bw-p-promotional-cards,singles,Zorua - 032/BW-P,False,1,1,0.2707,
+jp-bw1-black-collection,singles,Reshiram - 055/053,False,1,1,0.6792,
+jp-bw1-white-collection,singles,Thundurus - 054/053,False,1,0,-0.0116,
+jp-bw4-dark-rush,singles,Entei EX - 070/069,False,1,1,0.1876,
+jp-bw5-dragon-blade,singles,Magmortar,False,1,1,0.2909,0.9871
+jp-bw-p-promotional-cards,singles,Luxio - 103/BW-P,False,1,0,-0.1164,-1.1047
+jp-pt2-bonds-to-the-end-of-time,singles,Rampardos GL,False,1,0,-0.1276,
+jp-pt3-beat-of-the-frontier,singles,Blaziken FB LV.X,False,1,1,0.5224,
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Arceus - 036/036,False,1,1,0.0731,-0.1358
+jp-pt1-galactic-s-conquest,singles,Dialga G LV.X,False,1,1,0.0706,
+jp-pt1-galactic-s-conquest,singles,Shaymin,False,1,0,-0.1450,
+jp-pt1-galactic-s-conquest,singles,Swablu - 078/096,False,1,1,0.0256,1.8731
+jp-s-p-sword-shield-promos,singles,Ditto - S-P (Oversize Card),False,1,1,0.0380,
+jp-s-p-sword-shield-promos,singles,Galarian Meowth - 314/S-P,False,1,1,0.5683,
+jp-pokemon-vs,singles,Koga's Crobat,False,1,1,0.1764,0.4905
+jp-pokemon-vs,singles,Lance's Aerodactyl,False,1,1,0.0109,1.0618
+jp-crossing-the-ruins,singles,Kabutops,False,1,1,0.1913,
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Jirachi - 027/036,False,1,1,0.8321,0.5515
+jp-cp5-mythical-legendary-dream-shine-collection,singles,Moltres,False,1,0,-0.0343,
+jp-cp6-expansion-pack-20th-anniversary,singles,Brock's Grit - 100/087,True,1,1,0.2732,
+jp-cp6-expansion-pack-20th-anniversary,singles,Charizard - 011/087,False,1,1,0.7259,1.0768
+jp-pt2-bonds-to-the-end-of-time,singles,Mismagius GL,False,1,1,0.2017,
+jp-pokemon-vs,singles,Lt. Surge's Lanturn,False,1,0,-0.0785,
+jp-pokemon-vs,singles,Misty's Quagsire,False,1,1,0.4334,0.8184
+jp-pokemon-vs,singles,Morty's Marowak,False,1,0,-0.1784,
+jp-pokemon-vs,singles,Morty's Misdreavus,False,1,1,0.1376,
+jp-pokemon-vs,singles,Karen's Houndoom,False,1,1,0.2644,3.1318
+jp-pokemon-vs,singles,Karen's Houndoom,True,1,1,0.4705,
+jp-pokemon-vs,singles,Karen's Technical Machine 01,False,1,0,-0.1992,-0.2589
+jp-pokemon-vs,singles,Karen's Tyranitar,True,1,1,0.7304,
+jp-l-p-legends-promos,singles,Latios,False,1,1,0.3246,-0.2971
+jp-l-p-legends-promos,singles,Mareep - 008/L-P,False,1,1,0.0748,
+jp-intro-pack-neo-chikorita,singles,Chikorita - 30,False,1,1,1.1808,
+jp-intro-pack-neo-totodile,singles,Mareep - 18,False,1,0,-0.0832,-0.5463
+jp-intro-pack-squirtle,singles,Squirtle - 18,False,1,1,0.3102,0.5101
+jp-intro-pack-squirtle,singles,Squirtle - 40,False,1,1,0.2579,
+jp-xy3-rising-fist,singles,Seismitoad EX - 098/096,False,1,1,0.5216,
+jp-xy4-phantom-gate,singles,Lysandre's Trump Card - 095/088,False,1,1,0.2095,

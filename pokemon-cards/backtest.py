@@ -13,6 +13,7 @@ import argparse
 import glob
 import json
 import os
+import re
 from pathlib import Path
 
 import numpy as np
@@ -46,6 +47,8 @@ def load(set_dir):
             rows.append((day, f"{r['productId']}|{r['subTypeName']}",
                          r.get("marketPrice"), r.get("lowPrice")))
     df = pd.DataFrame(rows, columns=["day", "key", "market", "low"])
+    if df.empty or df["market"].isna().all():
+        raise SystemExit(f"{set_dir}: no price rows to backtest")
     df["day"] = pd.to_datetime(df["day"])
     days = pd.date_range(df["day"].min(), df["day"].max(), freq="D")
     market = df.pivot_table(index="day", columns="key", values="market", aggfunc="first").reindex(days)
@@ -57,10 +60,22 @@ def load(set_dir):
     return market, low, products
 
 
+SEALED_WORDS = re.compile(
+    r"\b(booster|box|pack|packs|deck|decks|collection|set|tin|bundle|file|kit|case|display|"
+    r"starter|premium|gift|binder|sleeves?|playmat|blister|special|bag|album|build)\b",
+    re.I)
+
+
 def is_sealed(product):
-    """Sealed products have no card number. (For English sets this is the same as having no
-    rarity, apart from code cards; Japanese sets also leave rarity blank on many singles.)"""
-    return not product.get("number") and not (product.get("name") or "").startswith("Code Card")
+    """Sealed products have no rarity, no card number, and a sealed-product word in the name.
+    English sets leave rarity and number blank only on sealed products. Japanese sets also
+    leave rarity blank on many modern singles, the number blank on vintage singles, and
+    both blank on some promos and energies, so the name check is what separates those."""
+    if not product:  # in the price files but not in the current product list: as before
+        return True
+    rarity = product.get("rarity")
+    return ((not rarity or rarity == "None") and not product.get("number")
+            and bool(SEALED_WORDS.search(product.get("name") or "")))
 
 
 def group_index(log_m, groups):
@@ -113,7 +128,7 @@ def main():
     ap.add_argument("--set-dir", default=str(HERE / "data" / "sv-scarlet-violet-151"))
     ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>[-sealed])")
     ap.add_argument("--sealed-only", action="store_true",
-                    help="only sealed products (those with no card number)")
+                    help="only sealed products (no rarity, no card number, sealed word in the name)")
     ap.add_argument("--max-stuck-days", type=int, default=None,
                     help="drop card-days whose low price has sat at exactly the same value "
                          "for more than this many days (likely not buyable)")
@@ -131,7 +146,7 @@ def main():
     rarity = pd.Series({k: p.get("rarity") or ("Unknown" if sealed[k] else "Unrated single")
                         for k, p in prod.items()})
     if args.sealed_only:
-        # Sealed products have no card number. They form one index group
+        # Sealed products have no rarity or number. They form one index group
         # of their own either way, so their fair values match the full run.
         keep = sealed.index[sealed]
         market, low, rarity = market[keep], low[keep], rarity[keep]

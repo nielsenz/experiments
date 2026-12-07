@@ -1,0 +1,453 @@
+day,key,name,rarity,kind,gap,fair,low,market,resale,roi,roi_market,resale_6m,roi_6m,next_day_low_still_there,low_unchanged_days,bucket,set,possible_played_copy
+2025-09-09,613775|Holofoil,Striking Back Mewtwo,,singles,0.7578,49.5475,12.0000,61.9400,61.9400,2.0199,-0.3108,61.9900,2.0226,0.0000,1.0000,50%+,jp-10th-movie-commemoration-set,False
+2026-05-22,613775|Holofoil,Striking Back Mewtwo,,singles,0.8953,66.7547,6.9900,66.7900,66.7900,3.9682,-0.3030,100.5900,6.7408,1.0000,1.0000,50%+,jp-10th-movie-commemoration-set,False
+2026-06-15,613776|Holofoil,Explosive Birth Lugia,,singles,0.7000,133.3061,39.9900,133.3300,144.4400,1.5875,-0.1871,,,1.0000,1.0000,50%+,jp-10th-movie-commemoration-set,False
+2026-05-29,613781|Holofoil,Seven Nights Jirachi,,singles,0.7464,59.0622,14.9800,59.9900,59.9900,1.4249,-0.3142,,,1.0000,5.0000,50%+,jp-10th-movie-commemoration-set,False
+2026-08-29,613766|Holofoil,Icy Sky's Shaymin,,singles,0.7197,24.9734,7.0000,25.9000,25.9000,0.6123,-0.4506,,,1.0000,1.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-02-19,613773|Holofoil,Dialga,,singles,0.7109,24.2155,7.0000,24.0700,24.0700,0.4623,-0.4678,25.0200,0.5402,1.0000,1.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-04-11,613773|Holofoil,Dialga,,singles,0.7090,24.0569,7.0000,23.9500,24.3200,0.4828,-0.4579,25.0200,0.5402,1.0000,7.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-05-05,613773|Holofoil,Dialga,,singles,0.7938,24.2523,5.0000,24.8300,24.8300,0.9172,-0.4604,25.0200,0.9367,1.0000,1.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-10-30,613773|Holofoil,Dialga,,singles,0.8102,25.0200,4.7500,25.0200,25.0200,1.0011,-0.4586,,,1.0000,1.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-05-21,613774|Holofoil,Regigigas,,singles,0.7373,20.8640,5.4800,22.2200,22.2200,0.5523,-0.4876,36.9800,1.9847,1.0000,1.0000,50%+,jp-11th-movie-commemoration-set,False
+2026-06-25,613065|Unlimited Holofoil,Swampert,Holo Rare,singles,0.9000,39.9132,3.9900,39.9900,39.9900,2.9993,-0.3679,,,1.0000,4.0000,50%+,jp-adv-expansion-pack,False
+2026-07-10,613065|Unlimited Holofoil,Swampert,Holo Rare,singles,0.9002,39.9745,3.9900,39.9900,39.9900,2.9993,-0.3679,,,1.0000,1.0000,50%+,jp-adv-expansion-pack,False
+2026-07-09,613066|1st Edition Holofoil,Wailord,Holo Rare,singles,0.8000,49.9900,10.0000,49.9900,49.9900,1.7437,-0.3360,,,1.0000,7.0000,50%+,jp-adv-expansion-pack,False
+2026-10-23,609405|1st Edition Holofoil,Arceus - 003/017,,singles,0.8684,25.3016,3.3300,29.9900,28.3250,1.9009,-0.4600,,,0.0000,1.0000,50%+,jp-arceus-lv-x-deck-lightning-psychic,False
+2026-10-03,575226|Holofoil,Blissey,Holo Rare,singles,0.8069,36.2486,7.0000,41.8500,65.7000,3.8738,0.0670,,,1.0000,1.0000,50%+,jp-awakening-legends,False
+2026-11-22,575984|1st Edition,Feraligatr - 080/128,Rare,singles,0.7692,65.0000,15.0000,65.0000,,,,,,1.0000,1.0000,50%+,jp-base-expansion-pack,False
+2026-10-07,576032|1st Edition,Pichu - 082/128,Rare,singles,0.8051,61.5788,12.0000,67.5000,67.5000,2.3212,-0.3020,,,1.0000,1.0000,50%+,jp-base-expansion-pack,False
+2026-09-06,576050|1st Edition,Raichu - 081/128,Rare,singles,0.7124,72.9900,20.9900,72.9900,72.9900,1.2495,-0.2946,,,1.0000,3.0000,50%+,jp-base-expansion-pack,False
+2026-09-20,576050|1st Edition,Raichu - 081/128,Rare,singles,0.7261,72.9900,19.9900,72.9900,35.0000,0.0121,-0.6960,,,1.0000,7.0000,50%+,jp-base-expansion-pack,False
+2026-06-12,576061|1st Edition,Typhlosion - 074/128,Rare,singles,0.7245,29.0399,8.0000,29.9900,29.9900,0.7666,-0.4193,,,0.0000,1.0000,50%+,jp-base-expansion-pack,False
+2025-10-25,609424|Normal,Blastoise,,singles,0.7500,40.0000,10.0000,40.0000,40.0000,1.1174,-0.3679,24.9900,0.1764,1.0000,1.0000,50%+,jp-battle-starter-deck-blastoise,False
+2026-04-22,604656|Holofoil,Victini - 001/021,,singles,0.8000,49.9882,10.0000,49.9900,49.9900,1.7437,-0.3360,10.2500,-0.7477,1.0000,1.0000,50%+,jp-battle-theme-deck-victini,False
+2026-07-11,635114|Holofoil,Battle City - 107/BW-P,,singles,0.7049,49.0962,14.4900,49.9900,49.9900,1.0299,-0.3360,,,1.0000,11.0000,50%+,jp-bw-p-promotional-cards,False
+2026-08-24,635114|Holofoil,Battle City - 107/BW-P,,singles,0.7101,49.9784,14.4900,49.9900,49.9900,1.0299,-0.3360,,,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2025-08-23,635140|Holofoil,Eevee - 235/BW-P,,singles,0.7124,34.7395,9.9900,39.9900,39.9900,1.1185,-0.3679,38.7400,1.0400,1.0000,14.0000,50%+,jp-bw-p-promotional-cards,False
+2025-12-17,635177|Normal,Krookodile - 094/BW-P,,singles,0.7499,49.9900,12.5000,49.9900,49.9900,1.2945,-0.3360,12.5000,-0.6710,1.0000,2.0000,50%+,jp-bw-p-promotional-cards,False
+2026-11-02,635185|Normal,Liepard - 066/BW-P,,singles,0.8349,29.9749,4.9500,30.0000,30.0000,1.4658,-0.4192,,,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2026-06-14,635192|Normal,Luxio - 103/BW-P,,singles,0.8400,25.0000,4.0000,,4.0000,-1.2631,,,,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2026-03-16,635236|Holofoil,Rayquaza - 144/BW-P,,singles,0.7687,121.0720,28.0000,134.9900,176.2400,3.4231,-0.0121,275.0000,5.9924,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2026-04-27,635236|Holofoil,Rayquaza - 144/BW-P,,singles,0.8403,206.5535,32.9900,213.3300,213.3300,3.6361,-0.2328,250.0000,4.4570,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,True
+2026-08-23,635236|Holofoil,Rayquaza - 144/BW-P,,singles,0.7266,274.3703,75.0000,275.0000,275.0000,1.7665,-0.2255,,,1.0000,14.0000,50%+,jp-bw-p-promotional-cards,True
+2025-12-11,635240|Holofoil,Reshiram EX - 158/BW-P,,singles,0.7359,189.3083,50.0000,189.4500,189.4500,1.7794,-0.2370,35.0000,-0.5635,0.0000,1.0000,50%+,jp-bw-p-promotional-cards,True
+2026-04-18,635282|Holofoil,Victini - 109/BW-P,,singles,0.7353,75.7585,20.0500,84.9900,84.9900,1.7631,-0.2816,9.7900,-0.8749,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2026-05-02,635282|Holofoil,Victini - 109/BW-P,,singles,0.7581,82.6678,20.0000,84.9900,84.9900,1.7692,-0.2816,9.7900,-0.8747,1.0000,1.0000,50%+,jp-bw-p-promotional-cards,False
+2026-07-13,635282|Holofoil,Victini - 109/BW-P,,singles,0.8848,84.9881,9.7900,84.9900,84.9900,4.0205,-0.2816,,,1.0000,7.0000,50%+,jp-bw-p-promotional-cards,False
+2026-07-18,635294|Holofoil,Zekrom - 052/BW-P,,singles,0.8401,24.9500,3.9900,24.9500,24.9500,1.2179,-0.4592,,,1.0000,9.0000,50%+,jp-bw-p-promotional-cards,False
+2026-06-07,601106|1st Edition Holofoil,Vanilluxe,Rare,singles,0.9565,20.2479,0.8800,25.0000,25.0000,3.1196,-0.4588,,,1.0000,2.0000,50%+,jp-bw3-hail-blizzard,False
+2026-06-21,601106|1st Edition Holofoil,Vanilluxe,Rare,singles,0.9163,23.7652,1.9900,25.0000,25.0000,2.1585,-0.4588,,,1.0000,12.0000,50%+,jp-bw3-hail-blizzard,False
+2026-10-02,601106|1st Edition Holofoil,Vanilluxe,Rare,singles,0.9240,25.0000,1.9000,25.0000,25.0000,2.2194,-0.4588,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-10-27,601106|1st Edition Holofoil,Vanilluxe,Rare,singles,0.9204,25.0000,1.9900,25.0000,1.9700,-1.7158,-1.1227,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-11-11,601106|1st Edition Holofoil,Vanilluxe,Rare,singles,0.9208,25.0000,1.9800,25.0000,,,,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-07-28,601106|Unlimited Holofoil,Vanilluxe,Rare,singles,0.9667,30.0000,1.0000,30.0000,30.0000,4.0505,-0.4192,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-09-30,601106|Unlimited Holofoil,Vanilluxe,Rare,singles,0.9667,30.0000,1.0000,30.0000,30.0000,4.0505,-0.4192,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-10-25,601106|Unlimited Holofoil,Vanilluxe,Rare,singles,0.9800,30.0000,0.6000,30.0000,30.0000,4.6503,-0.4192,,,1.0000,1.0000,50%+,jp-bw3-hail-blizzard,False
+2026-11-08,601106|Unlimited Holofoil,Vanilluxe,Rare,singles,0.9803,30.0000,0.5900,30.0000,,,,,,1.0000,11.0000,50%+,jp-bw3-hail-blizzard,False
+2026-06-18,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7680,21.5487,5.0000,25.0000,25.0000,0.9347,-0.4588,,,1.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-07-02,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7924,24.0885,5.0000,25.0000,25.0000,0.9347,-0.4588,,,1.0000,3.0000,50%+,jp-bw4-dark-rush,False
+2026-07-29,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7995,24.9360,5.0000,25.0000,25.0000,0.9347,-0.4588,,,0.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-08-13,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7202,24.9855,6.9900,25.0000,25.0000,0.5401,-0.4588,,,0.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-08-31,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7204,24.9976,6.9900,25.0000,25.0000,0.5401,-0.4588,,,1.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-09-14,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7204,24.9994,6.9900,25.0000,25.0000,0.5401,-0.4588,,,0.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-09-28,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7204,24.9998,6.9900,25.0000,25.0000,0.5401,-0.4588,,,1.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-10-12,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7204,25.0000,6.9900,25.0000,25.0000,0.5401,-0.4588,,,1.0000,6.0000,50%+,jp-bw4-dark-rush,False
+2026-11-19,601380|1st Edition Holofoil,Entei EX - 009/069,Rare,singles,0.7788,22.6037,5.0000,21.2400,,,,,,1.0000,1.0000,50%+,jp-bw4-dark-rush,False
+2026-11-05,601517|1st Edition Holofoil,Garchomp,Rare,singles,0.7509,20.0695,5.0000,20.7500,20.7500,0.4967,-0.5056,,,1.0000,2.0000,50%+,jp-bw5-dragon-blade,False
+2026-12-05,601517|1st Edition Holofoil,Garchomp,Rare,singles,0.8069,20.7146,4.0000,20.7500,,,,,,,1.0000,50%+,jp-bw5-dragon-blade,False
+2026-08-30,601639|1st Edition Holofoil,Blastoise,Rare,singles,0.7336,29.9944,7.9900,30.0000,30.0000,0.7690,-0.4192,,,1.0000,1.0000,50%+,jp-bw6-cold-flare,False
+2026-09-13,601639|1st Edition Holofoil,Blastoise,Rare,singles,0.7500,29.9986,7.5000,30.0000,30.0000,0.8534,-0.4192,,,1.0000,2.0000,50%+,jp-bw6-cold-flare,False
+2026-11-01,601639|1st Edition Holofoil,Blastoise,Rare,singles,0.7500,30.0000,7.5000,30.0000,30.0000,0.8534,-0.4192,,,1.0000,1.0000,50%+,jp-bw6-cold-flare,False
+2026-10-02,602285|1st Edition Holofoil,Dragonite,Rare,singles,0.7336,41.2900,11.0000,41.2900,41.2900,1.0386,-0.3629,,,1.0000,1.0000,50%+,jp-bw8-thunder-knuckle,False
+2026-10-16,602285|1st Edition Holofoil,Dragonite,Rare,singles,0.7309,41.2900,11.1100,41.2900,41.2900,1.0225,-0.3629,,,1.0000,9.0000,50%+,jp-bw8-thunder-knuckle,False
+2026-11-11,602285|1st Edition Holofoil,Dragonite,Rare,singles,0.7309,41.2900,11.1100,41.2900,,,,,,1.0000,1.0000,50%+,jp-bw8-thunder-knuckle,False
+2025-03-13,575338|Holofoil,Koga's Beedrill,Holo Rare,singles,0.7910,21.5298,4.5000,21.6300,16.2400,0.1030,-0.6714,10.8200,-0.4939,1.0000,5.0000,50%+,jp-challenge-from-the-darkness,False
+2026-11-18,575356|Normal,Rocket's Snorlax,Rare,singles,0.7258,36.4653,10.0000,38.0500,,,,,,1.0000,1.0000,50%+,jp-challenge-from-the-darkness,False
+2026-09-19,614786|Holofoil,Lt. Surge,,singles,0.7606,20.8881,5.0000,20.9900,23.2400,0.7533,-0.4267,,,1.0000,1.0000,50%+,jp-city-gym-decks,False
+2026-11-20,614786|Holofoil,Lt. Surge,,singles,0.7119,24.2947,7.0000,24.3300,,,,,,1.0000,6.0000,50%+,jp-city-gym-decks,False
+2026-05-24,614792|Normal,Lt. Surge's Pikachu (LV.15),,singles,0.7610,20.8784,4.9900,20.8800,20.8800,0.5121,-0.5039,26.9900,1.1425,1.0000,1.0000,50%+,jp-city-gym-decks,False
+2026-10-07,612308|1st Edition Holofoil,Ninjask,Holo Rare,singles,0.7441,23.4432,6.0000,23.5000,23.5000,0.5771,-0.4736,,,1.0000,3.0000,50%+,jp-clash-of-the-blue-sky,False
+2026-10-19,617224|Normal,Erika's Dratini,,singles,0.7703,134.9335,30.9900,200.0000,200.0000,3.5947,-0.2350,,,1.0000,5.0000,50%+,jp-corocoro-promotional-cards,False
+2026-11-02,617224|Normal,Erika's Dratini,,singles,0.8897,181.2604,20.0000,200.0000,200.0000,5.8126,-0.2350,,,1.0000,9.0000,50%+,jp-corocoro-promotional-cards,True
+2026-11-16,617224|Normal,Erika's Dratini,,singles,0.8206,195.1409,35.0000,200.0000,,,,,,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,True
+2026-11-30,617224|Normal,Erika's Dratini,,singles,0.8667,198.7740,26.5000,200.0000,,,,,,1.0000,3.0000,50%+,jp-corocoro-promotional-cards,True
+2025-11-01,617230|Normal,Imakuni?,,singles,0.7316,36.1351,9.7000,36.3000,36.3000,0.9308,-0.3838,32.3300,0.6760,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-02-27,617230|Normal,Imakuni?,,singles,0.7521,36.3000,9.0000,36.3000,32.5000,0.7872,-0.4617,33.5000,0.8552,0.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-03-13,617230|Normal,Imakuni?,,singles,0.7097,34.1689,9.9200,32.5000,32.5000,0.6576,-0.4036,61.0000,2.4556,1.0000,14.0000,50%+,jp-corocoro-promotional-cards,False
+2025-11-28,617231|Normal,Jigglypuff,,singles,0.8199,22.2111,4.0000,27.0000,28.5000,1.6345,-0.4010,,,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-02-28,617232|Normal,Jynx,,singles,0.7526,20.2131,5.0000,22.5000,22.5000,0.6771,-0.4844,45.0000,2.9955,1.0000,2.0000,50%+,jp-corocoro-promotional-cards,False
+2026-03-14,617232|Normal,Jynx,,singles,0.7717,21.9051,5.0000,22.5000,22.5000,0.6771,-0.4844,45.0000,2.9955,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-04-04,617232|Normal,Jynx,,singles,0.7775,22.4248,4.9900,22.5000,22.5000,0.6792,-0.4844,45.0000,3.0007,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-05-02,617232|Normal,Jynx,,singles,0.8221,22.4885,4.0000,22.5000,22.5000,0.9248,-0.4844,45.0000,3.5859,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-05-30,617232|Normal,Jynx,,singles,0.7858,23.7646,5.0900,25.0000,25.0000,0.9125,-0.4588,,,1.0000,2.0000,50%+,jp-corocoro-promotional-cards,False
+2026-08-27,617232|Normal,Jynx,,singles,0.7392,34.4769,8.9900,45.0000,45.0000,1.6397,-0.3502,,,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2025-11-24,617236|Normal,Lt. Surge's Jolteon,,singles,0.7508,27.2504,6.7900,29.9900,29.9900,0.9902,-0.4193,37.5000,1.6192,1.0000,3.0000,50%+,jp-corocoro-promotional-cards,False
+2025-12-08,617236|Normal,Lt. Surge's Jolteon,,singles,0.7609,29.2803,7.0000,29.9900,29.9900,0.9475,-0.4193,37.5000,1.5629,1.0000,3.0000,50%+,jp-corocoro-promotional-cards,False
+2026-07-20,617236|Normal,Lt. Surge's Jolteon,,singles,0.7333,37.4988,10.0000,37.5000,37.5000,0.9607,-0.3783,,,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-11-20,617238|Normal,Marill,,singles,0.7840,23.0982,4.9900,24.2000,,,,,,1.0000,2.0000,50%+,jp-corocoro-promotional-cards,False
+2025-11-15,617241|Normal,Mew,,singles,0.8331,89.8554,15.0000,90.0000,90.0000,2.7741,-0.2771,90.0000,2.7741,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-02-01,617241|Normal,Mew,,singles,0.7422,90.0000,23.2000,90.0000,90.0000,1.5823,-0.2771,94.2400,1.7130,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-08-26,617245|Normal,Misty's Tentacool,,singles,0.7352,25.6812,6.8000,25.5900,24.9300,0.5649,-0.4720,,,0.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-09-09,617245|Normal,Misty's Tentacool,,singles,0.7294,25.1257,6.8000,24.9300,24.9300,0.5649,-0.4594,,,1.0000,9.0000,50%+,jp-corocoro-promotional-cards,False
+2026-10-03,617245|Normal,Misty's Tentacool,,singles,0.7311,24.9525,6.7100,24.9300,24.9300,0.5797,-0.4594,,,1.0000,1.0000,50%+,jp-corocoro-promotional-cards,False
+2026-08-25,605328|1st Edition Holofoil,Arceus,Rare,singles,0.9101,55.6424,5.0000,54.0000,54.0000,3.9229,-0.3263,,,0.0000,1.0000,50%+,jp-cp2-legendary-shine-collection,False
+2025-12-13,605452|1st Edition,Altaria,Uncommon,singles,0.7227,36.0585,10.0000,36.4000,36.6400,0.9068,-0.3784,42.4000,1.2679,0.0000,1.0000,50%+,jp-cp3-pokekyun-collection,False
+2025-12-10,605520|Normal,Articuno,,singles,0.7410,23.1651,6.0000,23.0000,23.0000,0.5314,-0.4789,6.0000,-1.0205,1.0000,1.0000,50%+,jp-cp4-premium-champion-pack,False
+2025-12-20,605545|Holofoil,Gengar EX,,singles,0.7045,67.0000,19.8000,67.0000,67.0000,1.1556,-0.3027,,,1.0000,1.0000,50%+,jp-cp4-premium-champion-pack,False
+2026-01-19,605545|Holofoil,Gengar EX,,singles,0.7045,67.0000,19.8000,67.0000,67.0000,1.1556,-0.3027,,,0.0000,2.0000,50%+,jp-cp4-premium-champion-pack,False
+2025-10-20,606097|1st Edition Holofoil,Dragonite EX - 070/087,Double Rare,singles,0.7778,22.5014,5.0000,22.6600,22.6600,0.6935,-0.4826,23.1200,0.7409,1.0000,1.0000,50%+,jp-cp6-expansion-pack-20th-anniversary,False
+2026-04-28,606104|1st Edition,Exeggutor,Uncommon,singles,0.7397,23.5478,6.1300,23.7900,23.9900,0.5981,-0.4646,31.3300,1.2584,1.0000,1.0000,50%+,jp-cp6-expansion-pack-20th-anniversary,False
+2026-09-27,575476|Normal,Psyduck,Common,singles,0.7132,26.7414,7.6700,26.8000,25.7200,0.4950,-0.4722,,,1.0000,1.0000,50%+,jp-darkness-and-to-light,False
+2025-02-19,575551|Normal,Light Jolteon,Uncommon,singles,0.7533,24.3173,6.0000,24.6600,26.0000,0.8053,-0.4229,27.5500,0.9468,1.0000,1.0000,50%+,jp-darkness-and-to-light,False
+2026-05-27,613280|Normal,Grotle - 034/DP-P,,singles,0.7673,20.1576,4.6900,21.3100,21.3100,0.6190,-0.4985,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-06-10,613280|Normal,Grotle - 034/DP-P,,singles,0.8097,21.0159,4.0000,21.3100,21.3100,0.7841,-0.4985,,,1.0000,12.0000,50%+,jp-dp-p-promotional-cards,False
+2026-06-24,613280|Normal,Grotle - 034/DP-P,,singles,0.7791,21.2361,4.6900,21.3100,21.3100,0.6190,-0.4985,,,1.0000,13.0000,50%+,jp-dp-p-promotional-cards,False
+2026-07-08,613280|Normal,Grotle - 034/DP-P,,singles,0.7797,21.2915,4.6900,21.3100,21.3100,0.6190,-0.4985,,,1.0000,8.0000,50%+,jp-dp-p-promotional-cards,False
+2026-08-26,613280|Normal,Grotle - 034/DP-P,,singles,0.8353,21.3099,3.5100,21.3100,21.3100,0.9234,-0.4985,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-09-15,613280|Normal,Grotle - 034/DP-P,,singles,0.7654,21.3100,5.0000,23.1600,23.1600,0.7451,-0.4772,,,0.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-12-01,613280|Normal,Grotle - 034/DP-P,,singles,0.7759,24.5440,5.5000,24.3300,,,,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-10-29,613287|Normal,Luxray - 086/DP-P,,singles,0.7549,32.5962,7.9900,35.0000,35.0000,1.1410,-0.3901,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-11-29,613287|Normal,Luxray - 086/DP-P,,singles,0.8008,34.8845,6.9500,35.0000,,,,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-11-03,613325|Holofoil,Shinx - 061/DP-P,,singles,0.7499,39.9900,10.0000,39.9900,39.9900,1.1168,-0.3679,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-08-18,613337|Holofoil,Darkrai - 046/DP-P,,singles,0.7503,20.0238,5.0000,20.3500,21.9800,0.6235,-0.4545,,,1.0000,4.0000,50%+,jp-dp-p-promotional-cards,False
+2026-09-01,613337|Holofoil,Darkrai - 046/DP-P,,singles,0.7533,20.2680,5.0000,21.9800,23.5000,0.7801,-0.4412,,,0.0000,2.0000,50%+,jp-dp-p-promotional-cards,False
+2025-04-25,613364|Holofoil,Palkia LV.X - 105/DP-P,,singles,0.7200,25.0000,7.0000,25.0000,25.0000,0.5386,-0.4588,,,1.0000,1.0000,50%+,jp-dp-p-promotional-cards,False
+2026-01-23,605675|Unlimited Holofoil,Lucario,Holo Rare,singles,0.7077,34.2138,10.0000,36.3800,36.3800,0.8905,-0.3834,35.0000,0.8040,1.0000,1.0000,50%+,jp-dp1-space-time-creation,False
+2026-02-16,605675|Unlimited Holofoil,Lucario,Holo Rare,singles,0.7236,36.1732,10.0000,36.3800,36.3800,0.8905,-0.3834,35.0000,0.8040,1.0000,1.0000,50%+,jp-dp1-space-time-creation,False
+2026-11-06,605711|Unlimited Holofoil,Torterra LV.X,Holo Rare,singles,0.8550,41.3197,5.9900,41.5000,,,,,,1.0000,1.0000,50%+,jp-dp1-space-time-creation,False
+2026-09-08,605811|Unlimited Holofoil,Tyranitar,Holo Rare,singles,0.7249,39.9832,11.0000,39.9900,39.9900,0.9631,-0.3679,,,1.0000,4.0000,50%+,jp-dp2-secret-of-the-lakes,False
+2026-10-06,605811|Unlimited Holofoil,Tyranitar,Holo Rare,singles,0.7249,39.9896,11.0000,39.9900,44.9900,1.2538,-0.2743,,,1.0000,13.0000,50%+,jp-dp2-secret-of-the-lakes,False
+2026-11-24,605859|Unlimited,Pichu,Uncommon,singles,0.7198,107.0719,30.0000,175.0000,,,,,,1.0000,1.0000,50%+,jp-dp2-secret-of-the-lakes,False
+2026-10-07,605885|Unlimited Holofoil,Ampharos,Holo Rare,singles,0.7200,24.9651,6.9900,25.0000,25.0000,0.5401,-0.4588,,,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-03-01,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.7531,20.1724,4.9800,25.0000,25.0000,0.9397,-0.4588,4.9800,-1.1286,1.0000,13.0000,50%+,jp-dp3-shining-darkness,False
+2026-03-15,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.7911,23.6944,4.9500,25.0000,25.0000,0.9472,-0.4588,4.9800,-1.1291,1.0000,4.0000,50%+,jp-dp3-shining-darkness,False
+2026-03-29,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.7993,24.6670,4.9500,25.0000,25.0000,0.9472,-0.4588,4.9800,-1.1291,1.0000,3.0000,50%+,jp-dp3-shining-darkness,False
+2026-04-22,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.8006,24.9689,4.9800,25.0000,25.0000,0.9397,-0.4588,4.9800,-1.1286,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-05-06,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.8019,24.9922,4.9500,25.0000,25.0000,0.9472,-0.4588,4.9800,-1.1291,1.0000,3.0000,50%+,jp-dp3-shining-darkness,False
+2026-05-20,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.8008,24.9981,4.9800,25.0000,25.0000,0.9397,-0.4588,4.9800,-1.1286,1.0000,3.0000,50%+,jp-dp3-shining-darkness,False
+2026-06-03,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.8008,24.9995,4.9800,25.0000,25.0000,0.9397,-0.4588,,,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-06-17,605916|Unlimited Holofoil,Gallade,Holo Rare,singles,0.8004,24.9999,4.9900,25.0000,25.0000,0.9372,-0.4588,,,1.0000,8.0000,50%+,jp-dp3-shining-darkness,False
+2026-05-10,605923|1st Edition Holofoil,Ho-Oh,Holo Rare,singles,0.7139,62.1804,17.7900,64.9900,67.4900,1.3854,-0.2762,35.0000,0.1204,1.0000,7.0000,50%+,jp-dp3-shining-darkness,False
+2025-10-03,605938|Unlimited Holofoil,Mew,Holo Rare,singles,0.7253,36.4082,10.0000,30.0000,30.0000,0.4905,-0.4192,19.9900,-0.1370,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-08-29,605959|1st Edition Holofoil,Raikou,Holo Rare,singles,0.7712,37.9870,8.6900,37.9900,37.9900,1.2191,-0.3762,,,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-07-12,605959|Unlimited Holofoil,Raikou,Holo Rare,singles,0.7437,27.2780,6.9900,27.3300,27.5000,0.7452,-0.4342,,,1.0000,1.0000,50%+,jp-dp3-shining-darkness,False
+2026-07-23,606832|Unlimited Holofoil,Gardevoir,Holo Rare,singles,0.8145,80.8826,15.0000,64.0000,64.0000,1.6028,-0.3074,,,1.0000,1.0000,50%+,jp-dp4-dawn-dash,False
+2025-12-05,606834|Unlimited Holofoil,Glaceon,Holo Rare,singles,0.9950,50.0000,0.2500,50.0000,,,,19.9900,2.6507,1.0000,1.0000,50%+,jp-dp4-dawn-dash,False
+2026-11-04,606859|1st Edition,Moltres,Rare,singles,0.8371,24.5582,4.0000,25.0000,25.0000,1.2205,-0.4588,,,1.0000,1.0000,50%+,jp-dp4-dawn-dash,False
+2026-10-19,606763|1st Edition Holofoil,Honchkrow LV.X,Holo Rare,singles,0.7858,37.3081,7.9900,45.0000,45.0000,1.8851,-0.3502,,,1.0000,5.0000,50%+,jp-dp4-moonlit-pursuit,False
+2026-04-01,606896|Unlimited Holofoil,Dragonite,Holo Rare,singles,0.7366,113.8806,30.0000,125.0000,125.0000,1.9014,-0.2559,149.9900,2.5119,1.0000,1.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2025-06-26,606899|1st Edition Holofoil,Giratina,Holo Rare,singles,0.8750,40.0000,5.0000,40.0000,40.0000,2.4803,-0.3679,35.0000,1.9651,1.0000,5.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2025-08-22,606899|1st Edition Holofoil,Giratina,Holo Rare,singles,0.8742,39.7572,5.0000,37.5000,36.2500,2.0939,-0.4032,26.3100,1.0697,1.0000,1.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2025-09-09,606899|1st Edition Holofoil,Giratina,Holo Rare,singles,0.8680,37.8704,5.0000,37.5000,35.0000,1.9651,-0.4280,26.3100,1.0697,1.0000,1.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2025-09-23,606899|1st Edition Holofoil,Giratina,Holo Rare,singles,0.8602,35.7606,5.0000,35.0000,35.0000,1.9651,-0.3901,26.3100,1.0697,1.0000,11.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2026-08-16,606899|1st Edition Holofoil,Giratina,Holo Rare,singles,0.7420,38.7578,10.0000,38.7600,38.7600,1.0397,-0.3729,,,1.0000,14.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2026-11-20,606919|Unlimited Holofoil,Politoed,Holo Rare,singles,0.7135,27.9251,8.0000,28.6300,,,,,,1.0000,1.0000,50%+,jp-dp5-cry-from-the-mysterious,False
+2026-08-06,606959|1st Edition Holofoil,Deoxys Normal Forme,Holo Rare,singles,0.7523,32.2982,8.0000,32.3000,32.3000,0.9383,-0.4048,,,1.0000,1.0000,50%+,jp-dp5-temple-of-anger,False
+2025-08-26,602821|1st Edition Holofoil,Rayquaza,Unrated single,singles,0.7120,25.0000,7.2000,25.0000,25.0000,0.5077,-0.4588,18.3500,-0.0263,1.0000,1.0000,50%+,jp-dragon-selection,False
+2025-09-17,602821|1st Edition Holofoil,Rayquaza,Unrated single,singles,0.7604,25.0000,5.9900,25.0000,19.0000,0.1676,-0.6317,18.3500,0.1082,1.0000,1.0000,50%+,jp-dragon-selection,False
+2026-11-17,609048|1st Edition Holofoil,Giratina,,singles,0.7177,52.2443,14.7500,52.4900,,,,,,1.0000,1.0000,50%+,jp-entry-pack-dpt-giratina,False
+2026-12-01,609048|1st Edition Holofoil,Giratina,,singles,0.7196,52.4285,14.7000,52.4900,,,,,,1.0000,7.0000,50%+,jp-entry-pack-dpt-giratina,False
+2026-10-05,577005|Normal,Gastly,Common,singles,0.8495,39.8557,6.0000,40.0000,23.0000,0.5314,-0.6860,,,1.0000,1.0000,50%+,jp-expansion-pack-no-rarity,False
+2026-10-20,577005|Normal,Gastly,Common,singles,0.8277,29.0190,5.0000,23.0000,15.0000,-0.0958,-0.7274,,,0.0000,1.0000,50%+,jp-expansion-pack-no-rarity,False
+2025-05-12,575603|Holofoil,Chansey,Holo Rare,singles,0.7575,26.8059,6.5000,28.6600,28.6600,0.9377,-0.4286,27.5000,0.8375,1.0000,1.0000,50%+,jp-expansion-pack,False
+2026-04-08,575603|Holofoil,Chansey,Holo Rare,singles,0.7170,27.3479,7.7400,29.3800,29.3800,0.7639,-0.4235,36.2000,1.2834,1.0000,2.0000,50%+,jp-expansion-pack,False
+2026-05-27,575606|Holofoil,Gyarados,Holo Rare,singles,0.7808,67.3307,14.7600,77.0500,77.0500,2.2344,-0.2897,,,0.0000,1.0000,50%+,jp-expansion-pack,False
+2026-11-11,575606|Holofoil,Gyarados,Holo Rare,singles,0.7068,119.3294,34.9900,119.4900,,,,,,1.0000,2.0000,50%+,jp-expansion-pack,False
+2025-01-27,575607|Holofoil,Hitmonchan,Holo Rare,singles,0.7160,28.0625,7.9700,28.0700,28.0700,0.6284,-0.4330,27.1800,0.5621,1.0000,2.0000,50%+,jp-expansion-pack,False
+2025-02-22,575607|Holofoil,Hitmonchan,Holo Rare,singles,0.7255,28.0175,7.6900,27.8700,27.8700,0.6567,-0.4345,26.2700,0.5342,1.0000,1.0000,50%+,jp-expansion-pack,False
+2025-05-08,575611|Holofoil,Nidoking,Holo Rare,singles,0.7609,25.0918,6.0000,25.3000,25.3800,0.7487,-0.4537,21.5200,0.3963,1.0000,1.0000,50%+,jp-expansion-pack,False
+2025-06-11,575611|Holofoil,Nidoking,Holo Rare,singles,0.7115,25.3736,7.3200,25.3800,24.8250,0.4759,-0.4711,21.4500,0.2081,0.0000,1.0000,50%+,jp-expansion-pack,False
+2026-04-07,575614|Holofoil,Raichu,Holo Rare,singles,0.7120,27.5380,7.9300,28.2600,32.0500,0.9323,-0.3338,48.4300,2.1579,1.0000,1.0000,50%+,jp-expansion-pack,False
+2026-07-27,575621|Normal,Dragonair,Rare,singles,0.7128,29.9082,8.5900,32.1600,32.1600,0.8278,-0.4056,,,1.0000,2.0000,50%+,jp-expansion-pack,False
+2026-11-16,575623|Normal,Electabuzz,Rare,singles,0.7966,48.9265,9.9500,49.0000,,,,,,1.0000,10.0000,50%+,jp-expansion-pack,False
+2026-01-13,611947|Holofoil,Feraligatr ex,,singles,0.7004,83.4209,24.9900,59.9900,59.9900,0.5504,-0.3142,59.9900,0.5504,0.0000,1.0000,50%+,jp-feraligatr-constructed-starter-deck,False
+2026-10-03,612389|Unlimited,Cubone,Common,singles,0.8656,22.3273,3.0000,34.5000,34.5000,2.9238,-0.3927,,,0.0000,1.0000,50%+,jp-flight-of-legends,False
+2026-10-31,612389|Unlimited,Cubone,Common,singles,0.7021,33.5671,10.0000,34.5000,34.5000,0.7726,-0.3927,,,1.0000,13.0000,50%+,jp-flight-of-legends,False
+2026-12-01,612389|Unlimited,Cubone,Common,singles,0.7098,34.4537,10.0000,34.5000,,,,,,1.0000,1.0000,50%+,jp-flight-of-legends,False
+2026-03-11,612416|Unlimited Holofoil,Marowak,Holo Rare,singles,0.7612,20.9398,5.0000,21.0000,21.0000,0.5225,-0.5024,,,1.0000,2.0000,50%+,jp-flight-of-legends,False
+2026-03-25,612416|Unlimited Holofoil,Marowak,Holo Rare,singles,0.7617,20.9849,5.0000,21.0000,21.0000,0.5225,-0.5024,,,0.0000,5.0000,50%+,jp-flight-of-legends,False
+2026-04-15,612416|Unlimited Holofoil,Marowak,Holo Rare,singles,0.7619,20.9981,5.0000,21.0000,21.0000,0.5225,-0.5024,,,0.0000,1.0000,50%+,jp-flight-of-legends,False
+2026-11-11,608753|1st Edition,Garchomp C LV.X,,singles,0.7824,68.9421,15.0000,72.5000,,,,,,1.0000,9.0000,50%+,jp-garchomp-vs-charizard-sp-deck-kit-garchomp,False
+2026-06-19,575798|Normal,Pikachu,Common,singles,0.8151,20.0656,3.7100,23.0800,23.6900,1.1581,-0.4591,,,1.0000,12.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-07-03,575798|Normal,Pikachu,Common,singles,0.7776,22.4773,5.0000,23.6900,24.2700,0.8594,-0.4541,,,1.0000,1.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-07-17,575798|Normal,Pikachu,Common,singles,0.7909,23.4827,4.9100,24.2700,24.2700,0.8812,-0.4658,,,1.0000,1.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-07-31,575798|Normal,Pikachu,Common,singles,0.7923,24.0707,5.0000,24.2700,24.2700,0.8594,-0.4658,,,1.0000,13.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-09-09,575798|Normal,Pikachu,Common,singles,0.7342,25.3938,6.7500,26.1800,27.0100,0.7480,-0.4253,,,1.0000,2.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-10-21,575798|Normal,Pikachu,Common,singles,0.8429,28.5838,4.4900,29.9500,21.0100,0.6306,-0.6383,,,1.0000,1.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-11-04,575798|Normal,Pikachu,Common,singles,0.8505,22.6793,3.3900,20.6200,21.0100,0.9218,-0.4940,,,0.0000,1.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-12-02,575798|Normal,Pikachu,Common,singles,0.7386,21.0434,5.5000,20.6700,,,,,,1.0000,1.0000,50%+,jp-gold-silver-to-a-new-world,False
+2025-11-03,575828|Normal,Arcade Game,Rare,singles,0.7592,26.2037,6.3100,26.2300,26.0300,0.7463,-0.4533,25.6500,0.7128,1.0000,6.0000,50%+,jp-gold-silver-to-a-new-world,False
+2026-01-11,611868|1st Edition Holofoil,Meganium,Holo Rare,singles,0.7037,27.0000,8.0000,27.0000,27.0000,0.5443,-0.4414,40.0000,1.5107,0.0000,1.0000,50%+,jp-golden-sky-silvery-ocean,False
+2026-10-25,611871|1st Edition Holofoil,Porygon2,Holo Rare,singles,0.7971,49.2932,10.0000,50.0000,50.0000,1.7444,-0.3360,,,1.0000,1.0000,50%+,jp-golden-sky-silvery-ocean,False
+2025-09-02,611239|1st Edition Holofoil,Jolteon ex,,singles,0.7333,45.0000,12.0000,45.0000,45.0000,1.1017,-0.3502,30.0000,0.2887,1.0000,1.0000,50%+,jp-holon-research-tower-lightning-quarter-deck,False
+2026-06-12,604884|Holofoil,Houndoom,,singles,0.7514,20.0708,4.9900,29.9900,29.9900,1.4520,-0.4193,,,1.0000,8.0000,50%+,jp-hydreigon-half-deck,False
+2026-07-05,604884|Holofoil,Houndoom,,singles,0.7985,28.7801,5.8000,29.9900,29.9900,1.2202,-0.4193,,,1.0000,1.0000,50%+,jp-hydreigon-half-deck,False
+2026-07-19,604884|Holofoil,Houndoom,,singles,0.8319,29.6828,4.9900,29.9900,29.9900,1.4520,-0.4193,,,1.0000,12.0000,50%+,jp-hydreigon-half-deck,False
+2026-08-02,604884|Holofoil,Houndoom,,singles,0.7158,29.9129,8.5000,29.9900,29.9900,0.6882,-0.4193,,,1.0000,5.0000,50%+,jp-hydreigon-half-deck,False
+2026-08-30,604884|Holofoil,Houndoom,,singles,0.8336,29.9852,4.9900,29.9900,29.9200,1.4448,-0.4210,,,1.0000,1.0000,50%+,jp-hydreigon-half-deck,False
+2026-09-13,604884|Holofoil,Houndoom,,singles,0.7162,29.9538,8.5000,29.9200,29.9200,0.6832,-0.4198,,,1.0000,2.0000,50%+,jp-hydreigon-half-deck,False
+2026-09-27,604884|Holofoil,Houndoom,,singles,0.8333,29.9284,4.9900,29.9200,29.9200,1.4448,-0.4198,,,1.0000,5.0000,50%+,jp-hydreigon-half-deck,False
+2026-10-17,604884|Holofoil,Houndoom,,singles,0.8165,29.9212,5.4900,29.9200,29.9400,1.2987,-0.4193,,,1.0000,1.0000,50%+,jp-hydreigon-half-deck,False
+2026-05-13,608769|1st Edition,Gallade E4 LV.X,,singles,0.7173,35.3686,10.0000,35.0000,35.0000,0.8040,-0.3901,75.0000,3.3117,1.0000,5.0000,50%+,jp-infernape-vs-gallade-sp-deck-kit-gallade,False
+2026-07-13,608769|1st Edition,Gallade E4 LV.X,,singles,0.7143,35.0009,10.0000,35.0000,35.0000,0.8040,-0.3901,,,1.0000,2.0000,50%+,jp-infernape-vs-gallade-sp-deck-kit-gallade,False
+2026-11-13,608769|1st Edition,Gallade E4 LV.X,,singles,0.8011,65.3682,13.0000,75.0000,,,,,,1.0000,12.0000,50%+,jp-infernape-vs-gallade-sp-deck-kit-gallade,False
+2026-08-31,608777|1st Edition,Infernape E4 LV.X,,singles,0.7415,57.9921,14.9900,60.0000,60.0000,1.4240,-0.3142,,,1.0000,1.0000,50%+,jp-infernape-vs-gallade-sp-deck-kit-infernape,False
+2026-09-14,608148|1st Edition Holofoil,Empoleon,Holo Rare,singles,0.7137,22.7038,6.5000,22.7100,22.7100,0.4238,-0.4821,,,1.0000,1.0000,50%+,jp-intense-fight-in-the-destroyed-sky,False
+2026-09-28,608148|1st Edition Holofoil,Empoleon,Holo Rare,singles,0.7138,22.7084,6.5000,22.7100,22.7100,0.4238,-0.4821,,,1.0000,5.0000,50%+,jp-intense-fight-in-the-destroyed-sky,False
+2025-11-29,608165|Unlimited Holofoil,Heatran LV.X,Rare Holo LV.X,singles,0.7044,30.4461,9.0000,15.0000,15.0000,-0.4031,-0.6047,16.5000,-0.3011,1.0000,4.0000,50%+,jp-intense-fight-in-the-destroyed-sky,False
+2026-11-28,608174|Unlimited Holofoil,Machamp LV.X,Rare Holo LV.X,singles,0.7249,79.9606,22.0000,79.9900,,,,,,1.0000,13.0000,50%+,jp-intense-fight-in-the-destroyed-sky,False
+2026-11-14,614610|Normal,Bulbasaur - 18,,singles,0.7510,140.5725,35.0000,159.9500,,,,,,0.0000,1.0000,50%+,jp-intro-pack-bulbasaur,False
+2026-09-24,614616|Normal,Electabuzz,,singles,0.7720,30.7017,7.0000,30.6700,35.4000,1.3908,-0.3016,,,0.0000,1.0000,50%+,jp-intro-pack-bulbasaur,False
+2026-11-14,614618|Normal,Ivysaur - 22,,singles,0.7684,43.1759,10.0000,47.5000,,,,,,1.0000,1.0000,50%+,jp-intro-pack-bulbasaur,False
+2026-04-11,614619|Normal,Ivysaur - 32,,singles,0.7282,29.4308,8.0000,29.5600,29.5600,0.7346,-0.4222,31.2400,0.8595,1.0000,1.0000,50%+,jp-intro-pack-bulbasaur,False
+2026-04-25,614619|Normal,Ivysaur - 32,,singles,0.7291,29.5277,8.0000,29.5600,29.5600,0.7346,-0.4222,31.2400,0.8595,1.0000,8.0000,50%+,jp-intro-pack-bulbasaur,False
+2026-05-24,614651|Holofoil,Blastoise,,singles,0.7143,349.8956,99.9700,349.9500,349.9500,1.6781,-0.2199,250.0000,0.8993,0.0000,14.0000,50%+,jp-intro-pack-squirtle,True
+2026-05-06,608551|Holofoil,Gyarados,Common,singles,0.7217,99.4997,27.6900,99.9900,99.9900,1.4642,-0.2696,72.4900,0.7415,1.0000,9.0000,50%+,jp-l-p-legends-promos,False
+2026-05-20,608551|Holofoil,Gyarados,Common,singles,0.7227,99.8672,27.6900,99.9900,99.9900,1.4642,-0.2696,72.4900,0.7415,1.0000,2.0000,50%+,jp-l-p-legends-promos,False
+2026-04-30,608042|1st Edition Holofoil,Slowking,Holo Rare,singles,0.8095,20.9981,4.0000,21.0000,21.0000,0.7474,-0.5024,,,1.0000,1.0000,50%+,jp-l1-heartgold-collection,False
+2026-05-15,608042|1st Edition Holofoil,Slowking,Holo Rare,singles,0.8095,20.9996,4.0000,21.0000,21.0000,0.7474,-0.5024,4.0000,-1.2631,1.0000,1.0000,50%+,jp-l1-heartgold-collection,False
+2026-08-15,608095|1st Edition Holofoil,Totodile (Mirror Holofoil),Common,singles,0.9426,34.6617,1.9900,59.9900,,,,,,1.0000,7.0000,50%+,jp-l1-heartgold-collection,False
+2026-07-20,608159|1st Edition Holofoil,Tauros (Mirror Holofoil),Uncommon,singles,0.7336,29.9900,7.9900,29.9900,29.9900,0.7683,-0.4193,,,1.0000,1.0000,50%+,jp-l1-heartgold-collection,False
+2026-08-03,608159|1st Edition Holofoil,Tauros (Mirror Holofoil),Uncommon,singles,0.7336,29.9900,7.9900,29.9900,29.9900,0.7683,-0.4193,,,0.0000,8.0000,50%+,jp-l1-heartgold-collection,False
+2026-08-17,608159|1st Edition Holofoil,Tauros (Mirror Holofoil),Uncommon,singles,0.7336,29.9900,7.9900,29.9900,7.9900,-0.8687,-0.9569,,,1.0000,9.0000,50%+,jp-l1-heartgold-collection,False
+2026-11-25,608248|1st Edition Holofoil,Ninetales,Holo Rare,singles,0.7291,44.3015,12.0000,45.0000,,,,,,1.0000,1.0000,50%+,jp-l1-soulsilver-collection,False
+2026-09-29,608262|1st Edition Holofoil,Quagsire,Holo Rare,singles,0.7662,20.0631,4.6900,16.5000,16.5000,0.1028,-0.5731,,,1.0000,5.0000,50%+,jp-l1-soulsilver-collection,False
+2026-04-27,608266|1st Edition,Pichu,Holo Rare,singles,0.7144,28.0155,8.0000,28.3300,28.3300,0.6432,-0.4310,,,1.0000,1.0000,50%+,jp-l1-soulsilver-collection,False
+2026-08-27,608266|1st Edition,Pichu,Holo Rare,singles,0.7333,29.9910,8.0000,30.0000,30.0000,0.7674,-0.4192,,,1.0000,1.0000,50%+,jp-l1-soulsilver-collection,False
+2026-09-21,608818|1st Edition Holofoil,Espeon,Holo Rare,singles,0.7434,84.0100,21.5600,84.0100,84.0100,1.5593,-0.2825,,,0.0000,12.0000,50%+,jp-l2-revival-legends,False
+2026-10-05,608818|1st Edition Holofoil,Espeon,Holo Rare,singles,0.7434,84.0100,21.5600,84.0100,84.0100,1.5593,-0.2825,,,1.0000,2.0000,50%+,jp-l2-revival-legends,False
+2026-11-06,608818|1st Edition Holofoil,Espeon,Holo Rare,singles,0.7434,84.0100,21.5600,84.0100,,,,,,1.0000,14.0000,50%+,jp-l2-revival-legends,False
+2025-12-19,608838|1st Edition Holofoil,Tyranitar,Super Rare Holo,singles,0.7219,75.5024,21.0000,119.9900,119.9900,2.8314,-0.2582,21.0000,-0.5024,1.0000,1.0000,50%+,jp-l2-revival-legends,False
+2025-03-21,576782|Holofoil,Erika's Dragonair,Holo Rare,singles,0.7156,21.0963,6.0000,21.0000,20.8900,0.3388,-0.5061,20.2400,0.2795,0.0000,1.0000,50%+,jp-leaders-stadium,False
+2025-04-11,576829|Normal,Misty's Tears,Common,singles,0.7195,53.2906,14.9500,53.4000,54.2700,1.1706,-0.3153,65.1800,1.6634,0.0000,1.0000,50%+,jp-leaders-stadium,False
+2026-11-23,608718|Holofoil,Metagross,,singles,0.9348,23.0111,1.5000,25.0000,,,,,,0.0000,1.0000,50%+,jp-leafeon-vs-metagross-expert-deck-metagross,False
+2026-03-06,649581|Normal,Lillie's Determination - 007/M-P (GYM),Promo,singles,0.7739,26.5396,6.0000,26.6600,26.6600,0.8656,-0.4442,6.0000,-1.0205,1.0000,6.0000,50%+,jp-m-p-promotional-cards,False
+2026-03-30,649581|Normal,Lillie's Determination - 007/M-P (GYM),Promo,singles,0.7752,26.6488,5.9900,26.6600,,,,6.0000,-1.0205,1.0000,1.0000,50%+,jp-m-p-promotional-cards,False
+2026-09-10,684574|Holofoil,Mega Slowbro ex - 071/M-P (GYM),Promo,singles,0.7604,25.0000,5.9900,25.0000,25.0000,0.7160,-0.4588,,,1.0000,1.0000,50%+,jp-m-p-promotional-cards,False
+2026-07-01,612836|1st Edition Holofoil,Omastar,Holo Rare,singles,0.7579,20.6543,5.0000,29.9900,29.9900,1.4489,-0.4193,,,1.0000,2.0000,50%+,jp-magma-vs-aqua-two-ambitions,False
+2026-10-05,612836|1st Edition Holofoil,Omastar,Holo Rare,singles,0.7066,29.9892,8.8000,29.9900,29.9900,0.6444,-0.4193,,,1.0000,1.0000,50%+,jp-magma-vs-aqua-two-ambitions,False
+2026-11-02,612836|1st Edition Holofoil,Omastar,Holo Rare,singles,0.7066,29.9899,8.8000,29.9900,29.9900,0.6444,-0.4193,,,1.0000,2.0000,50%+,jp-magma-vs-aqua-two-ambitions,False
+2026-11-22,612836|1st Edition Holofoil,Omastar,Holo Rare,singles,0.8333,29.9900,5.0000,29.9900,,,,,,1.0000,1.0000,50%+,jp-magma-vs-aqua-two-ambitions,False
+2026-02-22,613936|Normal,Marill,,singles,0.7252,72.7896,20.0000,72.9000,72.9000,1.3441,-0.2947,38.4000,0.1312,1.0000,1.0000,50%+,jp-mcdonald-s-pok-mon-e-minimum-pack,False
+2026-06-26,613943|Normal,Sandshrew,,singles,0.7296,55.4799,15.0000,55.4800,55.4800,1.2190,-0.3231,,,0.0000,1.0000,50%+,jp-mcdonald-s-pok-mon-e-minimum-pack,False
+2026-10-31,654627|Holofoil,Grass Energy,,singles,0.8751,39.9489,4.9900,40.0000,40.0000,2.4848,-0.3679,,,1.0000,1.0000,50%+,jp-mcdonald-s-pok-mon-e-minimum-pack,False
+2026-10-09,716772|Holofoil,Victini - 041/040,,singles,0.7962,39.2628,8.0000,20.2900,7.9850,-0.8692,-0.9389,,,1.0000,1.0000,50%+,jp-mf-30th-celebration-premium-deck-set-espeon-umbreon,False
+2026-06-28,611539|1st Edition,Diglett,Common,singles,0.8500,20.0064,3.0000,20.0000,20.0000,0.9116,-0.5157,,,1.0000,1.0000,50%+,jp-miracle-crystal,False
+2026-10-19,611557|1st Edition Holofoil,Banette,Holo Rare,singles,0.8337,30.0000,4.9900,30.0000,3.9900,-1.2306,-1.0546,,,1.0000,14.0000,50%+,jp-miracle-crystal,False
+2026-09-20,613558|1st Edition Holofoil,Mawile,Holo Rare,singles,0.9423,69.3379,4.0000,69.3400,69.3400,6.4645,-0.2994,,,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2026-04-03,613563|1st Edition,Pikachu,Common,singles,0.9068,64.4008,6.0000,99.0000,99.0000,7.4696,-0.2703,31.9700,1.3503,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2026-04-17,613563|1st Edition,Pikachu,Common,singles,0.7751,88.9097,20.0000,99.0000,99.0000,2.2617,-0.2703,31.9700,-0.0949,1.0000,13.0000,50%+,jp-miracle-of-the-desert,False
+2026-05-08,613563|1st Edition,Pikachu,Common,singles,0.8157,97.6786,18.0000,99.0000,74.5000,1.6315,-0.4630,31.9700,-0.0077,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2026-06-03,613563|1st Edition,Pikachu,Common,singles,0.8110,79.3727,15.0000,74.5000,74.5000,2.0758,-0.2927,,,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2026-07-22,613563|1st Edition,Pikachu,Common,singles,0.7017,67.0144,19.9900,66.3300,50.9800,0.5742,-0.4815,,,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2026-08-05,613563|1st Edition,Pikachu,Common,singles,0.7293,66.5005,18.0000,66.3300,35.6400,0.1337,-0.6592,,,1.0000,12.0000,50%+,jp-miracle-of-the-desert,False
+2026-06-30,613569|Unlimited Holofoil,Sableye,Holo Rare,singles,0.7363,68.2651,18.0000,69.0000,69.0000,1.4195,-0.2998,,,1.0000,1.0000,50%+,jp-miracle-of-the-desert,False
+2025-11-30,613760|Normal,Piplup M - 007/022,,singles,0.8186,82.6972,15.0000,82.5000,82.5000,2.4362,-0.2840,69.9900,1.8726,1.0000,3.0000,50%+,jp-movie-commemoration-random-pack,False
+2026-03-29,613762|Holofoil,Spiky-eared Pichu M - 010/022,,singles,0.7648,85.0460,20.0000,86.6300,86.6300,1.8268,-0.2801,91.5400,1.9994,1.0000,1.0000,50%+,jp-movie-commemoration-random-pack,False
+2026-10-11,613813|Normal,Ash's Phanpy,,singles,0.7458,23.6009,6.0000,24.1600,24.1600,0.6373,-0.4669,,,1.0000,1.0000,50%+,jp-movie-commemoration-vs-pack-aura-s-lucario,False
+2025-12-18,613815|Normal,Rota's Bonsly,,singles,0.7499,39.9900,10.0000,39.9900,39.9900,1.1168,-0.3679,27.4700,0.3319,1.0000,1.0000,50%+,jp-movie-commemoration-vs-pack-aura-s-lucario,False
+2026-09-10,613819|Normal,Kidd's Weavile - 009/020,,singles,0.8665,29.9614,4.0000,29.9900,34.9900,2.4020,-0.2971,,,1.0000,7.0000,50%+,jp-movie-commemoration-vs-pack-aura-s-lucario,False
+2026-05-28,613787|Normal,Brock's Marshtomp,,singles,0.7524,32.3063,8.0000,33.0000,33.0000,0.9904,-0.4008,,,0.0000,1.0000,50%+,jp-movie-commemoration-vs-pack-sea-s-manaphy,False
+2026-11-28,613787|Normal,Brock's Marshtomp,,singles,0.8362,54.8724,8.9900,55.0000,,,,,,1.0000,1.0000,50%+,jp-movie-commemoration-vs-pack-sea-s-manaphy,False
+2026-03-27,658369|Unlimited,Ash's Torkoal,Common,singles,0.7089,20.6137,6.0000,34.9900,34.9900,1.6260,-0.3902,39.0000,1.9921,1.0000,11.0000,50%+,jp-movie-commemoration-vs-pack-sky-splitting-deoxys,False
+2026-05-22,658369|Unlimited,Ash's Torkoal,Common,singles,0.7135,34.9093,10.0000,34.9900,34.9900,0.8033,-0.3902,39.0000,1.0547,1.0000,10.0000,50%+,jp-movie-commemoration-vs-pack-sky-splitting-deoxys,False
+2026-09-26,658372|Unlimited,Rafe's Blaziken,Common,singles,0.7476,47.5353,12.0000,49.0000,49.0000,1.3185,-0.3386,,,1.0000,13.0000,50%+,jp-movie-commemoration-vs-pack-sky-splitting-deoxys,False
+2026-10-10,658372|Unlimited,Rafe's Blaziken,Common,singles,0.7534,48.6676,12.0000,49.0000,49.0000,1.3185,-0.3386,,,1.0000,9.0000,50%+,jp-movie-commemoration-vs-pack-sky-splitting-deoxys,False
+2026-11-07,658372|Unlimited,Rafe's Blaziken,Common,singles,0.7550,48.9798,12.0000,49.0000,,,,,,1.0000,14.0000,50%+,jp-movie-commemoration-vs-pack-sky-splitting-deoxys,False
+2026-07-08,613829|Normal,Forina's Linoone,,singles,0.7593,20.7695,5.0000,29.9900,29.9900,1.4489,-0.4193,,,1.0000,5.0000,50%+,jp-movie-commemoration-vs-pack,False
+2026-07-20,576112|1st Edition,Electrode,Uncommon,singles,0.8089,26.1649,5.0000,30.0000,30.0000,1.4499,-0.4192,,,1.0000,1.0000,50%+,jp-mysterious-mountains,False
+2026-01-06,575679|Holofoil,Aerodactyl,Holo Rare,singles,0.7648,21.2195,4.9900,20.8100,20.8100,0.5049,-0.5048,23.0300,0.7339,0.0000,1.0000,50%+,jp-mystery-of-the-fossils,False
+2025-05-28,575682|Holofoil,Dragonite,Holo Rare,singles,0.7126,52.1860,15.0000,54.6600,52.2700,1.0744,-0.3582,78.9600,2.2767,0.0000,1.0000,50%+,jp-mystery-of-the-fossils,False
+2025-03-11,575694|Holofoil,Zapdos,Holo Rare,singles,0.7413,38.6552,10.0000,38.9000,36.2200,0.8805,-0.4238,26.4200,0.2661,1.0000,4.0000,50%+,jp-mystery-of-the-fossils,False
+2026-08-25,611501|1st Edition Holofoil,Nidoqueen (Delta Species),Holo Rare,singles,0.7094,24.9500,7.2500,24.9500,24.9500,0.4962,-0.4592,,,1.0000,2.0000,50%+,jp-offense-and-defense-of-the-furthest-ends,False
+2026-04-21,613709|Normal,Ho-Oh - 010/P,,singles,0.7204,24.9998,6.9900,25.0000,25.0000,0.5401,-0.4588,25.0000,0.5401,0.0000,1.0000,50%+,jp-p-promotional-cards,False
+2026-12-04,613712|Normal,Lanturn - 031/P,,singles,0.7124,34.7762,10.0000,35.0000,,,,,,1.0000,1.0000,50%+,jp-p-promotional-cards,False
+2026-11-03,613727|Normal,Rapidash - 011/P,,singles,0.8250,34.2929,6.0000,34.5000,34.5000,1.5813,-0.3927,,,1.0000,5.0000,50%+,jp-p-promotional-cards,False
+2026-01-24,613743|Normal,Zapdos - 024/P,,singles,0.7615,83.8584,20.0000,84.5000,84.5000,1.7519,-0.2820,79.9900,1.5934,1.0000,13.0000,50%+,jp-p-promotional-cards,False
+2026-02-20,613743|Normal,Zapdos - 024/P,,singles,0.7774,84.4570,18.8000,84.5000,84.5000,1.9050,-0.2820,79.9900,1.7377,1.0000,1.0000,50%+,jp-p-promotional-cards,False
+2026-03-20,613743|Normal,Zapdos - 024/P,,singles,0.7704,84.4973,19.4000,84.5000,84.5000,1.8264,-0.2820,79.9900,1.6636,1.0000,5.0000,50%+,jp-p-promotional-cards,False
+2026-06-12,613743|Normal,Zapdos - 024/P,,singles,0.7041,84.5000,25.0000,84.5000,79.9900,1.1264,-0.3234,,,1.0000,4.0000,50%+,jp-p-promotional-cards,False
+2026-10-21,613420|Normal,Deoxys - 017/PCG-P,,singles,0.7623,29.4130,6.9900,30.0000,30.0000,0.9503,-0.4192,,,1.0000,5.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-07-07,613421|Normal,Deoxys - 019/PCG-P,,singles,0.7828,22.9782,4.9900,22.9900,22.9900,0.7298,-0.4790,,,1.0000,2.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-11-23,613425|Normal,Donphan - 109/PCG-P,,singles,0.7995,24.9413,5.0000,25.0000,,,,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-03-06,613440|Normal,Latias (Delta Species) - 120/PCG-P,,singles,0.8074,25.9560,5.0000,35.0000,35.0000,1.9651,-0.3901,33.9900,1.8610,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2025-09-25,613442|Normal,Latios (Delta Species) - 122/PCG-P,,singles,0.8182,33.0000,6.0000,33.0000,33.0000,1.4444,-0.4008,20.0000,0.2576,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2025-10-09,613442|Normal,Latios (Delta Species) - 122/PCG-P,,singles,0.8182,33.0000,6.0000,33.0000,33.0000,1.4444,-0.4008,8.4000,-0.8014,1.0000,11.0000,50%+,jp-pcg-p-promotional-cards,False
+2025-11-29,613442|Normal,Latios (Delta Species) - 122/PCG-P,,singles,0.7576,33.0000,8.0000,33.0000,33.0000,0.9904,-0.4008,9.2000,-0.7788,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-11-13,613443|Normal,Lugia - 038/PCG-P,,singles,0.9917,121.1711,1.0000,125.0000,,,,,,0.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-05-29,613444|Normal,Lugia - 141/PCG-P,,singles,0.7141,74.4993,21.3000,75.0000,75.0000,1.2873,-0.2921,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-06-12,613444|Normal,Lugia - 141/PCG-P,,singles,0.8397,74.8745,12.0000,75.0000,75.0000,2.7277,-0.2921,,,,11.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-03-24,613453|Normal,Mew - 085/PCG-P,,singles,0.7737,123.6900,27.9900,123.6900,123.6900,2.0570,-0.2565,229.9900,4.8233,1.0000,3.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-04-07,613453|Normal,Mew - 085/PCG-P,,singles,0.7737,123.6900,27.9900,123.6900,123.6900,2.0570,-0.2565,229.9900,4.8233,0.0000,7.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-09-07,613500|Normal,Rota's Weavile - 089/PCG-P,,singles,0.7749,26.6592,6.0000,26.6600,26.6600,0.8656,-0.4442,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-07-14,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8501,20.0108,3.0000,27.1800,27.1800,1.9080,-0.4399,,,1.0000,3.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-07-28,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8928,25.1770,2.7000,27.1800,27.1800,2.0675,-0.4399,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-08-11,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8875,26.6648,3.0000,27.1800,27.1800,1.9080,-0.4399,,,1.0000,2.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-08-27,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8172,27.0735,4.9500,27.1800,27.1800,1.1733,-0.4399,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-09-10,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8895,27.1533,3.0000,27.1800,27.1800,1.9080,-0.4399,,,1.0000,13.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-09-24,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8160,27.1733,5.0000,27.1800,27.1800,1.1593,-0.4399,,,1.0000,11.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-10-08,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8160,27.1783,5.0000,27.1800,27.1800,1.1593,-0.4399,,,1.0000,7.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-10-22,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.7060,27.1796,7.9900,27.1800,27.1800,0.5592,-0.4399,,,1.0000,6.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-11-05,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.8896,27.1799,3.0000,27.1800,27.1800,1.9080,-0.4399,,,1.0000,3.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-12-04,613502|Normal,Samiya's Buizel - 151/PCG-P,,singles,0.7060,27.1800,7.9900,27.1800,,,,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-04-13,613521|Normal,Tauros - 049/PCG-P,,singles,0.7755,20.0453,4.5000,22.5000,22.5000,0.7924,-0.4844,20.0000,0.5171,1.0000,12.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-10-13,613524|Normal,Totodile - 030/PCG-P,,singles,0.8348,48.4124,8.0000,48.3300,48.3300,2.1299,-0.3404,,,1.0000,14.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-11-03,613524|Normal,Totodile - 030/PCG-P,,singles,0.8345,48.3403,8.0000,48.3300,48.3300,2.1299,-0.3404,,,1.0000,1.0000,50%+,jp-pcg-p-promotional-cards,False
+2026-06-15,576650|Holofoil,Vaporeon,Holo Rare,singles,0.7348,33.9030,8.9900,33.8100,36.0550,1.0308,-0.3472,,,0.0000,6.0000,50%+,jp-pokemon-jungle,False
+2025-05-28,591888|Holofoil,Mewtwo,,singles,0.7102,34.4752,9.9900,34.6800,34.6600,0.7841,-0.3922,32.2200,0.6310,1.0000,1.0000,50%+,jp-pokemon-tcg-classic-blastoise,False
+2025-06-11,591888|Holofoil,Mewtwo,,singles,0.7109,34.5514,9.9900,34.2500,33.9800,0.7414,-0.3998,32.2200,0.6310,1.0000,1.0000,50%+,jp-pokemon-tcg-classic-blastoise,False
+2026-09-28,615327|Normal,Bugsy's Technical Machine 01,Uncommon,singles,0.7533,20.2716,5.0000,20.2700,20.4900,0.4699,-0.5044,,,0.0000,1.0000,50%+,jp-pokemon-vs,False
+2026-10-23,630795|Normal,Pryce's Lapras,Common,singles,0.7460,57.6461,14.6400,62.1900,62.1900,1.5734,-0.3104,,,1.0000,1.0000,50%+,jp-pokemon-vs,False
+2025-11-29,631778|Normal,Brock's Kabutops,Common,singles,0.8194,55.3096,9.9900,57.5000,,,,66.0500,2.7535,1.0000,1.0000,50%+,jp-pokemon-vs,False
+2025-08-09,631883|Holofoil,Rocket's Raikou,Holo Rare,singles,0.7124,149.4620,42.9900,150.0000,150.0000,1.5151,-0.2467,104.9700,0.7274,1.0000,4.0000,50%+,jp-pokemon-vs,False
+2026-09-29,631897|Holofoil,Rocket's Entei,Holo Rare,singles,0.7358,492.1056,130.0000,499.9900,499.9900,1.9769,-0.2139,,,1.0000,1.0000,50%+,jp-pokemon-vs,True
+2026-10-23,631898|Holofoil,Rocket's Suicune,Holo Rare,singles,0.7571,349.9568,85.0000,349.9900,349.9900,2.1352,-0.2199,,,1.0000,1.0000,50%+,jp-pokemon-vs,True
+2025-09-18,631899|Normal,Lance's Charizard,Common,singles,0.8039,254.9500,50.0000,254.9500,254.9500,2.7730,-0.2275,149.9900,1.1808,0.0000,1.0000,50%+,jp-pokemon-vs,True
+2025-09-10,631902|Normal,Lance's Dragonite,Common,singles,0.7396,172.7872,45.0000,175.0000,175.0000,1.8282,-0.2400,192.4900,2.1213,1.0000,7.0000,50%+,jp-pokemon-vs,True
+2026-11-21,647554|Holofoil,Rocket's Tyranitar,Holo Rare,singles,0.7000,299.9736,90.0000,299.9900,,,,,,0.0000,9.0000,50%+,jp-pokemon-vs,True
+2025-11-01,613889|Holofoil,PokePark's Torchic,,singles,0.7132,122.0474,35.0000,200.0000,200.0000,3.1069,-0.2350,,,1.0000,1.0000,50%+,jp-pokepark-forest,False
+2025-06-14,607049|1st Edition Holofoil,Ampharos,Holo Rare,singles,0.7749,39.9901,9.0000,40.0000,40.0000,1.2974,-0.3679,10.0000,-0.7432,1.0000,1.0000,50%+,jp-pt1-galactic-s-conquest,False
+2025-06-29,607049|1st Edition Holofoil,Ampharos,Holo Rare,singles,0.7750,39.9978,9.0000,40.0000,40.0000,1.2974,-0.3679,10.8800,-0.6834,1.0000,1.0000,50%+,jp-pt1-galactic-s-conquest,False
+2026-05-27,607058|1st Edition Holofoil,Rampardos,Holo Rare,singles,0.8037,20.3279,3.9900,24.9900,24.9900,1.2226,-0.4589,,,1.0000,5.0000,50%+,jp-pt1-galactic-s-conquest,False
+2026-07-05,607059|1st Edition Holofoil,Shaymin,Holo Rare,singles,0.7596,20.7984,5.0000,24.9900,24.9900,0.9336,-0.4589,,,1.0000,1.0000,50%+,jp-pt1-galactic-s-conquest,False
+2026-08-03,607059|1st Edition Holofoil,Shaymin,Holo Rare,singles,0.7978,24.7316,5.0000,24.9900,22.0000,0.6255,-0.5451,,,1.0000,1.0000,50%+,jp-pt1-galactic-s-conquest,False
+2026-07-22,607158|Unlimited,Quagsire GL,Common,singles,0.7593,24.9277,6.0000,25.0000,25.0000,0.7140,-0.4588,,,1.0000,7.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-09-15,607158|Unlimited,Quagsire GL,Common,singles,0.8880,24.9998,2.8000,25.0000,25.0000,1.6991,-0.4588,,,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-10-28,607158|Unlimited,Quagsire GL,Common,singles,0.7600,25.0000,6.0000,25.0000,2.8000,-1.3127,-1.0987,,,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-11-07,607162|1st Edition,Snorlax,Common,singles,0.7238,28.9634,8.0000,30.5000,,,,,,,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-09-07,607171|1st Edition Holofoil,Flygon,Holo Rare,singles,0.8518,33.6667,4.9900,34.9900,34.9900,1.9679,-0.3902,,,0.0000,5.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-09-21,607171|1st Edition Holofoil,Flygon,Holo Rare,singles,0.7114,34.6544,10.0000,34.9900,34.9900,0.8033,-0.3902,,,1.0000,11.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-04-12,607175|1st Edition Holofoil,Mismagius GL,Holo Rare,singles,0.8145,21.5053,3.9900,21.9700,21.9700,0.8649,-0.4905,7.7200,-0.8229,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-05-22,607175|1st Edition Holofoil,Mismagius GL,Holo Rare,singles,0.7723,21.9612,5.0000,21.9700,21.9700,0.6224,-0.4905,10.3500,-0.5749,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-06-19,607175|1st Edition Holofoil,Mismagius GL,Holo Rare,singles,0.7729,21.9695,4.9900,21.9700,21.9700,0.6245,-0.4905,,,1.0000,5.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-07-03,607175|1st Edition Holofoil,Mismagius GL,Holo Rare,singles,0.7724,21.9699,5.0000,21.9700,21.9700,0.6224,-0.4905,,,1.0000,11.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-07-30,607175|1st Edition Holofoil,Mismagius GL,Holo Rare,singles,0.7041,21.9700,6.5000,21.9700,21.9700,0.3599,-0.4905,,,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-08-17,607188|Unlimited,Glaceon,Rare,singles,0.8197,27.7321,5.0000,27.5000,27.5000,1.1923,-0.4374,,,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-05-23,607201|1st Edition Holofoil,Hippowdon LV.X,Holo Rare,singles,0.7502,43.9982,10.9900,44.0000,44.0000,1.1978,-0.3535,25.0000,0.0924,1.0000,1.0000,50%+,jp-pt2-bonds-to-the-end-of-time,False
+2026-09-20,607385|1st Edition,Murkrow,Common,singles,0.8115,21.2235,4.0000,21.3300,17.2900,0.3087,-0.6325,,,1.0000,1.0000,50%+,jp-pt3-beat-of-the-frontier,False
+2026-04-01,607403|1st Edition Holofoil,Garchomp,Holo Rare,singles,0.7224,36.0213,10.0000,36.0000,36.0000,0.8667,-0.3852,69.6900,2.9788,1.0000,1.0000,50%+,jp-pt3-beat-of-the-frontier,False
+2026-08-12,607647|1st Edition Holofoil,Arceus - 060/090,Holo Rare,singles,0.7000,99.9983,30.0000,100.0000,100.0000,1.2907,-0.2696,,,0.0000,1.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-09-10,607649|1st Edition Holofoil,Arceus - 076/090,Holo Rare,singles,0.7456,58.9547,15.0000,68.8000,68.8000,1.8190,-0.3001,,,1.0000,5.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-09-29,607649|1st Edition Holofoil,Arceus - 076/090,Holo Rare,singles,0.7769,67.1999,14.9900,68.8000,68.8000,1.8206,-0.3001,,,1.0000,1.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-08-16,607675|1st Edition Holofoil,Froslass,Holo Rare,singles,0.8094,23.6117,4.5000,23.6400,25.5000,1.1228,-0.4157,,,1.0000,13.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-10-20,607675|1st Edition Holofoil,Froslass,Holo Rare,singles,0.8762,31.9026,3.9500,32.0000,32.0000,2.0711,-0.4066,,,1.0000,14.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-11-24,607675|1st Edition Holofoil,Froslass,Holo Rare,singles,0.7503,31.9973,7.9900,32.0000,,,,,,1.0000,1.0000,50%+,jp-pt4-advent-of-arceus,False
+2026-06-30,607911|Holofoil,Mewtwo LV.X,,singles,0.7873,46.9700,9.9900,46.9700,46.9700,1.5564,-0.3443,,,0.0000,1.0000,50%+,jp-ptm-mewtwo-lv-x-collection-pack,False
+2026-12-04,607911|Holofoil,Mewtwo LV.X,,singles,0.7360,170.3914,44.9900,170.5900,,,,,,1.0000,4.0000,50%+,jp-ptm-mewtwo-lv-x-collection-pack,True
+2026-11-06,607913|Normal,Lucario,,singles,0.7374,26.9962,7.0900,28.3300,,,,,,1.0000,8.0000,50%+,jp-ptm-mewtwo-lv-x-collection-pack,False
+2026-08-25,607933|Holofoil,Glaceon,,singles,0.7972,49.3129,10.0000,49.9900,49.9900,1.7437,-0.3360,,,1.0000,7.0000,50%+,jp-pts-shaymin-lv-x-collection-pack,False
+2026-10-19,607933|Holofoil,Glaceon,,singles,0.7199,49.9871,14.0000,49.9900,49.9900,1.0892,-0.3360,,,1.0000,1.0000,50%+,jp-pts-shaymin-lv-x-collection-pack,False
+2026-10-01,607935|Holofoil,Eevee,,singles,0.7917,99.3831,20.7000,100.0000,100.0000,2.1985,-0.2696,,,1.0000,1.0000,50%+,jp-pts-shaymin-lv-x-collection-pack,False
+2026-08-25,677700|Holofoil,Venusaur ex,Unrated single,singles,0.7600,125.0000,30.0000,125.0000,125.0000,1.9014,-0.2559,,,1.0000,12.0000,50%+,jp-random-constructed-starter-decks-venusaur-charizard-blastoise,False
+2026-09-11,677700|Holofoil,Venusaur ex,Unrated single,singles,0.7120,125.0000,36.0000,125.0000,125.0000,1.4524,-0.2559,,,1.0000,1.0000,50%+,jp-random-constructed-starter-decks-venusaur-charizard-blastoise,False
+2026-09-25,677700|Holofoil,Venusaur ex,Unrated single,singles,0.7440,125.0000,32.0000,125.0000,125.0000,1.7345,-0.2559,,,1.0000,8.0000,50%+,jp-random-constructed-starter-decks-venusaur-charizard-blastoise,False
+2026-06-06,575745|Holofoil,Dark Dragonite,Holo Rare,singles,0.7096,85.4995,24.8300,90.3700,95.4000,1.5865,-0.2336,,,1.0000,1.0000,50%+,jp-rocket-gang,False
+2026-07-09,575745|Holofoil,Dark Dragonite,Holo Rare,singles,0.7411,95.8999,24.8300,98.7000,109.4900,1.9951,-0.1854,,,0.0000,1.0000,50%+,jp-rocket-gang,False
+2026-10-26,575757|Holofoil,Here Comes Team Rocket!,Super Rare Holo,singles,0.7043,73.5639,21.7500,80.8700,92.1300,1.8046,-0.1778,,,0.0000,2.0000,50%+,jp-rocket-gang,False
+2026-11-23,575757|Holofoil,Here Comes Team Rocket!,Super Rare Holo,singles,0.7971,89.1999,18.1000,92.1300,,,,,,1.0000,11.0000,50%+,jp-rocket-gang,False
+2025-10-18,612979|1st Edition Holofoil,Salamence,Holo Rare,singles,0.7039,27.4924,8.1400,27.5000,27.5000,0.5612,-0.4374,10.0700,-0.7178,1.0000,1.0000,50%+,jp-rulers-of-the-heavens,False
+2025-11-01,612979|1st Edition Holofoil,Salamence,Holo Rare,singles,0.7040,27.4981,8.1400,27.5000,27.5000,0.5612,-0.4374,12.0000,-0.5762,1.0000,8.0000,50%+,jp-rulers-of-the-heavens,False
+2026-04-03,612982|1st Edition Holofoil,Flygon,Holo Rare,singles,0.8142,26.9075,5.0000,27.0000,31.0000,1.5529,-0.3338,35.0000,1.9651,1.0000,5.0000,50%+,jp-rulers-of-the-heavens,False
+2026-11-01,612985|1st Edition Holofoil,Plusle,Holo Rare,singles,0.7055,74.6923,22.0000,74.9900,74.9900,1.2224,-0.2921,,,1.0000,5.0000,50%+,jp-rulers-of-the-heavens,False
+2026-08-03,612986|1st Edition Holofoil,Roselia,Holo Rare,singles,0.8008,20.0272,3.9900,21.0800,21.0800,0.7595,-0.5014,,,1.0000,9.0000,50%+,jp-rulers-of-the-heavens,False
+2026-10-07,613011|1st Edition,Dratini,Uncommon,singles,0.7683,28.0564,6.5000,29.9900,29.9900,1.0525,-0.4193,,,1.0000,1.0000,50%+,jp-rulers-of-the-heavens,False
+2026-11-04,613011|1st Edition,Dratini,Uncommon,singles,0.7824,29.8653,6.5000,29.9900,29.9900,1.0525,-0.4193,,,1.0000,11.0000,50%+,jp-rulers-of-the-heavens,False
+2026-10-09,597516|Holofoil,Galarian Moltres - S-P (Oversize Card),Common,singles,0.7010,66.8792,20.0000,79.9900,49.6600,0.5271,-0.5799,,,1.0000,1.0000,50%+,jp-s-p-sword-shield-promos,False
+2025-09-16,569924|Holofoil,Origin Forme Palkia VSTAR - 081/067,Hyper Rare,singles,0.9518,20.7669,1.0000,21.0000,21.0000,2.1387,-0.5024,19.3300,1.7839,0.0000,1.0000,50%+,jp-s10p-space-juggler,False
+2025-08-20,570844|Holofoil,Serena - 081/068,Super Rare,singles,0.9907,52.5635,0.4900,50.3600,46.6800,8.9390,-0.3905,42.3000,7.8629,1.0000,1.0000,50%+,jp-s11a-incandescent-arcana,False
+2025-12-20,568695|Holofoil,Toxtricity VMAX - 107/096,Hyper Rare,singles,0.7604,50.0000,11.9800,50.0000,50.0000,1.3759,-0.3360,11.9800,-0.6876,1.0000,1.0000,50%+,jp-s2-rebellion-crash,False
+2025-05-26,571230|Holofoil,Charizard V,Shiny Secret Rare,singles,0.9868,75.6683,1.0000,74.2200,77.8100,14.2067,-0.2557,87.6500,16.2969,0.0000,1.0000,50%+,jp-s4a-shiny-star-v,False
+2026-06-23,577894|Holofoil,Mew - 002/028 (Mirror Holofoil),,singles,0.8241,28.4223,5.0000,29.2000,32.1600,1.6725,-0.3506,,,1.0000,1.0000,50%+,jp-s8a-25th-anniversary-collection,False
+2025-10-06,571510|Holofoil,Friends in Galar - 258/184,Super Rare,singles,0.7348,23.4894,6.2300,23.4800,23.4600,0.5332,-0.4744,22.0600,0.4087,1.0000,1.0000,50%+,jp-s8b-vmax-climax,False
+2026-05-28,571527|Holofoil,Gloria - 276/184,Super Rare,singles,0.9254,26.8266,2.0000,26.5400,26.5400,2.4104,-0.4452,,,1.0000,1.0000,50%+,jp-s8b-vmax-climax,False
+2026-10-11,612940|1st Edition Holofoil,Salamence,,singles,0.8199,22.2151,4.0000,22.2300,25.8500,1.3210,-0.3716,,,1.0000,1.0000,50%+,jp-salamence-constructed-starter-deck,False
+2026-06-28,602842|1st Edition Holofoil,Minccino,Common,singles,0.7736,20.9781,4.7500,21.3900,21.3900,0.6146,-0.4975,,,1.0000,1.0000,50%+,jp-shiny-collection,False
+2026-07-12,602842|1st Edition Holofoil,Minccino,Common,singles,0.7652,21.2909,5.0000,21.3900,21.3900,0.5627,-0.4975,,,1.0000,7.0000,50%+,jp-shiny-collection,False
+2026-07-26,602842|1st Edition Holofoil,Minccino,Common,singles,0.7659,21.3622,5.0000,21.3900,21.3900,0.5627,-0.4975,,,1.0000,1.0000,50%+,jp-shiny-collection,False
+2026-06-16,602857|1st Edition Holofoil,Kirlia,Common,singles,0.7397,28.7713,7.4900,28.5900,28.2400,0.7179,-0.4380,,,1.0000,1.0000,50%+,jp-shiny-collection,False
+2026-07-07,602857|1st Edition Holofoil,Kirlia,Common,singles,0.8236,28.3395,5.0000,28.2400,28.2400,1.2685,-0.4317,,,1.0000,1.0000,50%+,jp-shiny-collection,False
+2025-10-18,602860|1st Edition Holofoil,Meloetta EX - 025/020,Super Rare,singles,0.7142,69.9900,20.0000,69.9900,69.9900,1.2418,-0.2985,45.0000,0.3632,1.0000,1.0000,50%+,jp-shiny-collection,False
+2026-08-01,612256|Unlimited,Dark Dragonite - 013/020,,singles,0.8164,299.5888,55.0000,300.0000,300.0000,3.0707,-0.2233,,,1.0000,10.0000,50%+,jp-silver-deck-kit,True
+2026-08-29,612256|Unlimited,Dark Dragonite - 013/020,,singles,0.8167,299.9773,55.0000,300.0000,300.0000,3.0707,-0.2233,,,1.0000,1.0000,50%+,jp-silver-deck-kit,True
+2026-11-22,598444|Normal,Pikachu - 367/SM-P,Unrated single,singles,0.7733,44.1182,10.0000,44.1500,,,,,,1.0000,1.0000,50%+,jp-sm-p-sun-moon-promos,False
+2025-05-27,573205|Holofoil,Umbreon GX - 063/060,Super Rare,singles,0.7317,58.0000,15.5600,58.0000,58.0000,1.2612,-0.3180,,,,1.0000,50%+,jp-sm1m-collection-moon,False
+2025-02-13,572407|Holofoil,Charizard GX - 011/051,Double Rare,singles,0.8333,29.9900,5.0000,29.9900,29.9900,1.4489,-0.4193,,,1.0000,12.0000,50%+,jp-sm3h-to-have-seen-the-battle-rainbow,False
+2025-02-27,572407|Holofoil,Charizard GX - 011/051,Double Rare,singles,0.9000,29.9900,3.0000,29.9900,29.9900,2.2980,-0.4193,,,1.0000,1.0000,50%+,jp-sm3h-to-have-seen-the-battle-rainbow,False
+2026-10-26,574273|Holofoil,Pikachu,,singles,0.7352,30.0240,7.9500,31.0000,31.0000,0.8503,-0.4127,,,1.0000,8.0000,50%+,jp-sm4-gx-battle-boost,False
+2026-11-22,574273|Holofoil,Pikachu,,singles,0.7430,30.9316,7.9500,31.0000,,,,,,1.0000,1.0000,50%+,jp-sm4-gx-battle-boost,False
+2026-03-25,574429|Holofoil,Greninja & Zoroark GX - 058/055,Super Rare,singles,0.7257,36.4153,9.9900,27.5500,27.5500,0.3380,-0.4370,28.9000,0.4227,1.0000,1.0000,50%+,jp-sm9a-night-unison,False
+2026-02-21,606554|Holofoil,Raichu BREAK,,singles,0.9250,20.0000,1.5000,20.0000,20.0000,1.5834,-0.5157,20.4000,1.6585,1.0000,1.0000,50%+,jp-snp-raichu-break-evolution-pack,False
+2026-02-02,607942|Normal,Mew,Common,singles,0.7019,107.3574,32.0000,116.0400,125.1200,1.7373,-0.1990,171.4000,2.8028,1.0000,3.0000,50%+,jp-southern-island,False
+2026-02-24,607942|Normal,Mew,Common,singles,0.7254,113.5923,31.1900,134.2000,134.2000,2.0166,-0.2521,144.6000,2.2618,0.0000,1.0000,50%+,jp-southern-island,False
+2026-04-02,607949|Normal,Jigglypuff,Common,singles,0.7202,21.4428,6.0000,22.1700,23.3800,0.5661,-0.4494,28.6300,1.0454,0.0000,1.0000,50%+,jp-southern-island,False
+2026-10-19,607950|Normal,Butterfree,Common,singles,0.7153,27.6067,7.8600,29.7000,33.3700,1.0444,-0.3308,,,1.0000,1.0000,50%+,jp-southern-island,False
+2026-04-07,607955|Normal,Slowking,Common,singles,0.7877,32.9251,6.9900,35.3200,39.6700,1.7435,-0.2971,106.6600,7.2387,,1.0000,50%+,jp-southern-island,False
+2026-05-29,607955|Normal,Slowking,Common,singles,0.7269,43.9105,11.9900,44.2300,52.9300,1.5332,-0.2045,,,0.0000,1.0000,50%+,jp-southern-island,False
+2026-03-22,576183|1st Edition,Golbat,Common,singles,0.9857,35.0000,0.5000,35.0000,35.0000,6.0478,-0.3901,,,0.0000,1.0000,50%+,jp-split-earth,False
+2026-04-12,576183|1st Edition,Golbat,Common,singles,0.8571,35.0000,5.0000,35.0000,35.0000,1.9651,-0.3901,,,0.0000,1.0000,50%+,jp-split-earth,False
+2026-05-12,576183|1st Edition,Golbat,Common,singles,0.8571,35.0000,5.0000,35.0000,36.6600,2.1362,-0.3550,,,0.0000,1.0000,50%+,jp-split-earth,False
+2026-08-04,576191|Unlimited,Kabuto,Common,singles,0.7796,45.3798,10.0000,49.9900,49.9900,1.7437,-0.3360,,,1.0000,1.0000,50%+,jp-split-earth,False
+2025-12-19,576195|1st Edition,Kadabra,Common,singles,0.7273,22.0000,6.0000,22.0000,22.0000,0.4401,-0.4902,15.7500,-0.1304,1.0000,8.0000,50%+,jp-split-earth,False
+2026-03-04,576206|1st Edition,Murkrow,Common,singles,0.7140,24.4410,6.9900,33.9900,33.9900,1.2776,-0.3954,37.2400,1.5442,1.0000,1.0000,50%+,jp-split-earth,False
+2026-04-10,576206|1st Edition,Murkrow,Common,singles,0.7917,33.5611,6.9900,35.5000,35.5000,1.4014,-0.3876,40.4800,1.8100,1.0000,1.0000,50%+,jp-split-earth,False
+2026-06-15,587925|Holofoil,Pikachu - 218/SV-P,Common,singles,0.8100,31.5221,5.9900,32.9300,32.9300,1.4407,-0.4012,,,1.0000,1.0000,50%+,jp-sv-p-promotional-cards,False
+2026-09-12,589059|Normal,Squirtle - 052/049,,singles,0.9434,79.4992,4.5000,80.4800,81.5100,7.2913,-0.2761,,,0.0000,1.0000,50%+,jp-sv-venusaur-charizard-blastoise-special-deck-set,False
+2026-07-20,637210|Holofoil,Conkeldurr - 052/086 (Poke Ball Pattern),Rare,singles,0.9996,26.7203,0.0100,32.2600,32.2700,6.5043,-0.4048,,,0.0000,1.0000,50%+,jp-sv11b-black-bolt,False
+2026-08-03,637210|Holofoil,Conkeldurr - 052/086 (Poke Ball Pattern),Rare,singles,0.9954,32.5109,0.1500,35.0500,32.3050,6.1539,-0.4480,,,1.0000,14.0000,50%+,jp-sv11b-black-bolt,False
+2026-08-17,637210|Holofoil,Conkeldurr - 052/086 (Poke Ball Pattern),Rare,singles,0.9997,32.4789,0.0100,32.2700,32.3300,6.5216,-0.4036,,,0.0000,1.0000,50%+,jp-sv11b-black-bolt,False
+2026-08-31,637210|Holofoil,Conkeldurr - 052/086 (Poke Ball Pattern),Rare,singles,0.9954,32.3518,0.1500,32.3100,32.3600,6.1690,-0.4036,,,1.0000,14.0000,50%+,jp-sv11b-black-bolt,False
+2026-09-18,637210|Holofoil,Conkeldurr - 052/086 (Poke Ball Pattern),Rare,singles,0.9947,32.3509,0.1700,32.3600,0.4400,-2.5760,-1.1318,,,1.0000,1.0000,50%+,jp-sv11b-black-bolt,False
+2025-12-22,565955|Holofoil,Tinkaton ex - 093/071,Special Art Rare,singles,0.8939,28.1903,2.9900,24.5800,24.7600,1.5766,-0.4575,46.8700,4.6502,0.0000,1.0000,50%+,jp-sv2d-clay-burst,False
+2025-03-25,567093|Holofoil,Charizard ex - 139/108,Ultra Rare,singles,0.9056,35.1773,3.3200,35.1800,33.2300,2.5506,-0.4304,28.5600,1.9366,0.0000,1.0000,50%+,jp-sv3-ruler-of-the-black-flame,False
+2026-04-09,566147|Holofoil,Perrin - 092/066,Special Art Rare,singles,0.7850,83.7143,18.0000,86.0600,90.9000,2.2636,-0.2370,117.4100,3.2854,0.0000,1.0000,50%+,jp-sv5a-crimson-haze,False
+2026-05-29,576262|Unlimited,Blissey - 065/092,Rare,singles,0.8143,35.0000,6.5000,35.0000,35.0000,1.4852,-0.3901,,,1.0000,1.0000,50%+,jp-the-town-on-no-map,False
+2026-06-27,576262|Unlimited,Blissey - 065/092,Rare,singles,0.8143,35.0000,6.5000,35.0000,35.0000,1.4852,-0.3901,,,1.0000,1.0000,50%+,jp-the-town-on-no-map,False
+2026-08-08,576262|Unlimited,Blissey - 065/092,Rare,singles,0.8143,35.0000,6.5000,35.0000,35.0000,1.4852,-0.3901,,,1.0000,1.0000,50%+,jp-the-town-on-no-map,False
+2025-02-25,576291|1st Edition Holofoil,Hypno - 042/092,Holo Rare,singles,0.7054,33.9500,10.0000,33.9500,33.9500,0.7381,-0.3956,59.9900,2.3706,1.0000,1.0000,50%+,jp-the-town-on-no-map,False
+2026-09-02,576306|Unlimited Holofoil,Muk - 005/092,Holo Rare,singles,0.8066,149.9311,29.0000,149.9900,149.9900,2.6224,-0.2467,,,1.0000,1.0000,50%+,jp-the-town-on-no-map,False
+2025-06-10,576330|1st Edition,Suicune - 030/092,Rare,singles,0.7500,20.0000,5.0000,20.0000,20.0000,0.4195,-0.5157,5.0000,-1.1262,1.0000,12.0000,50%+,jp-the-town-on-no-map,False
+2026-09-26,576345|1st Edition Holofoil,Zapdos - 038/092,Holo Rare,singles,0.7563,287.2216,70.0000,330.0000,330.0000,2.5616,-0.2212,,,1.0000,1.0000,50%+,jp-the-town-on-no-map,True
+2026-03-24,614016|Unlimited Holofoil,Torchic - 002/019,,singles,0.8307,21.2692,3.6000,50.0500,50.0500,4.5087,-0.3358,64.9900,6.3866,,3.0000,50%+,jp-torchic-constructed-starter-deck,False
+2026-06-29,617385|Normal,Murkrow,,singles,0.7967,38.8539,7.9000,39.5500,39.5500,1.5005,-0.3696,,,0.0000,1.0000,50%+,jp-unnumbered-promotional-cards,False
+2026-03-21,617431|Holofoil,Venusaur (Trade Please campaign),,singles,0.7162,132.1416,37.5000,132.5000,132.5000,1.5101,-0.2528,35.0000,-0.4280,1.0000,1.0000,50%+,jp-unnumbered-promotional-cards,False
+2026-10-29,617448|Normal,Fossil Excavation,,singles,0.7060,23.8104,7.0000,26.6600,26.6600,0.6746,-0.4442,,,1.0000,2.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-11-24,617452|Normal,Lickitung,Uncommon,singles,0.7579,24.7781,6.0000,24.9900,24.9900,0.7131,-0.4589,23.2900,0.5579,1.0000,1.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-12-08,617452|Normal,Lickitung,Uncommon,singles,0.7193,24.9368,7.0000,24.9900,24.9900,0.5377,-0.4589,23.2900,0.3984,0.0000,12.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-12-22,617452|Normal,Lickitung,Uncommon,singles,0.7197,24.9767,7.0000,24.9900,22.9900,0.3738,-0.5165,23.2900,0.3984,1.0000,13.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2026-11-10,617453|Normal,Metapod,Uncommon,singles,0.7406,77.1013,20.0000,78.3300,,,,,,1.0000,13.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-06-08,617460|Normal,Parasect,Common,singles,0.8506,20.0140,2.9900,24.9900,24.9900,1.6086,-0.4589,8.1200,-0.7365,1.0000,2.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-12-06,617462|Normal,Pikachu,Uncommon,singles,0.7087,96.0955,27.9900,99.9900,99.9900,1.4402,-0.2696,110.1600,1.7048,1.0000,13.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2026-01-15,617462|Normal,Pikachu,Uncommon,singles,0.7198,99.9144,28.0000,99.9900,99.9900,1.4394,-0.2696,110.1600,1.7040,1.0000,4.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2026-07-24,617463|Normal,Pinsir,Uncommon,singles,0.7486,23.8292,5.9900,24.1300,27.5500,0.9490,-0.3654,,,1.0000,3.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2025-08-26,617471|Normal,Squirtle,Uncommon,singles,0.7000,49.9968,15.0000,50.0000,50.0000,0.9721,-0.3360,90.0000,2.7741,1.0000,7.0000,50%+,jp-vending-machine-cards-series-1-blue,False
+2026-08-27,617477|Normal,Venomoth,Common,singles,0.8175,21.9139,4.0000,21.5900,21.6900,0.8290,-0.4918,,,1.0000,1.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-10-31,617491|Normal,Lapras,Common,singles,0.7151,70.2095,20.0000,70.7400,70.7400,1.2682,-0.2975,,,1.0000,2.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-01-18,617494|Normal,Articuno,Uncommon,singles,0.8410,59.7328,9.5000,59.9700,63.9800,2.7684,-0.2631,73.5000,3.3895,1.0000,1.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-01-26,617495|Normal,Moltres,Uncommon,singles,0.7097,68.9053,20.0000,78.6600,78.6600,1.5466,-0.2879,103.7300,2.4280,1.0000,1.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-02-16,617495|Normal,Moltres,Uncommon,singles,0.7415,77.3689,20.0000,78.6600,78.6600,1.5466,-0.2879,103.7300,2.4280,1.0000,1.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-03-02,617495|Normal,Moltres,Uncommon,singles,0.7447,78.3352,20.0000,78.6600,78.6600,1.5466,-0.2879,103.7300,2.4280,1.0000,9.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2025-06-20,617498|Normal,Zapdos,Uncommon,singles,0.7001,33.3408,10.0000,39.0000,39.0000,1.0547,-0.3719,55.0000,2.0578,1.0000,12.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-03-12,617510|Normal,Flash,Uncommon,singles,0.7110,34.6036,10.0000,34.5800,34.5800,0.7776,-0.3923,29.9900,0.4899,0.0000,1.0000,50%+,jp-vending-machine-cards-series-2-red,False
+2026-10-24,617525|Normal,Haunter (Sumiyoshi Kizuki),Uncommon,singles,0.7636,364.1649,86.0900,371.9900,371.9900,2.2949,-0.2187,,,1.0000,1.0000,50%+,jp-vending-machine-cards-series-3-green,True
+2025-09-28,617531|Normal,Imakuni?'s PC,,singles,0.9983,23.8338,0.0400,24.9700,24.9700,4.3433,-0.4591,44.6000,9.9388,0.0000,1.0000,50%+,jp-vending-machine-cards-series-3-green,False
+2026-10-12,617534|Normal,Kangaskhan,Common,singles,0.7326,26.7021,7.1400,27.6800,28.4100,0.7923,-0.4168,,,1.0000,1.0000,50%+,jp-vending-machine-cards-series-3-green,False
+2025-09-30,617552|Normal,Seadra,Uncommon,singles,0.7662,25.6647,6.0000,25.7300,25.7300,0.7807,-0.4521,28.5100,1.0345,0.0000,1.0000,50%+,jp-vending-machine-cards-series-3-green,False
+2025-11-19,617560|Normal,Vulpix,Common,singles,0.7199,39.9844,11.2000,47.5000,47.5000,1.3653,-0.3427,43.1100,1.1137,1.0000,10.0000,50%+,jp-vending-machine-cards-series-3-green,False
+2025-11-28,617299|Normal,Mew,,singles,0.7097,51.6682,15.0000,72.4800,72.4800,1.9848,-0.2952,92.0800,2.8678,1.0000,1.0000,50%+,jp-world-hobby-fair,False
+2025-12-16,617299|Normal,Mew,,singles,0.7480,71.4404,18.0000,72.4800,76.7800,1.7194,-0.2495,96.0000,2.4602,1.0000,1.0000,50%+,jp-world-hobby-fair,False
+2026-03-21,603080|1st Edition Holofoil,M Venusaur EX,Double Rare,singles,0.7140,54.1936,15.5000,54.9900,54.9900,1.1368,-0.3242,54.9900,1.1368,1.0000,1.0000,50%+,jp-xy-bx-collection-x,False
+2025-12-26,603148|1st Edition Holofoil,M Blastoise EX,Double Rare,singles,0.7465,51.2039,12.9800,55.9800,55.9800,1.5290,-0.3221,56.2900,1.5448,1.0000,1.0000,50%+,jp-xy-by-collection-y,False
+2026-05-05,603148|1st Edition Holofoil,M Blastoise EX,Double Rare,singles,0.8935,56.3522,6.0000,56.2100,56.2100,3.5632,-0.3216,23.1100,0.5415,1.0000,4.0000,50%+,jp-xy-by-collection-y,False
+2026-11-11,601943|Holofoil,Hawlucha EX - 038/XY-P,Common,singles,0.7548,28.5513,7.0000,41.0000,,,,,,1.0000,7.0000,50%+,jp-xy-p-xy-promos,False
+2026-06-19,601971|Holofoil,Lucario EX - 066/XY-P,Common,singles,0.8520,26.9582,3.9900,27.9500,5.9000,-1.0385,-1.0085,,,0.0000,5.0000,50%+,jp-xy-p-xy-promos,False
+2026-10-28,602065|Holofoil,Regigigas - 160/XY-P,Common,singles,0.9583,23.9892,1.0000,23.9900,23.9900,2.7738,-0.4686,,,1.0000,1.0000,50%+,jp-xy-p-xy-promos,False
+2026-11-23,602066|Holofoil,Reshiram - 161/XY-P,Common,singles,0.8889,44.9911,5.0000,45.0000,,,,,,1.0000,2.0000,50%+,jp-xy-p-xy-promos,False
+2026-08-09,602902|1st Edition Holofoil,Glaceon EX - 018/078,Double Rare,singles,0.7513,49.1000,12.2100,49.1000,40.5500,0.8344,-0.4703,,,1.0000,1.0000,50%+,jp-xy10-awakening-psychic-king,False
+2026-06-16,602938|1st Edition Holofoil,Mega Altaria EX - 054/078,Double Rare,singles,0.7199,24.9894,7.0000,24.9900,24.5000,0.4976,-0.4730,,,1.0000,1.0000,50%+,jp-xy10-awakening-psychic-king,False
+2026-07-04,602938|1st Edition Holofoil,Mega Altaria EX - 054/078,Double Rare,singles,0.7153,24.5852,7.0000,24.5000,24.5000,0.4976,-0.4635,,,1.0000,1.0000,50%+,jp-xy10-awakening-psychic-king,False
+2026-01-10,603387|1st Edition Holofoil,Pokemon Center Lady - 086/080,Super Rare,singles,0.7067,299.9900,87.9900,299.9900,299.9900,1.5909,-0.2233,85.9900,-0.2965,1.0000,1.0000,50%+,jp-xy2-wild-blaze,True
+2026-05-23,603853|Unlimited Holofoil,Mega Rayquaza EX - 062/078,Double Rare,singles,0.8282,320.0000,54.9900,320.0000,320.0000,3.3486,-0.2218,54.9900,-0.3242,1.0000,1.0000,50%+,jp-xy6-emerald-break,True
+2026-07-02,603853|Unlimited Holofoil,Mega Rayquaza EX - 062/078,Double Rare,singles,0.8750,320.0000,40.0000,320.0000,320.0000,4.8727,-0.2218,,,1.0000,1.0000,50%+,jp-xy6-emerald-break,True
+2026-04-21,603855|1st Edition Holofoil,Rayquaza EX - 061/078,Double Rare,singles,0.9925,20.0387,0.1500,20.3900,20.3900,2.8856,-0.5104,22.5450,3.4767,,2.0000,50%+,jp-xy6-emerald-break,False
+2026-03-04,603899|1st Edition Holofoil,Mega Ampharos EX - 028/081,Double Rare,singles,0.7198,35.6520,9.9900,13.5900,13.5900,-0.5379,-0.6396,,,1.0000,1.0000,50%+,jp-xy7-bandit-ring,False
+2026-07-12,604012|1st Edition Holofoil,Gengar,Rare,singles,0.8391,93.1997,15.0000,95.0000,95.0000,2.9994,-0.2732,,,1.0000,1.0000,50%+,jp-xy8-bb-blue-shock,False

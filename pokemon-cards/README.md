@@ -26,11 +26,19 @@ for s in sv-scarlet-violet-151 sv-prismatic-evolutions sv08-surging-sparks \
   python backtest.py --set-dir data/$s --max-stuck-days 14
 done
 python report.py results/{sv-scarlet-violet-151,sv-prismatic-evolutions,sv08-surging-sparks,sv-paldean-fates,sv03-obsidian-flames,swsh07-evolving-skies}-unstuck14
+
+# Japanese out-of-sample check: every Pokemon Japan set, same archives, same rule
+python fetch_tcgcsv.py --category 85 --all-groups      # also saves data/jp-groups.json
+for d in data/jp-*/; do n=$(basename $d)
+  python backtest.py --set-dir $d --max-stuck-days 14 --out results/jp-sets/$n-unstuck14
+done                                                    # results/jp-sets/ is gitignored
+python report.py results/jp-sets/*-unstuck14 --out results/pooled-jp-unstuck14
+python jp_diagnostics.py
 ```
 
 `fetch_tcgcsv.py --group <id> [<id> ...]` or `--name "<set name>" [...]` picks other sets
 (several sets are extracted in one pass over each archive), and
-`--start/--end` set the date range. `backtest.py --set-dir data/<set-slug>` runs it.
+`--start/--end` set the date range. `--category 85 --all-groups` takes every Japanese set. `backtest.py --set-dir data/<set-slug>` runs it.
 
 ### fetch_tcgcsv.py
 
@@ -307,8 +315,102 @@ on 60 and 64 trades across six sets, and on the caveats below. It is worth check
 sold prices before acting on it.
 
 **Other TCGCSV categories:** the same daily archives also hold **Pokemon Japan** (category 85),
-with 100 sets by October 2024 and about 460 by December 2026, which could be tested from the
-archives already downloaded.
+with about 460 sets. That is tested below as an out-of-sample check.
+
+## Japanese sets: out-of-sample check
+
+The same rule, unchanged, on every **Pokemon Japan** set (TCGCSV category 85) in the archives
+already downloaded:
+
+- same fair-value model
+- same thresholds (30–40%, 40–50% and 50–70% under fair value)
+- both exits (7–30 days and about 6 months)
+- same stuck-listing filter (`--max-stuck-days 14`)
+
+Nothing was tuned on the Japanese data. Results are in `results/pooled-jp-unstuck14/`, plus
+`diagnostics.csv` from `jp_diagnostics.py`.
+
+**Coverage.** 463 Japanese sets are in the archives. 445 have usable prices, 344 have at least
+one eligible card (3,139 cards in all), and 287 produced signals (8,110 in all). The Japanese
+price files only start carrying prices in mid-December 2024, so the history covers about
+January 2025 to December 2026.
+
+**Two changes, both to labelling, not to the rule:**
+
+- **Telling sealed from singles.** "No rarity" doesn't work for Japanese sets. Many modern
+  Japanese singles have no rarity, vintage ones (1996–2000) have no card number, and some
+  promos and energies have neither. Sealed now means no rarity, no card number, and a
+  sealed-product word in the name (booster, box, deck, collection, starter, set and so on; see
+  `backtest.is_sealed`). It picks out exactly the same products in the six English sets, and
+  their results are unchanged.
+- **Japanese singles with no rarity get their own price-index group** ("Unrated single")
+  instead of sharing one with sealed products. No English single lacks a rarity, so English
+  sets are unaffected.
+
+**Flags.**
+
+- *Likely mislistings:* 452 signals 70% or more under fair value, with a median low of $7,
+  are left out, as for the English sets. Example: a Poké Ball Pattern Conkeldurr listed at
+  $0.01 against a $32 fair value. They're listed in `junk_signals.csv`.
+- *Possible played copies:* 268 singles with a fair value of $150 or more, bought 40%+
+  under. This flag was defined from the English Evolving Skies results before looking at the
+  Japanese data. The "-unflagged" rows below leave them out.
+
+### Pooled Japanese results
+
+| | gap | 7–30 day exit: trades | won | median | 6-month exit: trades | won | median |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Singles | 30–40% | 3,117 | 40% | −6% | 1,685 | 53% | +4% |
+| Singles | 40–50% | 1,898 | 67% | +10% | 1,075 | 66% | +19% |
+| Singles | 50–70% | 1,776 | 89% | +37% | 1,021 | 74% | +43% |
+| Singles, unflagged | 40–50% | 1,784 | 65% | +8% | 1,024 | 65% | +18% |
+| Singles, unflagged | 50–70% | 1,668 | 88% | +35% | 972 | 74% | +42% |
+| Sealed | 30–40% | 24 | 17% | −17% | 17 | 24% | −24% |
+| Sealed | 40–50% | 6 | 67% | +5% | 3 | 67% | +59% |
+| Sealed | 50–70% | 3 | 67% | +23% | 1 | — | — |
+
+For comparison, buying the low on every eligible day had a median per set of 7% won and −34%
+at the 7–30 day exit, and 13% won and −26% at 6 months.
+
+Japanese sealed products almost never meet the eligibility rule at these gaps: 33 trades in
+all, too few to say anything. The Japanese result is about singles. Those trades are spread
+widely: 3,683 trades at 40–70% under, across 232 sets and 1,059 products, with the top 10 sets
+making up 38%. The biggest are vintage: Expansion Pack, the three Vending Machine series,
+CoroCoro promos, Mystery of the Fossils and Pokémon VS. The pattern holds whenever TCGplayer
+listed the set:
+
+| singles at 50–70% under | 7–30 day trades | won | median | 6-month trades | won | median |
+|---|---:|---:|---:|---:|---:|---:|
+| sets listed 2010 or before | 1,133 | 90% | +34% | 682 | 74% | +39% |
+| sets listed 2011–2019 | 225 | 91% | +46% | 109 | 68% | +44% |
+| sets listed 2020+ | 418 | 85% | +39% | 230 | 78% | +51% |
+
+### Why this doesn't confirm the edge
+
+On the surface the Japanese data agrees, and more strongly than the English. Return rises
+with the gap at both exits: 30–40% loses or barely breaks even, 40–50% is positive, and 50–70%
+wins nearly 9 times in 10. Taking out possible played copies barely changes it.
+
+But the Japanese prices behave very differently:
+
+- **The market price is nearly frozen.** It changes from one day to the next on 1.6% of
+  eligible card-days in Japanese sets (40 sampled), against 54% in the English sets. A
+  typical Japanese market price holds the same value for about six weeks. The low price
+  changes on 6% of days, against 31% for English.
+- **The backtest mostly "resells" at that frozen number.** For 72% of Japanese singles
+  signals at 40–70% under, the resale price is within 2% of the market price on the day of
+  the buy. For English singles it is 16%. In those trades the market price never moved, and
+  the "profit" is just the gap between the low and a stale number. The backtest cannot tell
+  whether anyone would have paid that price.
+- **Where the market price did move, returns are lower but still positive.** At 50–70% under
+  that's 418 trades, 77% won, median +25%, against 92% and +40% where it stayed frozen. But
+  this is still TCGplayer's market price for thinly traded cards, not a sale you could make.
+
+**Verdict:** the Japanese check shows the same shape as the English one: a bigger gap means a
+higher return, 30–40% under doesn't pay, and played-copy flags don't explain it away. But it
+doesn't confirm the edge. Japanese market prices update too rarely to show what a resale would
+actually fetch. A real test would need actual sold prices for these cards, from eBay or the
+Japanese marketplaces.
 
 ## Caveats
 
