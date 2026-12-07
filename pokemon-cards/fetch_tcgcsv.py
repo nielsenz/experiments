@@ -1,10 +1,11 @@
-"""Download TCGplayer price history for one Pokémon set from tcgcsv.com.
+"""Download TCGplayer price history for one or more Pokémon sets from tcgcsv.com.
 
 Reads public daily snapshots only. Each daily archive is downloaded once into
 data/archive/ and never fetched again; only <date>/3/<groupId>/prices is kept.
 
     python fetch_tcgcsv.py                 # Scarlet & Violet 151 (group 23237)
     python fetch_tcgcsv.py --group 23237 --start 2024-02-08 --end 2026-12-05
+    python fetch_tcgcsv.py --group 23821 23651 23353 23228 2848   # several sets, one pass
 """
 
 import argparse
@@ -104,70 +105,82 @@ def download_archive(day):
     return path, True
 
 
-def extract_prices(archive, day, group_id, prices_dir):
-    member = f"{day}/{CATEGORY}/{group_id}/prices"
+def extract_prices(archive, day, targets):
+    """Extract <day>/3/<groupId>/prices for each (groupId, prices_dir) in targets,
+    in one pass over the archive. Returns the groupIds found."""
+    members = {f"{day}/{CATEGORY}/{gid}/prices": (gid, d) for gid, d in targets}
+    found = []
     with tempfile.TemporaryDirectory() as tmp:
         if SEVEN_ZIP:  # native 7-Zip is ~4x faster than py7zr on these PPMd archives
-            subprocess.run([SEVEN_ZIP, "x", "-y", f"-o{tmp}", str(archive), member],
-                           check=True, stdout=subprocess.DEVNULL)
+            # a member missing from the archive (set not released yet) is not an error
+            subprocess.run([SEVEN_ZIP, "x", "-y", f"-o{tmp}", str(archive), *members],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         else:
             with py7zr.SevenZipFile(archive) as z:
-                if member not in z.getnames():
-                    return False
-                z.extract(path=tmp, targets=[member])
-        src = Path(tmp) / member
-        if not src.exists():
-            return False
-        shutil.move(src, prices_dir / f"{day}.json")
-    return True
+                present = [m for m in members if m in set(z.getnames())]
+                if present:
+                    z.reset()
+                    z.extract(path=tmp, targets=present)
+        for member, (gid, prices_dir) in members.items():
+            src = Path(tmp) / member
+            if src.exists():
+                shutil.move(src, prices_dir / f"{day}.json")
+                found.append(gid)
+    return found
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--group", type=int, default=23237, help="TCGplayer groupId (default: SV 151)")
-    ap.add_argument("--name", help="find the set by name instead of groupId")
+    ap.add_argument("--group", type=int, nargs="+", default=[23237],
+                    help="one or more TCGplayer groupIds (default: SV 151)")
+    ap.add_argument("--name", nargs="+", help="find sets by name instead of groupId")
     ap.add_argument("--start", default="2024-02-08")
     ap.add_argument("--end", default=None, help="last day, default yesterday (UTC)")
     args = ap.parse_args()
 
-    group = find_group(None if args.name else args.group, args.name)
-    gid = group["groupId"]
-    out_dir = DATA / slugify(group["name"])
-    prices_dir = out_dir / "prices"
-    prices_dir.mkdir(parents=True, exist_ok=True)
-    products = save_products(group, out_dir)
-    print(f"{group['name']} (group {gid}): {len(products)} products -> {out_dir}")
+    groups = ([find_group(name=n) for n in args.name] if args.name
+              else [find_group(group_id=g) for g in args.group])
+    sets = []
+    for group in groups:
+        out_dir = DATA / slugify(group["name"])
+        prices_dir = out_dir / "prices"
+        prices_dir.mkdir(parents=True, exist_ok=True)
+        products = save_products(group, out_dir)
+        print(f"{group['name']} (group {group['groupId']}): {len(products)} products -> {out_dir}")
+        sets.append((group["groupId"], prices_dir))
 
     start = dt.date.fromisoformat(args.start)
     end = dt.date.fromisoformat(args.end) if args.end else dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
     # Downloads stay sequential and paced; extraction is local CPU work, so it
     # runs on a few threads (7z is a subprocess, so threads run in parallel).
-    day, fetched, missing, jobs = start, 0, [], {}
+    day, fetched, no_archive, jobs = start, 0, [], {}
     with ThreadPoolExecutor(max_workers=EXTRACT_WORKERS) as pool:
         while day <= end:
             ds = day.isoformat()
-            out = prices_dir / f"{ds}.json"
             archive, was_fetched = download_archive(ds)
             fetched += was_fetched and archive is not None
+            todo = [(gid, d) for gid, d in sets if not (d / f"{ds}.json").exists()]
             if archive is None:
-                missing.append(ds)
-            elif not out.exists():
-                jobs[ds] = pool.submit(extract_prices, archive, ds, gid, prices_dir)
+                no_archive.append(ds)
+            elif todo:
+                jobs[ds] = (pool.submit(extract_prices, archive, ds, todo), todo)
             if was_fetched and fetched and fetched % 50 == 0:
                 print(f"  {ds}: {fetched} archives downloaded so far", flush=True)
             day += dt.timedelta(days=1)
-    extracted = 0
-    for ds, job in sorted(jobs.items()):
-        if job.result():
-            extracted += 1
-        else:
-            missing.append(ds)
-    missing.sort()
 
-    print(f"downloaded {fetched} new archives, extracted {extracted} days, "
-          f"{len(list(prices_dir.glob('*.json')))} days on disk, {len(missing)} missing")
-    if missing:
-        print("missing:", ", ".join(missing[:20]) + (" ..." if len(missing) > 20 else ""))
+    not_in_archive = {gid: [] for gid, _ in sets}
+    for ds, (job, todo) in sorted(jobs.items()):
+        found = job.result()
+        for gid, _ in todo:
+            if gid not in found:
+                not_in_archive[gid].append(ds)
+
+    print(f"downloaded {fetched} new archives; {len(no_archive)} days had no archive"
+          + (f" ({', '.join(no_archive[:10])})" if no_archive else ""))
+    for gid, prices_dir in sets:
+        miss = not_in_archive[gid]
+        span = f", not in the archive on {len(miss)} days ({miss[0]} to {miss[-1]})" if miss else ""
+        print(f"  group {gid}: {len(list(prices_dir.glob('*.json')))} days on disk{span}")
 
 
 if __name__ == "__main__":
