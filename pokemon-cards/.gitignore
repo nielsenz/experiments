@@ -1,2 +1,4 @@
 # downloaded TCGCSV snapshots (re-create with fetch_tcgcsv.py)
 data/
+# per-set Japanese backtest output (463 folders); re-create with the loop in README
+results/jp-sets/
