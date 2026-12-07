@@ -6,6 +6,7 @@ data/archive/ and never fetched again; only <date>/3/<groupId>/prices is kept.
     python fetch_tcgcsv.py                 # Scarlet & Violet 151 (group 23237)
     python fetch_tcgcsv.py --group 23237 --start 2024-02-08 --end 2026-12-05
     python fetch_tcgcsv.py --group 23821 23651 23353 23228 2848   # several sets, one pass
+    python fetch_tcgcsv.py --category 85 --all-groups               # every Japanese set
 """
 
 import argparse
@@ -24,7 +25,8 @@ import py7zr
 import requests
 
 BASE = "https://tcgcsv.com"
-CATEGORY = 3  # Pokémon
+CATEGORY = 3  # Pokémon (English); 85 is Pokemon Japan. Set with --category.
+PREFIX = {3: "", 85: "jp-"}  # data folder prefix per category
 USER_AGENT = "pokemon-cards-backtest/0.1 (personal research; github.com/nielsenz/experiments)"
 PAUSE = 0.25
 EXTRACT_WORKERS = 3
@@ -63,8 +65,18 @@ def slugify(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+_groups = None
+
+
+def all_groups():
+    global _groups
+    if _groups is None:
+        _groups = get_json(f"{BASE}/tcgplayer/{CATEGORY}/groups")["results"]
+    return _groups
+
+
 def find_group(group_id=None, name=None):
-    groups = get_json(f"{BASE}/tcgplayer/{CATEGORY}/groups")["results"]
+    groups = all_groups()
     for g in groups:
         if group_id is not None and g["groupId"] == group_id:
             return g
@@ -134,18 +146,29 @@ def main():
     ap.add_argument("--group", type=int, nargs="+", default=[23237],
                     help="one or more TCGplayer groupIds (default: SV 151)")
     ap.add_argument("--name", nargs="+", help="find sets by name instead of groupId")
+    ap.add_argument("--category", type=int, default=3, help="3 = Pokémon (English), 85 = Pokemon Japan")
+    ap.add_argument("--all-groups", action="store_true", help="every set in the category")
     ap.add_argument("--start", default="2024-02-08")
     ap.add_argument("--end", default=None, help="last day, default yesterday (UTC)")
     args = ap.parse_args()
 
-    groups = ([find_group(name=n) for n in args.name] if args.name
-              else [find_group(group_id=g) for g in args.group])
+    global CATEGORY
+    CATEGORY = args.category
+    if args.all_groups:
+        groups = all_groups()
+    elif args.name:
+        groups = [find_group(name=n) for n in args.name]
+    else:
+        groups = [find_group(group_id=g) for g in args.group]
     sets = []
     for group in groups:
-        out_dir = DATA / slugify(group["name"])
+        out_dir = DATA / (PREFIX.get(CATEGORY, f"c{CATEGORY}-") + slugify(group["name"]))
         prices_dir = out_dir / "prices"
         prices_dir.mkdir(parents=True, exist_ok=True)
-        products = save_products(group, out_dir)
+        products_file = out_dir / "products.json"
+        # with --all-groups, keep product lists already saved (hundreds of requests otherwise)
+        products = (json.loads(products_file.read_text()) if args.all_groups and products_file.exists()
+                    else save_products(group, out_dir))
         print(f"{group['name']} (group {group['groupId']}): {len(products)} products -> {out_dir}")
         sets.append((group["groupId"], prices_dir))
 

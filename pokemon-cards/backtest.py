@@ -57,6 +57,12 @@ def load(set_dir):
     return market, low, products
 
 
+def is_sealed(product):
+    """Sealed products have no card number. (For English sets this is the same as having no
+    rarity, apart from code cards; Japanese sets also leave rarity blank on many singles.)"""
+    return not product.get("number") and not (product.get("name") or "").startswith("Code Card")
+
+
 def group_index(log_m, groups):
     """Chain-linked median daily log change per group, aligned to log_m's columns."""
     chg = log_m.diff()
@@ -107,7 +113,7 @@ def main():
     ap.add_argument("--set-dir", default=str(HERE / "data" / "sv-scarlet-violet-151"))
     ap.add_argument("--out", default=None, help="output folder (default results/<set-slug>[-sealed])")
     ap.add_argument("--sealed-only", action="store_true",
-                    help="only sealed products (those TCGplayer lists with no rarity)")
+                    help="only sealed products (those with no card number)")
     ap.add_argument("--max-stuck-days", type=int, default=None,
                     help="drop card-days whose low price has sat at exactly the same value "
                          "for more than this many days (likely not buyable)")
@@ -118,12 +124,16 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     market, low, products = load(args.set_dir)
-    rarity = pd.Series({k: (products.get(int(k.split("|")[0]), {}).get("rarity") or "Unknown")
-                        for k in market.columns})
+    prod = {k: products.get(int(k.split("|")[0]), {}) for k in market.columns}
+    sealed = pd.Series({k: is_sealed(p) for k, p in prod.items()})
+    # index group: the rarity; products without one are "Unknown" if sealed, or
+    # "Unrated single" (only happens in Japanese sets)
+    rarity = pd.Series({k: p.get("rarity") or ("Unknown" if sealed[k] else "Unrated single")
+                        for k, p in prod.items()})
     if args.sealed_only:
-        # Sealed products are the ones with no rarity. They form one index group
+        # Sealed products have no card number. They form one index group
         # of their own either way, so their fair values match the full run.
-        keep = rarity.index[rarity == "Unknown"]
+        keep = sealed.index[sealed]
         market, low, rarity = market[keep], low[keep], rarity[keep]
 
     log_m = np.log(market)
@@ -171,6 +181,7 @@ def main():
         pid = signals["key"].str.split("|").str[0].astype(int)
         signals.insert(2, "name", pid.map(lambda p: products.get(p, {}).get("name")))
         signals.insert(3, "rarity", signals["key"].map(rarity))
+        signals.insert(4, "kind", signals["key"].map(lambda k: "sealed" if sealed[k] else "singles"))
         signals["day"] = signals["day"].dt.date
 
     sig_bucket = (signals["bucket"] if len(signals) else pd.Series(dtype=object)).astype(str)

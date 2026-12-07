@@ -1,97 +1,99 @@
-set,kind,name,trades,wins,median_roi,median_roi_6m
-sv-scarlet-violet-151,sealed,151 Binder Collection,10,10,0.2321,1.3354
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Poster Collection,8,4,-0.0049,0.1922
-sv-scarlet-violet-151,singles,Mew ex - 205/165 (151 Metal Card),8,3,-0.0808,-0.0662
-swsh07-evolving-skies,singles,Umbreon VMAX (Alternate Art Secret),6,6,0.5947,0.6372
-swsh07-evolving-skies,singles,Rayquaza VMAX (Secret),6,4,0.2532,0.1173
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Accessory Pouch Special Collection,5,3,0.0260,-0.0668
-sv-scarlet-violet-151,sealed,151 Poster Collection,5,2,-0.1135,0.3137
-sv08-surging-sparks,sealed,Surging Sparks 3 Pack Blisters [Zapdos],4,1,-0.0731,0.3695
-sv-scarlet-violet-151,singles,Nidoking - 174/165,4,1,-0.0174,-0.2763
-swsh07-evolving-skies,singles,Jolteon V (Full Art),4,0,-0.1543,-0.4473
-swsh07-evolving-skies,singles,Umbreon V (Alternate Full Art),4,4,0.4164,0.0954
-swsh07-evolving-skies,singles,Rayquaza V (Full Art),4,4,0.1647,
-sv-paldean-fates,singles,Clive - 236/091,3,1,-0.2000,
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Tech Sticker Collection [Leafeon],3,0,-0.0859,0.0283
-sv-paldean-fates,singles,Lucario,3,2,0.0539,-0.5155
-sv-paldean-fates,singles,Mew ex - 232/091,3,3,0.5238,2.2079
-swsh07-evolving-skies,singles,Umbreon V (Full Art),3,2,0.0089,0.1155
-swsh07-evolving-skies,singles,Rayquaza VMAX (Alternate Art Secret),3,3,0.5516,1.2853
-sv-scarlet-violet-151,singles,Dragonair - 181/165,3,0,-0.1653,-0.1030
-sv-scarlet-violet-151,singles,Charmander - 168/165,3,3,0.5188,0.1041
-sv08-surging-sparks,sealed,Surging Sparks 3 Pack Blisters [Quagsire],3,2,0.0275,0.1111
-swsh07-evolving-skies,singles,Sylveon V (Alternate Full Art),3,3,0.2039,0.6494
-swsh07-evolving-skies,singles,Leafeon VMAX (Secret),3,1,-0.0437,0.0181
-sv-paldean-fates,singles,Ditto,2,1,-0.1101,-0.3155
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Jolteon],2,0,-0.2742,-0.0515
-sv-scarlet-violet-151,singles,Bulbasaur - 166/165,2,2,0.2682,-0.0164
-sv03-obsidian-flames,singles,Ninetales - 199/197,2,1,-0.0096,-0.5144
-sv03-obsidian-flames,singles,Pidgeot ex - 225/197,2,0,-0.2833,
-swsh07-evolving-skies,singles,Espeon V (Full Art),2,0,-0.2192,0.0820
-swsh07-evolving-skies,singles,Gyarados VMAX (Secret),2,1,-0.0662,-0.0398
-swsh07-evolving-skies,singles,Leafeon VMAX (Alternate Art Secret),2,2,0.9895,0.6449
-sv-paldean-fates,sealed,Paldean Fates International Tin [Iron Treads ex],2,1,-0.1260,-0.1259
-sv-scarlet-violet-151,singles,Giovanni's Charisma - 204/165,2,0,-0.3334,-0.6855
-sv-scarlet-violet-151,singles,Alakazam ex - 201/165,2,2,0.5973,0.5231
-sv-scarlet-violet-151,singles,Squirtle - 170/165,2,1,-0.0020,0.3831
-swsh07-evolving-skies,singles,Rayquaza V (Alternate Full Art),2,2,0.4691,0.9908
-swsh07-evolving-skies,singles,Sylveon VMAX (Secret),2,2,0.2399,-0.0641
-sv-scarlet-violet-151,sealed,151 Mini Tin [Dragonite & Vileplume],2,0,-0.2263,0.2778
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Glaceon],1,0,-0.2171,0.3300
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Surprise Box,1,0,-0.1404,-0.3519
-sv-prismatic-evolutions,singles,Leafeon (Master Ball Pattern),1,0,-0.1186,-0.4045
-sv-prismatic-evolutions,singles,Glaceon (Master Ball Pattern),1,0,-0.2177,-0.5552
-sv-prismatic-evolutions,singles,Eevee (Master Ball Pattern),1,0,-0.5873,-0.8361
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Tech Sticker Collection [Glaceon],1,0,-0.1566,-0.0270
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Umbreon],1,0,-0.4387,-0.2641
-sv-paldean-fates,singles,Entei,1,1,0.1315,-0.5383
-sv-paldean-fates,singles,Jigglypuff,1,0,-0.0157,
-sv-paldean-fates,singles,Mew ex - 216/091,1,0,-0.0224,
-sv-paldean-fates,sealed,Paldean Fates International Tin [Great Tusk ex],1,0,-0.1029,-0.0095
-sv-paldean-fates,sealed,Paldean Fates International Tin [Charizard ex],1,0,-0.0297,-0.0286
-sv-paldean-fates,sealed,Paldean Fates Elite Trainer Box,1,1,0.0288,0.5291
-sv-paldean-fates,singles,Charmeleon - 110/091,1,0,-0.1875,
-sv-paldean-fates,sealed,Paldean Fates Tech Sticker Collection [Greavard],1,1,0.1008,0.2262
-sv-paldean-fates,sealed,Paldean Fates Tech Sticker Collection [Maschiff],1,1,0.0279,0.6610
-sv-paldean-fates,singles,Charmander - 109/091,1,0,-0.1768,-0.3658
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Sylveon],1,0,-0.4089,-0.2331
-sv-paldean-fates,singles,Penny,1,0,-0.0233,-0.1204
-sv-paldean-fates,singles,Pikachu - 131/091,1,1,0.5131,
-sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Flareon],1,0,-0.1997,-0.3281
-sv-paldean-fates,singles,Raichu - 132/091,1,0,-0.0538,-0.3649
-sv-paldean-fates,singles,Gardevoir ex - 233/091,1,1,0.1035,0.6131
-sv-prismatic-evolutions,singles,Vaporeon ex - 149/131,1,1,0.9847,2.6322
-sv-scarlet-violet-151,sealed,151 Mini Tin Display Case,1,1,0.9598,
-sv-prismatic-evolutions,singles,Sylveon (Master Ball Pattern),1,1,0.0140,-0.4616
-sv03-obsidian-flames,singles,Cleffa - 202/197,1,0,-0.2095,0.7749
-sv03-obsidian-flames,singles,Charizard ex - 228/197,1,0,-0.0596,-0.3087
-sv03-obsidian-flames,singles,Charizard ex - 223/197,1,1,0.0106,
-sv03-obsidian-flames,sealed,Obsidian Flames Single Blister Pack [Kingambit],1,1,0.1772,
-sv03-obsidian-flames,sealed,Obsidian Flames Single Blister Pack [Annihilape],1,1,0.0353,
-sv03-obsidian-flames,sealed,Obsidian Flames Booster Bundle,1,0,-0.1529,0.8983
-sv-scarlet-violet-151,singles,Psyduck - 175/165,1,1,0.3065,-0.2437
-sv-scarlet-violet-151,singles,Mew ex - 193/165,1,1,0.4068,-0.2127
-sv-scarlet-violet-151,singles,Ivysaur - 167/165,1,1,0.2604,
-sv-scarlet-violet-151,singles,Mew ex - 205/165,1,0,-0.2069,
-sv-scarlet-violet-151,singles,Machoke - 177/165,1,0,-0.0131,
-sv-prismatic-evolutions,singles,Umbreon ex - 161/131,1,1,1.5386,
-sv-scarlet-violet-151,sealed,151 Poster Collection Case,1,1,1.1229,1.5048
-sv-scarlet-violet-151,sealed,151 Mini Tin [Magneton & Ekans],1,0,-0.2028,0.1132
-sv-scarlet-violet-151,sealed,151 Mini Tin [Machamp & Cubone],1,0,-0.2124,0.1672
-sv-scarlet-violet-151,sealed,151: Zapdos ex Collection,1,1,0.0178,0.4409
-sv-prismatic-evolutions,singles,Roaring Moon ex,1,1,0.3162,
-sv-prismatic-evolutions,singles,Palafin ex,1,1,0.0500,-0.2971
-swsh07-evolving-skies,singles,Leafeon V (Alternate Full Art),1,0,-0.0151,0.3107
-swsh07-evolving-skies,singles,Glaceon VMAX (Secret),1,0,-0.1728,0.0039
-swsh07-evolving-skies,sealed,Evolving Skies Build & Battle Box Display,1,1,1.7174,2.1476
-sv08-surging-sparks,singles,Latios - 203/191,1,0,-0.0455,0.3111
-swsh07-evolving-skies,sealed,Evolving Skies Booster Box Case,1,1,1.7935,3.1770
-swsh07-evolving-skies,sealed,Evolving Skies Booster Pack,1,1,0.0902,0.4610
-sv03-obsidian-flames,singles,Gloom - 198/197,1,0,-0.2540,
-swsh07-evolving-skies,singles,Golurk V (Alternate Full Art),1,1,0.0164,
-swsh07-evolving-skies,singles,Espeon V (Alternate Full Art),1,1,0.5601,
-swsh07-evolving-skies,singles,Leafeon V (Full Art),1,1,0.0126,
-swsh07-evolving-skies,singles,Noivern V (Alternate Full Art),1,1,0.1367,-0.0225
-swsh07-evolving-skies,singles,Medicham V (Alternate Full Art),1,0,-0.3578,-0.3917
-swsh07-evolving-skies,singles,Umbreon VMAX,1,1,0.0941,
-swsh07-evolving-skies,singles,Umbreon VMAX (Secret),1,1,0.2739,-0.1678
+set,kind,name,possible_played_copy,trades,wins,median_roi,median_roi_6m
+sv-scarlet-violet-151,sealed,151 Binder Collection,False,10,10,0.2321,1.3354
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Poster Collection,False,8,4,-0.0049,0.1922
+sv-scarlet-violet-151,singles,Mew ex - 205/165 (151 Metal Card),False,8,3,-0.0808,-0.0662
+swsh07-evolving-skies,singles,Rayquaza VMAX (Secret),False,6,4,0.2532,0.1173
+swsh07-evolving-skies,singles,Umbreon VMAX (Alternate Art Secret),True,6,6,0.5947,0.6372
+sv-scarlet-violet-151,sealed,151 Poster Collection,False,5,2,-0.1135,0.3137
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Accessory Pouch Special Collection,False,5,3,0.0260,-0.0668
+sv-scarlet-violet-151,singles,Nidoking - 174/165,False,4,1,-0.0174,-0.2763
+sv08-surging-sparks,sealed,Surging Sparks 3 Pack Blisters [Zapdos],False,4,1,-0.0731,0.3695
+swsh07-evolving-skies,singles,Jolteon V (Full Art),False,4,0,-0.1543,-0.4473
+swsh07-evolving-skies,singles,Rayquaza V (Full Art),False,4,4,0.1647,
+swsh07-evolving-skies,singles,Umbreon V (Alternate Full Art),True,4,4,0.4164,0.0954
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Tech Sticker Collection [Leafeon],False,3,0,-0.0859,0.0283
+sv-paldean-fates,singles,Lucario,False,3,2,0.0539,-0.5155
+sv08-surging-sparks,sealed,Surging Sparks 3 Pack Blisters [Quagsire],False,3,2,0.0275,0.1111
+swsh07-evolving-skies,singles,Leafeon VMAX (Secret),False,3,1,-0.0437,0.0181
+sv-paldean-fates,singles,Clive - 236/091,False,3,1,-0.2000,
+sv-scarlet-violet-151,singles,Dragonair - 181/165,False,3,0,-0.1653,-0.1030
+swsh07-evolving-skies,singles,Umbreon V (Full Art),False,3,2,0.0089,0.1155
+swsh07-evolving-skies,singles,Rayquaza VMAX (Alternate Art Secret),True,3,3,0.5516,1.2853
+sv-scarlet-violet-151,singles,Charmander - 168/165,False,3,3,0.5188,0.1041
+sv-paldean-fates,singles,Mew ex - 232/091,True,2,2,0.9913,0.2729
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Jolteon],False,2,0,-0.2742,-0.0515
+sv-paldean-fates,sealed,Paldean Fates International Tin [Iron Treads ex],False,2,1,-0.1260,-0.1259
+sv-paldean-fates,singles,Ditto,False,2,1,-0.1101,-0.3155
+sv-scarlet-violet-151,singles,Squirtle - 170/165,False,2,1,-0.0020,0.3831
+sv-scarlet-violet-151,sealed,151 Mini Tin [Dragonite & Vileplume],False,2,0,-0.2263,0.2778
+sv-scarlet-violet-151,singles,Bulbasaur - 166/165,False,2,2,0.2682,-0.0164
+swsh07-evolving-skies,singles,Leafeon VMAX (Alternate Art Secret),True,2,2,0.9895,0.6449
+sv03-obsidian-flames,singles,Pidgeot ex - 225/197,False,2,0,-0.2833,
+swsh07-evolving-skies,singles,Espeon V (Full Art),False,2,0,-0.2192,0.0820
+swsh07-evolving-skies,singles,Gyarados VMAX (Secret),False,2,1,-0.0662,-0.0398
+sv03-obsidian-flames,singles,Ninetales - 199/197,False,2,1,-0.0096,-0.5144
+swsh07-evolving-skies,singles,Sylveon VMAX (Secret),False,2,2,0.2399,-0.0641
+swsh07-evolving-skies,singles,Sylveon V (Alternate Full Art),True,2,2,0.3446,0.5024
+sv-scarlet-violet-151,singles,Giovanni's Charisma - 204/165,False,2,0,-0.3334,-0.6855
+sv-scarlet-violet-151,singles,Alakazam ex - 201/165,False,2,2,0.5973,0.5231
+swsh07-evolving-skies,singles,Rayquaza V (Alternate Full Art),True,2,2,0.4691,0.9908
+sv-prismatic-evolutions,singles,Palafin ex,False,1,1,0.0500,-0.2971
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Surprise Box,False,1,0,-0.1404,-0.3519
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Sylveon],False,1,0,-0.4089,-0.2331
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Umbreon],False,1,0,-0.4387,-0.2641
+sv-paldean-fates,singles,Pikachu - 131/091,False,1,1,0.5131,
+sv-prismatic-evolutions,singles,Leafeon (Master Ball Pattern),False,1,0,-0.1186,-0.4045
+sv-prismatic-evolutions,singles,Glaceon (Master Ball Pattern),False,1,0,-0.2177,-0.5552
+sv-prismatic-evolutions,singles,Eevee (Master Ball Pattern),False,1,0,-0.5873,-0.8361
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Tech Sticker Collection [Glaceon],False,1,0,-0.1566,-0.0270
+sv-paldean-fates,singles,Mew ex - 216/091,False,1,0,-0.0224,
+sv-paldean-fates,singles,Mew ex - 232/091,False,1,1,0.4115,4.1430
+sv-paldean-fates,singles,Penny,False,1,0,-0.0233,-0.1204
+sv-paldean-fates,sealed,Paldean Fates International Tin [Great Tusk ex],False,1,0,-0.1029,-0.0095
+sv-paldean-fates,sealed,Paldean Fates Tech Sticker Collection [Maschiff],False,1,1,0.0279,0.6610
+sv-paldean-fates,sealed,Paldean Fates Tech Sticker Collection [Greavard],False,1,1,0.1008,0.2262
+sv-paldean-fates,singles,Charmander - 109/091,False,1,0,-0.1768,-0.3658
+sv-paldean-fates,singles,Entei,False,1,1,0.1315,-0.5383
+sv-paldean-fates,singles,Gardevoir ex - 233/091,False,1,1,0.1035,0.6131
+sv-paldean-fates,singles,Charmeleon - 110/091,False,1,0,-0.1875,
+sv-paldean-fates,sealed,Paldean Fates International Tin [Charizard ex],False,1,0,-0.0297,-0.0286
+sv-paldean-fates,sealed,Paldean Fates Elite Trainer Box,False,1,1,0.0288,0.5291
+sv-paldean-fates,singles,Raichu - 132/091,False,1,0,-0.0538,-0.3649
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Glaceon],False,1,0,-0.2171,0.3300
+sv-prismatic-evolutions,sealed,Prismatic Evolutions Mini Tin [Flareon],False,1,0,-0.1997,-0.3281
+sv-paldean-fates,singles,Jigglypuff,False,1,0,-0.0157,
+sv-scarlet-violet-151,sealed,151 Mini Tin Display Case,False,1,1,0.9598,
+sv-scarlet-violet-151,sealed,151 Mini Tin [Machamp & Cubone],False,1,0,-0.2124,0.1672
+sv-prismatic-evolutions,singles,Vaporeon ex - 149/131,True,1,1,0.9847,2.6322
+sv03-obsidian-flames,singles,Gloom - 198/197,False,1,0,-0.2540,
+sv03-obsidian-flames,singles,Cleffa - 202/197,False,1,0,-0.2095,0.7749
+sv03-obsidian-flames,singles,Charizard ex - 228/197,False,1,0,-0.0596,-0.3087
+sv03-obsidian-flames,singles,Charizard ex - 223/197,False,1,1,0.0106,
+sv03-obsidian-flames,sealed,Obsidian Flames Single Blister Pack [Kingambit],False,1,1,0.1772,
+sv03-obsidian-flames,sealed,Obsidian Flames Single Blister Pack [Annihilape],False,1,1,0.0353,
+sv03-obsidian-flames,sealed,Obsidian Flames Booster Bundle,False,1,0,-0.1529,0.8983
+sv-scarlet-violet-151,singles,Psyduck - 175/165,False,1,1,0.3065,-0.2437
+sv-scarlet-violet-151,singles,Ivysaur - 167/165,False,1,1,0.2604,
+sv-scarlet-violet-151,singles,Mew ex - 205/165,False,1,0,-0.2069,
+sv-scarlet-violet-151,singles,Machoke - 177/165,False,1,0,-0.0131,
+sv-scarlet-violet-151,singles,Mew ex - 193/165,False,1,1,0.4068,-0.2127
+sv-prismatic-evolutions,singles,Sylveon (Master Ball Pattern),False,1,1,0.0140,-0.4616
+sv-scarlet-violet-151,sealed,151: Zapdos ex Collection,False,1,1,0.0178,0.4409
+sv-scarlet-violet-151,sealed,151 Mini Tin [Magneton & Ekans],False,1,0,-0.2028,0.1132
+sv-scarlet-violet-151,sealed,151 Poster Collection Case,False,1,1,1.1229,1.5048
+sv-prismatic-evolutions,singles,Roaring Moon ex,True,1,1,0.3162,
+sv-prismatic-evolutions,singles,Umbreon ex - 161/131,True,1,1,1.5386,
+swsh07-evolving-skies,singles,Leafeon V (Full Art),False,1,1,0.0126,
+swsh07-evolving-skies,singles,Golurk V (Alternate Full Art),False,1,1,0.0164,
+swsh07-evolving-skies,singles,Espeon V (Alternate Full Art),True,1,1,0.5601,
+swsh07-evolving-skies,sealed,Evolving Skies Booster Box Case,False,1,1,1.7935,3.1770
+swsh07-evolving-skies,sealed,Evolving Skies Booster Pack,False,1,1,0.0902,0.4610
+swsh07-evolving-skies,sealed,Evolving Skies Build & Battle Box Display,False,1,1,1.7174,2.1476
+sv08-surging-sparks,singles,Latios - 203/191,False,1,0,-0.0455,0.3111
+swsh07-evolving-skies,singles,Leafeon V (Alternate Full Art),False,1,0,-0.0151,0.3107
+swsh07-evolving-skies,singles,Glaceon VMAX (Secret),False,1,0,-0.1728,0.0039
+swsh07-evolving-skies,singles,Noivern V (Alternate Full Art),False,1,1,0.1367,-0.0225
+swsh07-evolving-skies,singles,Medicham V (Alternate Full Art),False,1,0,-0.3578,-0.3917
+swsh07-evolving-skies,singles,Sylveon V (Alternate Full Art),False,1,1,0.0701,1.0575
+swsh07-evolving-skies,singles,Umbreon VMAX,False,1,1,0.0941,
+swsh07-evolving-skies,singles,Umbreon VMAX (Secret),False,1,1,0.2739,-0.1678

@@ -1,32 +1,32 @@
-day,key,name,rarity,gap,fair,low,market,resale,roi,roi_market,resale_6m,roi_6m,next_day_low_still_there,low_unchanged_days,bucket
-2024-03-29,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,0.3398,40.8979,27.0000,42.1600,38.5250,-0.1315,-0.4245,42.5500,-0.0232,1.0000,1.0000,30-40%
-2024-05-16,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,0.4061,38.7248,23.0000,38.7200,39.3450,0.0288,-0.3610,55.4500,0.5291,1.0000,1.0000,40-50%
-2024-08-20,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,0.3026,42.8715,29.9000,43.4100,42.5800,-0.1092,-0.3698,100.9500,1.3210,0.0000,1.0000,30-40%
-2024-09-05,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,0.3481,42.9393,27.9900,43.0800,42.5150,-0.0556,-0.3664,109.1400,1.6783,0.0000,1.0000,30-40%
-2025-08-10,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,0.3130,45.1222,31.0000,45.4100,35.6200,-0.3032,-0.5116,40.2200,-0.1942,1.0000,1.0000,30-40%
-2025-10-24,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,0.3066,40.3813,28.0000,38.6200,33.6750,-0.2859,-0.4691,50.4500,0.1506,1.0000,1.0000,30-40%
-2025-12-13,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,0.3191,36.7188,25.0000,38.0500,37.3800,-0.1019,-0.3890,65.9200,0.7208,1.0000,1.0000,30-40%
-2025-08-20,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,0.3067,38.2234,26.5000,37.7100,34.0000,-0.2404,-0.4507,39.7700,-0.0826,1.0000,1.0000,30-40%
-2025-11-21,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,0.4527,34.3706,18.8100,33.8300,33.9350,0.0279,-0.3939,51.0000,0.6610,1.0000,1.0000,40-50%
-2025-12-05,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,0.3447,33.5557,21.9900,33.5800,36.1400,-0.0328,-0.3412,54.5100,0.5611,0.0000,2.0000,30-40%
-2025-02-03,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,0.3079,21.6724,15.0000,24.1200,25.7700,-0.1195,-0.4181,34.9000,0.2918,1.0000,1.0000,30-40%
-2025-08-21,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,0.4637,35.4254,19.0000,35.5400,36.1600,0.1008,-0.3745,39.5700,0.2262,0.0000,1.0000,40-50%
-2025-12-04,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,0.3229,33.2470,22.5100,33.3900,36.5800,-0.0388,-0.3280,62.7900,0.7912,0.0000,1.0000,30-40%
-2025-04-08,528051|Normal,Paldean Fates Mini Tin [Maushold],Unknown,0.3383,20.4027,13.5000,20.0300,22.7200,-0.1884,-0.4208,35.7400,0.4523,0.0000,1.0000,30-40%
-2024-03-03,528056|Normal,Paldean Fates Tin [Charizard ex],Unknown,0.3088,37.6034,25.9900,37.2600,37.1250,-0.1399,-0.3821,39.7800,-0.0660,0.0000,1.0000,30-40%
-2024-04-24,528056|Normal,Paldean Fates Tin [Charizard ex],Unknown,0.3677,38.7629,24.5100,38.9800,38.4200,-0.0553,-0.3827,41.5100,0.0354,1.0000,1.0000,30-40%
-2024-04-19,528057|Normal,Paldean Fates Tin [Great Tusk ex],Unknown,0.3583,23.3747,15.0000,22.6900,21.9700,-0.2907,-0.5049,22.4000,-0.2713,1.0000,1.0000,30-40%
-2024-04-24,528058|Normal,Paldean Fates Tin [Iron Treads ex],Unknown,0.3378,21.7319,14.3900,21.3600,21.3500,-0.2944,-0.4982,23.1500,-0.2104,1.0000,1.0000,30-40%
-2024-05-09,528058|Normal,Paldean Fates Tin [Iron Treads ex],Unknown,0.3265,21.3672,14.3900,21.2300,21.4800,-0.2883,-0.4912,23.1700,-0.2095,1.0000,1.0000,30-40%
-2024-04-28,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,0.5153,30.9078,14.9800,30.5900,30.5900,0.0989,-0.4153,21.6500,-0.3043,1.0000,1.0000,50%+
-2024-08-01,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,0.3135,30.5900,21.0000,30.5900,28.4800,-0.2505,-0.4660,23.3800,-0.4222,1.0000,1.0000,30-40%
-2024-08-15,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,0.3077,30.3332,21.0000,28.4800,28.4800,-0.2505,-0.4299,25.7100,-0.3438,1.0000,10.0000,30-40%
-2024-10-01,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,0.4277,28.3918,16.2500,28.3000,21.6500,-0.3508,-0.6026,31.2300,0.0525,1.0000,1.0000,40-50%
-2024-04-28,528060|Normal,Paldean Fates International Tin [Great Tusk ex],Unknown,0.3939,32.9815,19.9900,32.9900,32.9900,-0.0586,-0.4008,31.1500,-0.1233,1.0000,1.0000,30-40%
-2024-05-18,528060|Normal,Paldean Fates International Tin [Great Tusk ex],Unknown,0.4547,32.9888,17.9900,29.4900,29.4900,-0.1029,-0.4227,31.9100,-0.0095,1.0000,1.0000,40-50%
-2024-04-29,528063|Normal,Paldean Fates International Tin [Charizard ex],Unknown,0.5133,42.0164,20.4500,40.9400,34.3700,-0.0297,-0.4846,34.4000,-0.0286,1.0000,1.0000,50%+
-2024-09-19,528063|Normal,Paldean Fates International Tin [Charizard ex],Unknown,0.3638,36.1198,22.9800,35.9600,34.0500,-0.1350,-0.4249,66.0200,0.8589,1.0000,1.0000,30-40%
-2024-02-28,528771|Normal,Paldean Fates Booster Bundle,Unknown,0.3030,35.0216,24.4100,25.8200,25.2500,-0.4397,-0.4673,26.3300,-0.4079,1.0000,3.0000,30-40%
-2024-08-08,528771|Normal,Paldean Fates Booster Bundle,Unknown,0.3338,30.0202,20.0000,29.1600,26.3000,-0.2942,-0.4967,53.9700,0.6786,0.0000,1.0000,30-40%
-2024-04-07,529039|Normal,Paldean Fates Mini Tin [Set of 5],Unknown,0.3300,52.0153,34.8500,50.0300,48.6300,-0.0977,-0.3571,41.7100,-0.2449,1.0000,1.0000,30-40%
-2024-05-22,530700|Normal,Paldean Fates Elite Trainer Box Case,Unknown,0.3958,413.8000,250.0000,410.2600,395.8300,0.2338,-0.2449,401.3100,0.2511,0.0000,1.0000,30-40%
+day,key,name,rarity,kind,gap,fair,low,market,resale,roi,roi_market,resale_6m,roi_6m,next_day_low_still_there,low_unchanged_days,bucket
+2024-03-29,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,sealed,0.3398,40.8979,27.0000,42.1600,38.5250,-0.1315,-0.4245,42.5500,-0.0232,1.0000,1.0000,30-40%
+2024-05-16,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,sealed,0.4061,38.7248,23.0000,38.7200,39.3450,0.0288,-0.3610,55.4500,0.5291,1.0000,1.0000,40-50%
+2024-08-20,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,sealed,0.3026,42.8715,29.9000,43.4100,42.5800,-0.1092,-0.3698,100.9500,1.3210,0.0000,1.0000,30-40%
+2024-09-05,528040|Normal,Paldean Fates Elite Trainer Box,Unknown,sealed,0.3481,42.9393,27.9900,43.0800,42.5150,-0.0556,-0.3664,109.1400,1.6783,0.0000,1.0000,30-40%
+2025-08-10,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,sealed,0.3130,45.1222,31.0000,45.4100,35.6200,-0.3032,-0.5116,40.2200,-0.1942,1.0000,1.0000,30-40%
+2025-10-24,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,sealed,0.3066,40.3813,28.0000,38.6200,33.6750,-0.2859,-0.4691,50.4500,0.1506,1.0000,1.0000,30-40%
+2025-12-13,528043|Normal,Paldean Fates Tech Sticker Collection [Fidough],Unknown,sealed,0.3191,36.7188,25.0000,38.0500,37.3800,-0.1019,-0.3890,65.9200,0.7208,1.0000,1.0000,30-40%
+2025-08-20,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,sealed,0.3067,38.2234,26.5000,37.7100,34.0000,-0.2404,-0.4507,39.7700,-0.0826,1.0000,1.0000,30-40%
+2025-11-21,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,sealed,0.4527,34.3706,18.8100,33.8300,33.9350,0.0279,-0.3939,51.0000,0.6610,1.0000,1.0000,40-50%
+2025-12-05,528044|Normal,Paldean Fates Tech Sticker Collection [Maschiff],Unknown,sealed,0.3447,33.5557,21.9900,33.5800,36.1400,-0.0328,-0.3412,54.5100,0.5611,0.0000,2.0000,30-40%
+2025-02-03,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,sealed,0.3079,21.6724,15.0000,24.1200,25.7700,-0.1195,-0.4181,34.9000,0.2918,1.0000,1.0000,30-40%
+2025-08-21,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,sealed,0.4637,35.4254,19.0000,35.5400,36.1600,0.1008,-0.3745,39.5700,0.2262,0.0000,1.0000,40-50%
+2025-12-04,528045|Normal,Paldean Fates Tech Sticker Collection [Greavard],Unknown,sealed,0.3229,33.2470,22.5100,33.3900,36.5800,-0.0388,-0.3280,62.7900,0.7912,0.0000,1.0000,30-40%
+2025-04-08,528051|Normal,Paldean Fates Mini Tin [Maushold],Unknown,sealed,0.3383,20.4027,13.5000,20.0300,22.7200,-0.1884,-0.4208,35.7400,0.4523,0.0000,1.0000,30-40%
+2024-03-03,528056|Normal,Paldean Fates Tin [Charizard ex],Unknown,sealed,0.3088,37.6034,25.9900,37.2600,37.1250,-0.1399,-0.3821,39.7800,-0.0660,0.0000,1.0000,30-40%
+2024-04-24,528056|Normal,Paldean Fates Tin [Charizard ex],Unknown,sealed,0.3677,38.7629,24.5100,38.9800,38.4200,-0.0553,-0.3827,41.5100,0.0354,1.0000,1.0000,30-40%
+2024-04-19,528057|Normal,Paldean Fates Tin [Great Tusk ex],Unknown,sealed,0.3583,23.3747,15.0000,22.6900,21.9700,-0.2907,-0.5049,22.4000,-0.2713,1.0000,1.0000,30-40%
+2024-04-24,528058|Normal,Paldean Fates Tin [Iron Treads ex],Unknown,sealed,0.3378,21.7319,14.3900,21.3600,21.3500,-0.2944,-0.4982,23.1500,-0.2104,1.0000,1.0000,30-40%
+2024-05-09,528058|Normal,Paldean Fates Tin [Iron Treads ex],Unknown,sealed,0.3265,21.3672,14.3900,21.2300,21.4800,-0.2883,-0.4912,23.1700,-0.2095,1.0000,1.0000,30-40%
+2024-04-28,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,sealed,0.5153,30.9078,14.9800,30.5900,30.5900,0.0989,-0.4153,21.6500,-0.3043,1.0000,1.0000,50%+
+2024-08-01,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,sealed,0.3135,30.5900,21.0000,30.5900,28.4800,-0.2505,-0.4660,23.3800,-0.4222,1.0000,1.0000,30-40%
+2024-08-15,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,sealed,0.3077,30.3332,21.0000,28.4800,28.4800,-0.2505,-0.4299,25.7100,-0.3438,1.0000,10.0000,30-40%
+2024-10-01,528059|Normal,Paldean Fates International Tin [Iron Treads ex],Unknown,sealed,0.4277,28.3918,16.2500,28.3000,21.6500,-0.3508,-0.6026,31.2300,0.0525,1.0000,1.0000,40-50%
+2024-04-28,528060|Normal,Paldean Fates International Tin [Great Tusk ex],Unknown,sealed,0.3939,32.9815,19.9900,32.9900,32.9900,-0.0586,-0.4008,31.1500,-0.1233,1.0000,1.0000,30-40%
+2024-05-18,528060|Normal,Paldean Fates International Tin [Great Tusk ex],Unknown,sealed,0.4547,32.9888,17.9900,29.4900,29.4900,-0.1029,-0.4227,31.9100,-0.0095,1.0000,1.0000,40-50%
+2024-04-29,528063|Normal,Paldean Fates International Tin [Charizard ex],Unknown,sealed,0.5133,42.0164,20.4500,40.9400,34.3700,-0.0297,-0.4846,34.4000,-0.0286,1.0000,1.0000,50%+
+2024-09-19,528063|Normal,Paldean Fates International Tin [Charizard ex],Unknown,sealed,0.3638,36.1198,22.9800,35.9600,34.0500,-0.1350,-0.4249,66.0200,0.8589,1.0000,1.0000,30-40%
+2024-02-28,528771|Normal,Paldean Fates Booster Bundle,Unknown,sealed,0.3030,35.0216,24.4100,25.8200,25.2500,-0.4397,-0.4673,26.3300,-0.4079,1.0000,3.0000,30-40%
+2024-08-08,528771|Normal,Paldean Fates Booster Bundle,Unknown,sealed,0.3338,30.0202,20.0000,29.1600,26.3000,-0.2942,-0.4967,53.9700,0.6786,0.0000,1.0000,30-40%
+2024-04-07,529039|Normal,Paldean Fates Mini Tin [Set of 5],Unknown,sealed,0.3300,52.0153,34.8500,50.0300,48.6300,-0.0977,-0.3571,41.7100,-0.2449,1.0000,1.0000,30-40%
+2024-05-22,530700|Normal,Paldean Fates Elite Trainer Box Case,Unknown,sealed,0.3958,413.8000,250.0000,410.2600,395.8300,0.2338,-0.2449,401.3100,0.2511,0.0000,1.0000,30-40%

@@ -4,9 +4,15 @@ singles vs sealed, for both exits (7-30 days and ~6 months).
     python report.py results/<set>-unstuck14 ...      # one folder per set; writes results/pooled-unstuck14/
 
 Reads the signals.csv and summary.json that backtest.py wrote for each set.
-Sealed products are the ones TCGplayer lists with no rarity. Signals 70% or more
-under fair value (--max-gap) are left out of the table and listed in junk_signals.csv:
-they are placeholder prices such as a $1 Elite Trainer Box, not buyable bargains.
+Sealed products are the ones with no card number. Two kinds of signal are flagged:
+
+- likely mislisting: 70% or more under fair value (--max-gap). Left out of the table and
+  listed in junk_signals.csv; on the English sets these were placeholder prices such as a
+  $1 Elite Trainer Box, not buyable bargains.
+- possible played copy: a single card with fair value of $150 or more, bought 40% or more
+  under fair value (--played-fair). lowPrice covers any condition, and a played copy of an
+  expensive card is normally priced this far under Near Mint. Kept in the table, with
+  "-unflagged" rows that leave them out.
 """
 
 import argparse
@@ -16,6 +22,7 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+KINDS = ("singles", "singles-unflagged", "sealed", "all", "all-unflagged")
 BUCKETS = [(.30, .40, "30-40%"), (.40, .50, "40-50%"), (.50, 99, "50%+")]  # 50%+ stops at --max-gap
 EXITS = [("roi", "7-30d"), ("roi_6m", "6m")]
 
@@ -41,6 +48,8 @@ def main():
     ap.add_argument("--out", default=None, help="default results/pooled-<suffix of first folder>")
     ap.add_argument("--max-gap", type=float, default=0.70,
                     help="leave out signals at least this far under fair value (default 0.70)")
+    ap.add_argument("--played-fair", type=float, default=150.0,
+                    help="flag singles at this fair value or more, 40%%+ under, as possible played copies")
     args = ap.parse_args()
 
     frames, baselines = [], []
@@ -51,6 +60,8 @@ def main():
         if len(s):
             s["set"] = set_name
             frames.append(s)
+        if not summary.get("eligible_card_days"):
+            continue
         baselines.append({"set": set_name, "days": " to ".join(summary["days"]),
                           "eligible_cards": summary["eligible_cards"],
                           "signals": summary["signals"]["signals_total"],
@@ -58,8 +69,14 @@ def main():
                              for k in ("win_rate", "median_roi")},
                           **{f"buy_low_every_day_6m_{k}": summary["baseline_buy_low_every_day_6m_exit"].get(k)
                              for k in ("win_rate", "median_roi")}})
+    if not frames:
+        raise SystemExit("no signals in any of the folders given")
     sig = pd.concat(frames, ignore_index=True)
-    sig["kind"] = sig["rarity"].map(lambda r: "sealed" if r == "Unknown" else "singles")
+    if "kind" not in sig:  # results written before backtest.py recorded kind
+        sig["kind"] = sig["rarity"].map(lambda r: "sealed" if r == "Unknown" else "singles")
+    sig["kind"] = sig["kind"].fillna(sig["rarity"].map(lambda r: "sealed" if r == "Unknown" else "singles"))
+    sig["possible_played_copy"] = ((sig["kind"] == "singles") & (sig["fair"] >= args.played_fair)
+                                   & (sig["gap"] >= .40))
     junk = sig[sig["gap"] >= args.max_gap]
     sig = sig[sig["gap"] < args.max_gap].copy()
     sig["gap_bucket"] = sig["gap"].map(bucket)
@@ -67,8 +84,10 @@ def main():
     rows = []
     for set_name in sorted(sig["set"].unique()) + ["pooled"]:
         part = sig if set_name == "pooled" else sig[sig["set"] == set_name]
-        for kind in ("singles", "sealed", "all"):
-            k = part if kind == "all" else part[part["kind"] == kind]
+        for kind in KINDS:
+            k = part if kind.startswith("all") else part[part["kind"] == kind.split("-")[0]]
+            if kind.endswith("-unflagged"):
+                k = k[~k["possible_played_copy"]]
             for _, _, label in BUCKETS:
                 b = k[k["gap_bucket"] == label]
                 row = {"set": set_name, "kind": kind, "gap": label}
@@ -79,7 +98,7 @@ def main():
     table = pd.DataFrame(rows)
 
     drivers = (sig[sig["gap"] >= .40].dropna(subset=["roi"])
-               .groupby(["set", "kind", "name"])
+               .groupby(["set", "kind", "name", "possible_played_copy"])
                .agg(trades=("roi", "size"), wins=("roi", lambda r: int((r > 0).sum())),
                     median_roi=("roi", "median"), median_roi_6m=("roi_6m", "median"))
                .sort_values("trades", ascending=False).reset_index())
@@ -98,6 +117,7 @@ def main():
     print(pd.DataFrame(baselines).to_string(index=False, float_format=fmt))
     print(table.to_string(index=False, float_format=fmt))
     print(drivers.head(20).to_string(index=False, float_format=fmt))
+    print(f"flagged {int(sig['possible_played_copy'].sum())} signals as possible played copies")
     print(f"left out {len(junk)} signals at least {args.max_gap:.0%} under fair value (junk_signals.csv)")
     print(f"wrote {out}/")
 
