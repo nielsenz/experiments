@@ -1,0 +1,68 @@
+{
+  "set_dir": "data/swsh07-evolving-skies",
+  "sealed_only": false,
+  "max_stuck_days": 14,
+  "card_days_dropped_as_stuck": 6573,
+  "days": [
+    "2024-02-08",
+    "2026-12-05"
+  ],
+  "n_days": 1032,
+  "n_cards": 425,
+  "eligible_card_days": 46053,
+  "eligible_cards": 71,
+  "share_of_card_days_with_gap_ge_30pct": 0.03424315462619156,
+  "signals": {
+    "n": 275,
+    "win_rate": 0.5054545454545455,
+    "median_roi": 0.006132240246765397,
+    "mean_roi": 0.19403135680526853,
+    "signals_total": 278,
+    "cards_with_signal": 44,
+    "next_day_low_still_there": 0.5863309352517986
+  },
+  "signals_6m_exit": {
+    "n": 217,
+    "win_rate": 0.5345622119815668,
+    "median_roi": 0.03992785886722361,
+    "mean_roi": 0.4567420038605702
+  },
+  "baseline_buy_at_market_every_day": {
+    "n": 44598,
+    "win_rate": 0.0076236602538230416,
+    "median_roi": -0.2463036789466324,
+    "mean_roi": -0.2755852740629859
+  },
+  "baseline_buy_low_every_day": {
+    "n": 44605,
+    "win_rate": 0.04959085304338079,
+    "median_roi": -0.2543643066504968,
+    "mean_roi": -0.25230691436285946
+  },
+  "baseline_buy_low_every_day_6m_exit": {
+    "n": 35354,
+    "win_rate": 0.3569610227979861,
+    "median_roi": -0.09191517293904694,
+    "mean_roi": -0.04348405043672739
+  },
+  "params": {
+    "half_life": 7,
+    "min_fair": 20.0,
+    "priced": "20/30",
+    "signal_gap": 0.3,
+    "cooldown_days": 14,
+    "sales_tax": 0.08375,
+    "ship_in": 3.0,
+    "ebay_fee": 0.1325,
+    "ebay_fixed": 0.4,
+    "ship_out": 5.0,
+    "resale_window": [
+      7,
+      30
+    ],
+    "resale_window_6m": [
+      166,
+      194
+    ]
+  }
+}

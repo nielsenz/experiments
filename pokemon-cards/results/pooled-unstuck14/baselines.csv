@@ -1,0 +1,7 @@
+set,days,eligible_cards,signals,buy_low_every_day_win_rate,buy_low_every_day_median_roi,buy_low_every_day_6m_win_rate,buy_low_every_day_6m_median_roi
+sv-scarlet-violet-151,2024-02-08 to 2026-12-05,58,222,0.0242,-0.2663,0.4407,-0.0595
+sv-prismatic-evolutions,2024-11-06 to 2026-12-05,91,239,0.0155,-0.2826,0.1567,-0.3262
+sv08-surging-sparks,2024-08-28 to 2026-12-05,37,51,0.0108,-0.2774,0.1488,-0.2464
+sv-paldean-fates,2024-02-08 to 2026-12-05,57,116,0.0170,-0.3028,0.4062,-0.0767
+sv03-obsidian-flames,2024-02-08 to 2026-12-05,28,73,0.0200,-0.2827,0.3889,-0.0829
+swsh07-evolving-skies,2024-02-08 to 2026-12-05,71,278,0.0496,-0.2544,0.3570,-0.0919

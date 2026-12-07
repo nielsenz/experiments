@@ -1,10 +1,12 @@
 """Pool backtest results across sets: ROI by gap bucket, per set and pooled,
 singles vs sealed, for both exits (7-30 days and ~6 months).
 
-    python report.py results/*-unstuck14            # writes results/pooled-unstuck14/
+    python report.py results/<set>-unstuck14 ...      # one folder per set; writes results/pooled-unstuck14/
 
 Reads the signals.csv and summary.json that backtest.py wrote for each set.
-Sealed products are the ones TCGplayer lists with no rarity.
+Sealed products are the ones TCGplayer lists with no rarity. Signals 70% or more
+under fair value (--max-gap) are left out of the table and listed in junk_signals.csv:
+they are placeholder prices such as a $1 Elite Trainer Box, not buyable bargains.
 """
 
 import argparse
@@ -14,7 +16,7 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-BUCKETS = [(.30, .40, "30-40%"), (.40, .50, "40-50%"), (.50, 99, "50%+")]
+BUCKETS = [(.30, .40, "30-40%"), (.40, .50, "40-50%"), (.50, 99, "50%+")]  # 50%+ stops at --max-gap
 EXITS = [("roi", "7-30d"), ("roi_6m", "6m")]
 
 
@@ -37,6 +39,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("dirs", nargs="+", help="backtest output folders, one per set")
     ap.add_argument("--out", default=None, help="default results/pooled-<suffix of first folder>")
+    ap.add_argument("--max-gap", type=float, default=0.70,
+                    help="leave out signals at least this far under fair value (default 0.70)")
     args = ap.parse_args()
 
     frames, baselines = [], []
@@ -56,6 +60,8 @@ def main():
                              for k in ("win_rate", "median_roi")}})
     sig = pd.concat(frames, ignore_index=True)
     sig["kind"] = sig["rarity"].map(lambda r: "sealed" if r == "Unknown" else "singles")
+    junk = sig[sig["gap"] >= args.max_gap]
+    sig = sig[sig["gap"] < args.max_gap].copy()
     sig["gap_bucket"] = sig["gap"].map(bucket)
 
     rows = []
@@ -85,12 +91,14 @@ def main():
     drivers.to_csv(out / "drivers_40pct_plus.csv", index=False, float_format="%.4f")
     pd.DataFrame(baselines).to_csv(out / "baselines.csv", index=False, float_format="%.4f")
     sig.to_csv(out / "signals.csv", index=False, float_format="%.4f")
+    junk.to_csv(out / "junk_signals.csv", index=False, float_format="%.4f")
 
     pd.set_option("display.width", 200)
     fmt = lambda x: "" if pd.isna(x) else f"{x:.2f}"
     print(pd.DataFrame(baselines).to_string(index=False, float_format=fmt))
     print(table.to_string(index=False, float_format=fmt))
     print(drivers.head(20).to_string(index=False, float_format=fmt))
+    print(f"left out {len(junk)} signals at least {args.max_gap:.0%} under fair value (junk_signals.csv)")
     print(f"wrote {out}/")
 
 

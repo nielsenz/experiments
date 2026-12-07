@@ -1,0 +1,8 @@
+day,key,name,rarity,gap,fair,low,market,resale,roi,roi_market,resale_6m,roi_6m,next_day_low_still_there,low_unchanged_days,bucket
+2024-10-30,501263|Normal,Obsidian Flames Booster Bundle,Unknown,0.3036,24.3837,16.9800,24.1300,24.4800,-0.2601,-0.4567,46.7700,0.6434,0.0000,1.0000,30-40%
+2024-11-22,501263|Normal,Obsidian Flames Booster Bundle,Unknown,0.4068,24.4616,14.5100,25.0200,24.5100,-0.1529,-0.4733,47.2000,0.8983,1.0000,1.0000,40-50%
+2024-11-06,501264|Normal,Obsidian Flames Elite Trainer Box,Unknown,0.3347,39.2762,26.1300,39.6100,41.1100,-0.0337,-0.3411,90.4400,1.3327,1.0000,1.0000,30-40%
+2026-11-05,557084|Normal,Obsidian Flames Single Blister Pack [Annihilape],Unknown,0.5629,63.9899,27.9700,63.9900,45.9800,0.0353,-0.5233,,,1.0000,1.0000,50%+
+2026-11-19,557084|Normal,Obsidian Flames Single Blister Pack [Annihilape],Unknown,0.4759,53.4040,27.9900,45.9800,,,,,,1.0000,3.0000,40-50%
+2026-11-05,557085|Normal,Obsidian Flames Single Blister Pack [Kingambit],Unknown,0.4601,49.9900,26.9900,49.9900,49.9900,0.1772,-0.3360,,,1.0000,1.0000,40-50%
+2026-11-19,557085|Normal,Obsidian Flames Single Blister Pack [Kingambit],Unknown,0.4601,49.9900,26.9900,49.9900,,,,,,1.0000,3.0000,40-50%

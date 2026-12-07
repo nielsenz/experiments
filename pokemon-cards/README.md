@@ -4,8 +4,10 @@ How often did TCGplayer listings for a Pokémon set sit far enough under "fair v
 that buying the cheapest copy and reselling it on eBay would have made money after
 sales tax, fees and shipping?
 
-This is a backtest on public daily price snapshots from [TCGCSV](https://tcgcsv.com),
-run here on **Scarlet & Violet 151** (TCGplayer group 23237). It reads snapshots only.
+This is a backtest on public daily price snapshots from [TCGCSV](https://tcgcsv.com).
+It started with **Scarlet & Violet 151** (TCGplayer group 23237) and now also covers
+Prismatic Evolutions, Surging Sparks, Paldean Fates, Obsidian Flames and Evolving Skies
+(see [Six sets](#six-sets-two-exits)). It reads snapshots only.
 It does not sign in, bid or buy anywhere.
 
 ## Run it
@@ -16,9 +18,18 @@ python fetch_tcgcsv.py                 # downloads data/ (about 3 GB of archives
 python backtest.py                     # writes results/sv-scarlet-violet-151/
 python backtest.py --sealed-only       # sealed products only, results/sv-scarlet-violet-151-sealed/
 python backtest.py --max-stuck-days 14 # drop lows stuck at one value >14 days (combine with --sealed-only)
+
+# the six-set run: extract five more sets from the same archives, backtest each, pool
+python fetch_tcgcsv.py --group 23821 23651 23353 23228 2848
+for s in sv-scarlet-violet-151 sv-prismatic-evolutions sv08-surging-sparks \
+         sv-paldean-fates sv03-obsidian-flames swsh07-evolving-skies; do
+  python backtest.py --set-dir data/$s --max-stuck-days 14
+done
+python report.py results/{sv-scarlet-violet-151,sv-prismatic-evolutions,sv08-surging-sparks,sv-paldean-fates,sv03-obsidian-flames,swsh07-evolving-skies}-unstuck14
 ```
 
-`fetch_tcgcsv.py --group <id>` or `--name "<set name>"` picks another set, and
+`fetch_tcgcsv.py --group <id> [<id> ...]` or `--name "<set name>" [...]` picks other sets
+(several sets are extracted in one pass over each archive), and
 `--start/--end` set the date range. `backtest.py --set-dir data/<set-slug>` runs it.
 
 ### fetch_tcgcsv.py
@@ -50,6 +61,10 @@ python backtest.py --max-stuck-days 14 # drop lows stuck at one value >14 days (
   - Resell at the median market price over days 7–30 after the buy, minus the 13.25%
     eBay fee, $0.40 and $5 shipping out.
   - ROI = proceeds / cost − 1. Days within 30 days of the end of the data have no outcome.
+  - **Second exit, about 6 months:** the same costs, reselling at the median market price
+    over days 166–194 after the buy (`roi_6m`). Signals less than 194 days before the
+    end of the data have no 6-month result. They are left out of that column, not
+    counted as losses.
 - **Baselines.** Buy at market on every eligible card-day, and buy the low on every
   eligible card-day.
 - **Gap buckets** (<0, 0–10, 10–20, 20–25, 25–30, 30–40, 40–50, 50%+) report:
@@ -191,6 +206,109 @@ sample is tiny (10 sealed trades, 25 overall), and it rests on one product's 202
 stretch plus a few extreme gaps that probably weren't buyable at that price. Without
 those, it's a coin flip with a median of about +1% before any of the caveats below. That
 isn't an edge you could rely on.
+
+## Six sets, two exits
+
+The 151 backtest, run on five more sets from the same daily archives, with the stuck-listing
+filter on (`--max-stuck-days 14`) and a second exit at about 6 months. Pooled tables are in
+`results/pooled-unstuck14/`:
+
+- `by_set_kind_gap.csv`: every set, singles / sealed / all, and each gap bucket, for both exits.
+- `drivers_40pct_plus.csv`: the products behind the trades at 40%+ under.
+- `baselines.csv`: buy the low on every eligible day, for each set and both exits.
+- `junk_signals.csv`: signals left out of the table, explained below.
+
+| set | history | eligible cards | signals |
+|---|---|---:|---:|
+| Scarlet & Violet 151 | 2024-02-08 to 2026-12-05 | 58 | 222 |
+| Prismatic Evolutions | 2024-11-06 to 2026-12-05 | 91 | 239 |
+| Surging Sparks | 2024-08-28 to 2026-12-05 | 37 | 51 |
+| Paldean Fates | 2024-02-08 to 2026-12-05 | 57 | 116 |
+| Obsidian Flames | 2024-02-08 to 2026-12-05 | 28 | 73 |
+| Evolving Skies | 2024-02-08 to 2026-12-05 | 71 | 278 |
+
+All six have enough history. Prismatic Evolutions is the shortest, at 25 months; TCGplayer
+listed it before its January 2025 release. Evolving Skies (2021) only goes back to 2024-02-08,
+where the daily archives start.
+
+**Junk prices are left out.** All 11 signals 70% or more under fair value are placeholder
+listings: an Elite Trainer Box at $1, a Super-Premium Collection at $2, a Rayquaza V Alternate
+Full Art at $1. So the "50%+" bucket below means 50–70%. `report.py --max-gap` changes the cutoff.
+
+### Pooled ROI by gap
+
+Win rate and median ROI, with trade counts. Trades with no result yet for an exit are left out
+of that exit.
+
+| | gap | trades | 7–30 day exit | | 6-month exit trades | 6-month exit | |
+|---|---|---:|---:|---:|---:|---:|---:|
+| | | | **won** | **median** | | **won** | **median** |
+| All | 30–40% | 753 | 20% | −18% | 608 | 41% | −8% |
+| All | 40–50% | 131 | 49% | −2% | 100 | 56% | +10% |
+| All | 50%+ | 60 | 72% | +14% | 42 | 69% | +24% |
+| Singles | 30–40% | 561 | 24% | −17% | 427 | 38% | −12% |
+| Singles | 40–50% | 84 | 57% | +2% | 55 | 45% | −4% |
+| Singles | 50%+ | 39 | 62% | +16% | 23 | 52% | 0% |
+| Sealed | 30–40% | 192 | 9% | −19% | 181 | 49% | −2% |
+| Sealed | 40–50% | 47 | 34% | −9% | 45 | 69% | +19% |
+| Sealed | 50%+ | 21 | 90% | +12% | 19 | 89% | +50% |
+
+For comparison, buying the low on every eligible day won only 1–5% of the time at the
+7–30 day exit (median −25% to −30%), and 15–44% at the 6-month exit (median −6% to −33%).
+Sealed products alone, bought every day and held 6 months, won 20–45% of the time
+(median −5% to −22%).
+
+### By set (all products, 7–30 day exit)
+
+| set | 30–40% | 40–50% | 50%+ |
+|---|---|---|---|
+| 151 | 164 trades, 10% won, −21% | 30, 47%, −8% | 23, 70%, +17% |
+| Prismatic Evolutions | 191, 10%, −20% | 28, 32%, −10% | 4, 75%, +62% |
+| Surging Sparks | 43, 0%, −19% | 5, 0%, −9% | 3, 100%, +3% |
+| Paldean Fates | 84, 14%, −24% | 19, 47%, −2% | 8, 62%, +12% |
+| Obsidian Flames | 57, 16%, −17% | 9, 33%, −6% | 2, 50%, −17% |
+| Evolving Skies | 214, 44%, −5% | 40, 72%, +16% | 20, 75%, +30% |
+
+The 6-month exit and the singles/sealed split for each set are in `by_set_kind_gap.csv`.
+
+### What it shows
+
+- **A bigger gap does mean a higher return.** Pooled, the median goes from −18% at 30–40% under,
+  to −2% at 40–50%, to +14% at 50–70% (7–30 day exit). It rises at the 6-month exit too:
+  −8%, +10%, +24%. Each set shows the same order wherever there are more than a few trades.
+  Obsidian Flames at 50%+ has only 2 trades.
+- **30–40% under loses everywhere.** That bucket has 753 trades, the most by far. No set makes
+  money there at the 7–30 day exit.
+- **Evolving Skies singles carry the 40–50% bucket.** They won 74% of the time there (39 trades,
+  median +18%). The other five sets together won 38% at 40–50%, median −6%. Those Evolving
+  Skies wins are all expensive chase cards: singles with a fair value over $150 won 20 of 20 at
+  40%+ under, while those under $50 won 38% (median −6%). The main ones are Umbreon VMAX
+  Alternate Art (6 of 6), Umbreon V Alternate Full Art (4 of 4), Rayquaza VMAX Alternate Art
+  (3 of 3) and Sylveon V Alternate Full Art (3 of 3). This is where the first caveat bites
+  hardest. A played copy of a $1,500 Umbreon VMAX is normally priced 40%+ below Near Mint.
+  The backtest then "sells" it at the Near Mint market price, which a played copy won't fetch.
+- **Sealed products at the 6-month exit look the strongest, and broader than before.** At
+  40%+ under: 64 trades, 75% won. 151 Binder Collection is again the biggest single driver,
+  with 10 trades, all won, median +134%. Without it there are 54 trades, 70% won, median +18%,
+  spread across:
+  - Prismatic Evolutions Poster Collection (6 of 8 won)
+  - 151 Poster Collection (5 of 5)
+  - Surging Sparks 3-pack blisters (7 of 7)
+  - several mini tins
+
+  That's well above the sealed buy-every-day baseline at 6 months. But it is still under 70
+  trades over three years, and it assumes those listings were really sealed and buyable.
+  With condition not recorded, that is not guaranteed.
+
+**Does the edge hold?** Not at 30–40% under, and not reliably at 40–50%: the median trade loses
+outside Evolving Skies chase cards, and those are probably played copies. A gap of 50–70% under
+fair value, or sealed products held about 6 months, is where the backtest makes money. That rests
+on 60 and 64 trades across six sets, and on the caveats below. It is worth checking against real
+sold prices before acting on it.
+
+**Other TCGCSV categories:** the same daily archives also hold **Pokemon Japan** (category 85),
+with 100 sets by October 2024 and about 460 by December 2026, which could be tested from the
+archives already downloaded.
 
 ## Caveats
 

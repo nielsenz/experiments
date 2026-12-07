@@ -1,0 +1,68 @@
+{
+  "set_dir": "data/sv03-obsidian-flames",
+  "sealed_only": false,
+  "max_stuck_days": 14,
+  "card_days_dropped_as_stuck": 2743,
+  "days": [
+    "2024-02-08",
+    "2026-12-05"
+  ],
+  "n_days": 1032,
+  "n_cards": 439,
+  "eligible_card_days": 13565,
+  "eligible_cards": 28,
+  "share_of_card_days_with_gap_ge_30pct": 0.02359012163656469,
+  "signals": {
+    "n": 68,
+    "win_rate": 0.19117647058823528,
+    "median_roi": -0.1555743912733994,
+    "mean_roi": -0.16562169408999441,
+    "signals_total": 73,
+    "cards_with_signal": 13,
+    "next_day_low_still_there": 0.4794520547945205
+  },
+  "signals_6m_exit": {
+    "n": 42,
+    "win_rate": 0.42857142857142855,
+    "median_roi": -0.10835409530537043,
+    "mean_roi": -0.01571805590376765
+  },
+  "baseline_buy_at_market_every_day": {
+    "n": 12988,
+    "win_rate": 0.006698490914690484,
+    "median_roi": -0.2835513054983604,
+    "mean_roi": -0.29665482222308553
+  },
+  "baseline_buy_low_every_day": {
+    "n": 12999,
+    "win_rate": 0.02000153857989076,
+    "median_roi": -0.2826873598465538,
+    "mean_roi": -0.2932271191554746
+  },
+  "baseline_buy_low_every_day_6m_exit": {
+    "n": 9844,
+    "win_rate": 0.38886631450629827,
+    "median_roi": -0.08292097264437681,
+    "mean_roi": -0.015194944627215717
+  },
+  "params": {
+    "half_life": 7,
+    "min_fair": 20.0,
+    "priced": "20/30",
+    "signal_gap": 0.3,
+    "cooldown_days": 14,
+    "sales_tax": 0.08375,
+    "ship_in": 3.0,
+    "ebay_fee": 0.1325,
+    "ebay_fixed": 0.4,
+    "ship_out": 5.0,
+    "resale_window": [
+      7,
+      30
+    ],
+    "resale_window_6m": [
+      166,
+      194
+    ]
+  }
+}

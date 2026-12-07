@@ -1,5 +1,5 @@
 {
-  "set_dir": "/home/user/experiments/pokemon-cards/data/sv-scarlet-violet-151",
+  "set_dir": "data/sv-scarlet-violet-151",
   "sealed_only": true,
   "max_stuck_days": 14,
   "card_days_dropped_as_stuck": 3558,
@@ -21,6 +21,12 @@
     "cards_with_signal": 17,
     "next_day_low_still_there": 0.546875
   },
+  "signals_6m_exit": {
+    "n": 60,
+    "win_rate": 0.8166666666666667,
+    "median_roi": 0.31649061020833325,
+    "mean_roi": 0.5445272190575849
+  },
   "baseline_buy_at_market_every_day": {
     "n": 21970,
     "win_rate": 0.00487027765134274,
@@ -32,6 +38,12 @@
     "win_rate": 0.012146854101269278,
     "median_roi": -0.28233677991137374,
     "mean_roi": -0.3016334332927676
+  },
+  "baseline_buy_low_every_day_6m_exit": {
+    "n": 17818,
+    "win_rate": 0.45038724884947806,
+    "median_roi": -0.04600802976014512,
+    "mean_roi": 0.021117936136564278
   },
   "params": {
     "half_life": 7,
@@ -47,6 +59,10 @@
     "resale_window": [
       7,
       30
+    ],
+    "resale_window_6m": [
+      166,
+      194
     ]
   }
 }

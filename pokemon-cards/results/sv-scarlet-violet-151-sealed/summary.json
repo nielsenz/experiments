@@ -21,6 +21,12 @@
     "cards_with_signal": 18,
     "next_day_low_still_there": 0.625
   },
+  "signals_6m_exit": {
+    "n": 62,
+    "win_rate": 0.8225806451612904,
+    "median_roi": 0.32387358893173734,
+    "mean_roi": 0.5448344060761017
+  },
   "baseline_buy_at_market_every_day": {
     "n": 25274,
     "win_rate": 0.005104059507794571,
@@ -32,6 +38,12 @@
     "win_rate": 0.018588095708918333,
     "median_roi": -0.2872239909113583,
     "mean_roi": -0.29921240498791607
+  },
+  "baseline_buy_low_every_day_6m_exit": {
+    "n": 19937,
+    "win_rate": 0.4465064954607012,
+    "median_roi": -0.0499016818885063,
+    "mean_roi": 0.014987645017616682
   },
   "params": {
     "half_life": 7,
@@ -47,6 +59,10 @@
     "resale_window": [
       7,
       30
+    ],
+    "resale_window_6m": [
+      166,
+      194
     ]
   }
 }

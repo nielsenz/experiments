@@ -1,0 +1,68 @@
+{
+  "set_dir": "data/sv-paldean-fates",
+  "sealed_only": false,
+  "max_stuck_days": 14,
+  "card_days_dropped_as_stuck": 5127,
+  "days": [
+    "2024-02-08",
+    "2026-12-05"
+  ],
+  "n_days": 1032,
+  "n_cards": 375,
+  "eligible_card_days": 31230,
+  "eligible_cards": 57,
+  "share_of_card_days_with_gap_ge_30pct": 0.01536983669548511,
+  "signals": {
+    "n": 112,
+    "win_rate": 0.24107142857142858,
+    "median_roi": -0.1657314843773195,
+    "mean_roi": -0.09537622502349896,
+    "signals_total": 116,
+    "cards_with_signal": 35,
+    "next_day_low_still_there": 0.5517241379310345
+  },
+  "signals_6m_exit": {
+    "n": 73,
+    "win_rate": 0.4246575342465753,
+    "median_roi": -0.0825646785285018,
+    "mean_roi": 0.06439217551777536
+  },
+  "baseline_buy_at_market_every_day": {
+    "n": 30129,
+    "win_rate": 0.010521424541139766,
+    "median_roi": -0.27841925797713063,
+    "mean_roi": -0.29201207310554994
+  },
+  "baseline_buy_low_every_day": {
+    "n": 30139,
+    "win_rate": 0.01702113540595242,
+    "median_roi": -0.3027928787156253,
+    "mean_roi": -0.3061132765222875
+  },
+  "baseline_buy_low_every_day_6m_exit": {
+    "n": 23544,
+    "win_rate": 0.406175671083928,
+    "median_roi": -0.07667285614455432,
+    "mean_roi": -0.0011817250918690592
+  },
+  "params": {
+    "half_life": 7,
+    "min_fair": 20.0,
+    "priced": "20/30",
+    "signal_gap": 0.3,
+    "cooldown_days": 14,
+    "sales_tax": 0.08375,
+    "ship_in": 3.0,
+    "ebay_fee": 0.1325,
+    "ebay_fixed": 0.4,
+    "ship_out": 5.0,
+    "resale_window": [
+      7,
+      30
+    ],
+    "resale_window_6m": [
+      166,
+      194
+    ]
+  }
+}
