@@ -33,6 +33,7 @@ SALES_TAX = 0.08375
 SHIP_IN = 3.00
 EBAY_FEE, EBAY_FIXED, SHIP_OUT = 0.1325, 0.40, 5.00
 HOLD_FROM, HOLD_TO = 7, 30
+LONG_FROM, LONG_TO = 166, 194    # second exit: ~6 months (180 days +/- 2 weeks)
 BUCKETS = [-np.inf, 0, .10, .20, .25, .30, .40, .50, np.inf]
 LABELS = ["<0%", "0-10%", "10-20%", "20-25%", "25-30%", "30-40%", "40-50%", "50%+"]
 
@@ -79,11 +80,11 @@ def unchanged_days(low):
     return days.where(low.notna())
 
 
-def resale(market):
-    """Median market price over days t+7..t+30; NaN if the window runs past the data."""
-    fwd = market.shift(-HOLD_FROM).rolling(HOLD_TO - HOLD_FROM + 1, min_periods=1).median()
-    fwd = fwd.shift(-(HOLD_TO - HOLD_FROM))
-    fwd.iloc[len(fwd) - HOLD_TO:] = np.nan
+def resale(market, lo=HOLD_FROM, hi=HOLD_TO):
+    """Median market price over days t+lo..t+hi; NaN if the window runs past the data."""
+    fwd = market.shift(-lo).rolling(hi - lo + 1, min_periods=1).median()
+    fwd = fwd.shift(-(hi - lo))
+    fwd.iloc[max(len(fwd) - hi, 0):] = np.nan
     return fwd
 
 
@@ -142,12 +143,15 @@ def main():
     fwd = resale(market)
     roi_low = roi(low, fwd)
     roi_mkt = roi(market, fwd)
+    fwd_long = resale(market, LONG_FROM, LONG_TO)
+    roi_long = roi(low, fwd_long)
     still_there = (low.shift(-1) <= low).where(low.shift(-1).notna())
 
     # long table of eligible card-days
     st = lambda f, name: f.where(eligible).stack().rename(name)
     long = pd.concat([st(gap, "gap"), st(fair, "fair"), st(low, "low"), st(market, "market"),
                       st(fwd, "resale"), st(roi_low, "roi"), st(roi_mkt, "roi_market"),
+                      st(fwd_long, "resale_6m"), st(roi_long, "roi_6m"),
                       st(still_there.astype(float), "next_day_low_still_there"),
                       st(stuck, "low_unchanged_days")], axis=1)
     long.index.names = ["day", "key"]
@@ -173,13 +177,17 @@ def main():
     by_gap = []
     for label, g in long.groupby("bucket", observed=False):
         s = stats(g["roi"])
-        sg = stats(signals.loc[sig_bucket == label, "roi"]) if len(signals) else stats(pd.Series(dtype=float))
+        empty = pd.Series(dtype=float)
+        sg = stats(signals.loc[sig_bucket == label, "roi"]) if len(signals) else stats(empty)
+        sl = stats(signals.loc[sig_bucket == label, "roi_6m"]) if len(signals) else stats(empty)
         by_gap.append({"gap": label, "card_days": int(len(g)), "with_outcome": s["n"],
                        "win_rate": s["win_rate"], "median_roi": s["median_roi"], "mean_roi": s["mean_roi"],
                        "next_day_low_still_there": float(g["next_day_low_still_there"].mean())
                        if g["next_day_low_still_there"].notna().any() else None,
                        "signal_trades": sg["n"], "signal_win_rate": sg["win_rate"],
-                       "signal_median_roi": sg["median_roi"]})
+                       "signal_median_roi": sg["median_roi"],
+                       "signal_trades_6m": sl["n"], "signal_win_rate_6m": sl["win_rate"],
+                       "signal_median_roi_6m": sl["median_roi"]})
     by_gap = pd.DataFrame(by_gap)
 
     summary = {
@@ -198,12 +206,15 @@ def main():
                     "cards_with_signal": int(signals["key"].nunique()) if len(signals) else 0,
                     "next_day_low_still_there": float(signals["next_day_low_still_there"].mean())
                     if len(signals) else None},
+        "signals_6m_exit": stats(signals["roi_6m"]) if len(signals) else {"n": 0},
         "baseline_buy_at_market_every_day": stats(long["roi_market"]),
         "baseline_buy_low_every_day": stats(long["roi"]),
+        "baseline_buy_low_every_day_6m_exit": stats(long["roi_6m"]),
         "params": {"half_life": HALF_LIFE, "min_fair": MIN_FAIR, "priced": f"{MIN_PRICED}/{LOOKBACK}",
                    "signal_gap": SIGNAL_GAP, "cooldown_days": COOLDOWN, "sales_tax": SALES_TAX,
                    "ship_in": SHIP_IN, "ebay_fee": EBAY_FEE, "ebay_fixed": EBAY_FIXED,
-                   "ship_out": SHIP_OUT, "resale_window": [HOLD_FROM, HOLD_TO]},
+                   "ship_out": SHIP_OUT, "resale_window": [HOLD_FROM, HOLD_TO],
+                   "resale_window_6m": [LONG_FROM, LONG_TO]},
     }
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
     by_gap.to_csv(out / "by_gap.csv", index=False, float_format="%.4f")

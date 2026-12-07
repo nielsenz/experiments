@@ -1,0 +1,98 @@
+"""Pool backtest results across sets: ROI by gap bucket, per set and pooled,
+singles vs sealed, for both exits (7-30 days and ~6 months).
+
+    python report.py results/*-unstuck14            # writes results/pooled-unstuck14/
+
+Reads the signals.csv and summary.json that backtest.py wrote for each set.
+Sealed products are the ones TCGplayer lists with no rarity.
+"""
+
+import argparse
+import json
+from pathlib import Path
+
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent
+BUCKETS = [(.30, .40, "30-40%"), (.40, .50, "40-50%"), (.50, 99, "50%+")]
+EXITS = [("roi", "7-30d"), ("roi_6m", "6m")]
+
+
+def bucket(gap):
+    for lo, hi, label in BUCKETS:
+        if lo <= gap < hi:
+            return label
+    return None
+
+
+def cell(r):
+    r = r.dropna()
+    return {"trades": len(r),
+            "win_rate": (r > 0).mean() if len(r) else None,
+            "median_roi": r.median() if len(r) else None,
+            "mean_roi": r.mean() if len(r) else None}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("dirs", nargs="+", help="backtest output folders, one per set")
+    ap.add_argument("--out", default=None, help="default results/pooled-<suffix of first folder>")
+    args = ap.parse_args()
+
+    frames, baselines = [], []
+    for d in map(Path, args.dirs):
+        summary = json.loads((d / "summary.json").read_text())
+        set_name = Path(summary["set_dir"]).name
+        s = pd.read_csv(d / "signals.csv")
+        if len(s):
+            s["set"] = set_name
+            frames.append(s)
+        baselines.append({"set": set_name, "days": " to ".join(summary["days"]),
+                          "eligible_cards": summary["eligible_cards"],
+                          "signals": summary["signals"]["signals_total"],
+                          **{f"buy_low_every_day_{k}": summary["baseline_buy_low_every_day"].get(k)
+                             for k in ("win_rate", "median_roi")},
+                          **{f"buy_low_every_day_6m_{k}": summary["baseline_buy_low_every_day_6m_exit"].get(k)
+                             for k in ("win_rate", "median_roi")}})
+    sig = pd.concat(frames, ignore_index=True)
+    sig["kind"] = sig["rarity"].map(lambda r: "sealed" if r == "Unknown" else "singles")
+    sig["gap_bucket"] = sig["gap"].map(bucket)
+
+    rows = []
+    for set_name in sorted(sig["set"].unique()) + ["pooled"]:
+        part = sig if set_name == "pooled" else sig[sig["set"] == set_name]
+        for kind in ("singles", "sealed", "all"):
+            k = part if kind == "all" else part[part["kind"] == kind]
+            for _, _, label in BUCKETS:
+                b = k[k["gap_bucket"] == label]
+                row = {"set": set_name, "kind": kind, "gap": label}
+                for col, name in EXITS:
+                    for stat, v in cell(b[col]).items():
+                        row[f"{name}_{stat}"] = v
+                rows.append(row)
+    table = pd.DataFrame(rows)
+
+    drivers = (sig[sig["gap"] >= .40].dropna(subset=["roi"])
+               .groupby(["set", "kind", "name"])
+               .agg(trades=("roi", "size"), wins=("roi", lambda r: int((r > 0).sum())),
+                    median_roi=("roi", "median"), median_roi_6m=("roi_6m", "median"))
+               .sort_values("trades", ascending=False).reset_index())
+
+    suffix = Path(args.dirs[0]).name.split("-")[-1] if "-unstuck" in Path(args.dirs[0]).name else "all"
+    out = Path(args.out or HERE / "results" / f"pooled-{suffix}")
+    out.mkdir(parents=True, exist_ok=True)
+    table.to_csv(out / "by_set_kind_gap.csv", index=False, float_format="%.4f")
+    drivers.to_csv(out / "drivers_40pct_plus.csv", index=False, float_format="%.4f")
+    pd.DataFrame(baselines).to_csv(out / "baselines.csv", index=False, float_format="%.4f")
+    sig.to_csv(out / "signals.csv", index=False, float_format="%.4f")
+
+    pd.set_option("display.width", 200)
+    fmt = lambda x: "" if pd.isna(x) else f"{x:.2f}"
+    print(pd.DataFrame(baselines).to_string(index=False, float_format=fmt))
+    print(table.to_string(index=False, float_format=fmt))
+    print(drivers.head(20).to_string(index=False, float_format=fmt))
+    print(f"wrote {out}/")
+
+
+if __name__ == "__main__":
+    main()
