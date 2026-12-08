@@ -34,6 +34,10 @@ for d in data/jp-*/; do n=$(basename $d)
 done                                                    # results/jp-sets/ is gitignored
 python report.py results/jp-sets/*-unstuck14 --out results/pooled-jp-unstuck14
 python jp_diagnostics.py
+
+# checks on the six-set signals (both read results/pooled-unstuck14/signals.csv)
+python tide_check.py                   # discount vs. market movement
+python sold_check.py                   # resale at real sold prices; needs POKEINVEST_API_KEY in .env
 ```
 
 `fetch_tcgcsv.py --group <id> [<id> ...]` or `--name "<set name>" [...]` picks other sets
@@ -411,6 +415,75 @@ higher return, 30–40% under doesn't pay, and played-copy flags don't explain i
 doesn't confirm the edge. Japanese market prices update too rarely to show what a resale would
 actually fetch. A real test would need actual sold prices for these cards, from eBay or the
 Japanese marketplaces.
+
+## Rising tide and real sold prices
+
+Two checks on the six English sets' signals (30–70% under fair value, stuck listings
+filtered out). Short answer: the model does not look profitable. A rising market is only
+part of the reason. The bigger one is that the cheap listings it buys don't look like
+copies that resell at the going price.
+
+### Is it the model or the market? (`tide_check.py`)
+
+For each signal, "flat" is the ROI the same buy would have made had the product's market
+price stayed where it was on the signal day. The gap between flat and actual is price
+movement, not the model. Medians:
+
+| | gap | 7–30 day exit: flat | actual | 6-month exit: flat | actual |
+|---|---|---:|---:|---:|---:|
+| Sealed | 30–40% | −15% | −19% | −15% | −2% |
+| Sealed | 40–50% | −6% | −9% | −7% | +19% |
+| Sealed | 50–70% | +13% | +12% | +11% | +50% |
+| Singles | 30–40% | −14% | −17% | −14% | −12% |
+| Singles | 40–50% | +9% | +2% | +11% | −4% |
+| Singles | 50–70% | +29% | +16% | +25% | 0% |
+
+- **7–30 day exit: no tide.** Market prices drifted down 2–3% after signals in every
+  bucket. Any profit there is the discount alone.
+- **Sealed at 6 months: mostly tide.** The strongest result above (sealed products held
+  about 6 months) comes from sealed prices rising, not from the model. The market price
+  of the signalled sealed products rose a median 12–23% over the next six months, and
+  11–46% in four of the five half-years (−2% for signals in the first half of 2025).
+- **Singles at 6 months:** prices fell and ate the discount.
+
+A set-wide index was not subtracted trade by trade. That needs the daily price files in
+`data/`, and this check was run from `signals.csv` alone.
+
+### Resale at real sold prices (`sold_check.py`)
+
+Each signal keeps its buy (the TCGplayer low). The resale price is replaced with the
+median of the raw (ungraded) completed sales [PokeInvest](https://www.pokeinvest.io)
+recorded for that product in the same window, mostly eBay. A window needs at least 3
+sales. Output is in `results/sold-check/`. 7–30 day exit:
+
+| gap | trades covered | won at TCGplayer market | won at sold prices | median ROI: market → sold |
+|---|---:|---:|---:|---|
+| 30–40% | 83 | 14 | 0 | −18% → −28% |
+| 40–50% | 11 | 7 | 2 | +2% → −12% |
+| 50–70% | 9 | 5 | 6 | +27% → +12% |
+
+- **Real sales run about 11% under TCGplayer's market price** (median; middle half 4–16%
+  under). That alone turns the 30–40% and 40–50% buckets into clear losers.
+- **The 50–70% wins are four expensive chase cards** (fair value $380 or more): Umbreon
+  VMAX Alternate Art at $800 against a $1,769 sold median, Umbreon ex 161/131, Mew ex
+  232/091 and Umbreon V Alternate Full Art. The other five trades won 2 of 5, median −5%.
+- **Almost nobody sold a copy that cheap.** For trades 40%+ under, a median 2% of the
+  raw sales within 30 days of the signal went for the buy price or less, and none did in
+  12 of 25 trades. Raw sales include played copies, so a listing below nearly all of them
+  is probably damaged, mislisted or not buyable. This backs the first caveat below.
+
+**Limits of this check:**
+
+- PokeInvest's raw sales mostly start in mid-2026. Only 103 of 968 signals could be
+  scored: 94 are from July–November 2026, and 39 are Evolving Skies. That is one stretch
+  of one market, not a random sample.
+- Sealed is effectively untested: 5 trades at the 7–30 day exit and 10 at 6 months.
+  36 of the 75 sealed products have no raw sales in PokeInvest.
+- The sold median still mixes conditions and, for singles, printings.
+- Japanese sets were not checked. They have about 1,700 products, and the free key
+  allows 1,000 calls a month. This run used one call per product, 221 in all.
+
+Prices by [PokeInvest](https://www.pokeinvest.io).
 
 ## Caveats
 
