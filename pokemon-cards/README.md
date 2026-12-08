@@ -38,6 +38,8 @@ python jp_diagnostics.py
 # checks on the six-set signals (both read results/pooled-unstuck14/signals.csv)
 python tide_check.py                   # discount vs. market movement
 python sold_check.py                   # resale at real sold prices; needs POKEINVEST_API_KEY in .env
+python sold_check.py --signals results/pooled-jp-unstuck14/signals.csv --since 2026-07-01 \
+    --sample 650 --out results/sold-check-jp   # the same for a random sample of Japanese products
 ```
 
 `fetch_tcgcsv.py --group <id> [<id> ...]` or `--name "<set name>" [...]` picks other sets
@@ -414,14 +416,16 @@ But the Japanese prices behave very differently:
 higher return, 30–40% under doesn't pay, and played-copy flags don't explain it away. But it
 doesn't confirm the edge. Japanese market prices update too rarely to show what a resale would
 actually fetch. A real test would need actual sold prices for these cards, from eBay or the
-Japanese marketplaces.
+Japanese marketplaces. That test is [below](#japanese-sets-at-real-sold-prices), and the
+edge does not survive it.
 
 ## Rising tide and real sold prices
 
-Two checks on the six English sets' signals (30–70% under fair value, stuck listings
-filtered out). Short answer: the model does not look profitable. A rising market is only
-part of the reason. The bigger one is that the cheap listings it buys don't look like
-copies that resell at the going price.
+Two checks on the signals (30–70% under fair value, stuck listings filtered out): the six
+English sets, then a sample of the Japanese ones. Short answer: the model does not look
+profitable, in English or Japanese. A rising market is only part of the reason. The
+bigger one is the resale price. English cheap listings don't look like copies that resell
+at the going price, and the Japanese "going price" is far above what copies sell for.
 
 ### Is it the model or the market? (`tide_check.py`)
 
@@ -480,8 +484,43 @@ sales. Output is in `results/sold-check/`. 7–30 day exit:
 - Sealed is effectively untested: 5 trades at the 7–30 day exit and 10 at 6 months.
   36 of the 75 sealed products have no raw sales in PokeInvest.
 - The sold median still mixes conditions and, for singles, printings.
-- Japanese sets were not checked. They have about 1,700 products, and the free key
-  allows 1,000 calls a month. This run used one call per product, 221 in all.
+- One API call per product, 221 in all. The free key allows 1,000 a month.
+
+### Japanese sets at real sold prices
+
+The same check on the Japanese signals (`results/sold-check-jp/`). 916 products had a
+signal on or after 2026-07-01, where PokeInvest's raw sales begin. 650 of them were drawn
+at random (seed 0) before any sold price was seen, to fit the monthly call limit.
+7–30 day exit:
+
+| gap | trades covered | won at TCGplayer market | won at sold prices | median ROI: market → sold | sold price vs market |
+|---|---:|---:|---:|---|---:|
+| 30–40% | 315 | 39% | 10% | −6% → −38% | 25% under |
+| 40–50% | 132 | 82% | 13% | +14% → −31% | 35% under |
+| 50–70% | 86 | 85% | 26% | +40% → −34% | 44% under |
+
+- **The Japanese result does not survive.** At 50–70% under, the bucket that won nearly 9
+  times in 10 on TCGplayer's market price won 26% at sold prices, with a median loss of
+  34%. Counting each product once gives the same answer: 27% of products won, median −32%.
+- **TCGplayer's Japanese market price is far above real sales.** Sold prices ran a median
+  30% under it, against 11% for the English sets, and the shortfall grows with the gap.
+- **The cheap listing is the normal price.** For trades 40%+ under, a median 29% of the
+  raw sales within 30 days went for the buy price or less (2% for English). The English
+  lows looked unbuyable. The Japanese lows look like ordinary copies at ordinary prices,
+  measured against a market number that is too high.
+- **It isn't only frozen prices.** Trades where the market price moved by 2% or more
+  before the resale do as badly: at 50–70% under, 34 trades, 21% won, median −33%.
+
+**Limits:**
+
+- 533 of the 1,394 sampled signals with a 7–30 day result had 3 or more sales in the
+  window: 233 products across 100 sets. 192 of the 650 sampled products have no raw
+  sales in PokeInvest. Windows are thin, with a median of 10 sales.
+- Signals from July to early November 2026 only.
+- The sold median includes played copies, which are common for vintage Japanese cards,
+  so it understates what a clean copy fetches. The buy is also the cheapest copy of any
+  condition, so the comparison is like for like.
+- Sealed products (3 trades covered) and the 6-month exit are untested.
 
 Prices by [PokeInvest](https://www.pokeinvest.io).
 

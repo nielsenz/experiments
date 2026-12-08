@@ -2,6 +2,8 @@
 
     python sold_check.py                       # English six-set signals, results/sold-check/
     python sold_check.py --max-calls 50        # spend at most 50 API calls this run
+    python sold_check.py --signals results/pooled-jp-unstuck14/signals.csv --since 2026-07-01 \
+        --sample 650 --out results/sold-check-jp     # Japanese sets, random sample of products
 
 backtest.py "resells" at TCGplayer's market price. This keeps each signal's buy (the
 TCGplayer low on the signal day) and replaces the resale price with the median of the
@@ -64,6 +66,9 @@ def main():
     ap.add_argument("--out", default="results/sold-check")
     ap.add_argument("--max-gap", type=float, default=0.70, help="leave out likely mislistings at or above this gap")
     ap.add_argument("--max-calls", type=int, default=pi.MONTHLY_CAP, help="stop when this month's API calls reach this")
+    ap.add_argument("--since", help="only signals on or after this day (PokeInvest's raw sales mostly start mid-2026)")
+    ap.add_argument("--sample", type=int, help="score a seeded random sample of this many products, not all of them")
+    ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
 
     sig = pd.read_csv(HERE / a.signals, low_memory=False)
@@ -71,9 +76,16 @@ def main():
     sig["day"] = pd.to_datetime(sig["day"])
     sig["pid"] = sig["key"].str.split("|").str[0]
     sig["printing"] = sig["key"].str.split("|").str[1]
+    if a.since:
+        sig = sig[sig.day >= a.since].copy()
 
     # products with the biggest gaps first, so a capped run covers the trades that matter most
     order = sig.groupby("pid").gap.max().sort_values(ascending=False).index
+    if a.sample:
+        # drawn before any sold price is seen; signals of products outside the sample are dropped
+        order = pd.Index(sorted(order)).to_series().sample(min(a.sample, len(order)), random_state=a.seed).index
+        sig = sig[sig.pid.isin(order)].copy()
+        print(f"sample: {len(order)} products, {len(sig)} signals (seed {a.seed})")
     sales, missing, skipped, truncated = {}, [], [], []
     for pid in order:
         try:
