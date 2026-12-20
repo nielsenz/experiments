@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "swarm": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--project", "/path/to/deepseek-swarm", "swarm", "mcp"],
+      "env": {
+        "SWARM_BACKEND": "maple",
+        "MAPLE_BASE_URL": "http://127.0.0.1:8080/v1",
+        "MAPLE_API_KEY": "${MAPLE_API_KEY}",
+        "SWARM_DAILY_USD": "5"
+      },
+      "timeout": 600000
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# One agent per completed game: sanity-check the data behind its forecast.
+# Column names are illustrative; check `uv run nhldata describe games_revamp` first.
+# Read-only SQLite access to a local copy of the database; no network.
+name: nhl-game-audit
+backend: maple
+model: deepseek-v4-1-flash-1214
+items:
+  sql: |                             # one item per row, run read-only
+    SELECT game_id FROM games_revamp
+    WHERE game_date BETWEEN '2026-12-01' AND '2026-12-19'
+db: nhl_data.db
+tools: [sql_query]                   # SELECT only, opened with mode=ro
+shared_context: |
+  Tables: games_revamp, shots, events, shifts. Completed games are FINAL,
+  FINAL/OT or FINAL/SO. Shiftcharts typeCode=505 rows are goal markers.
+prompt: |
+  Audit game {item}. Check that shots, goals and xG totals are consistent,
+  both goalies are known, and no period is missing events. Report only
+  problems you confirmed with a query, and include the query you ran.
+result_schema:
+  type: object
+  required: [game_id, ok, problems]
+  properties:
+    game_id: {type: integer}
+    ok: {type: boolean}
+    problems:
+      type: array
+      items:
+        type: object
+        required: [kind, detail, query]
+        properties:
+          kind: {type: string}
+          detail: {type: string}
+          query: {type: string}     # re-run by the verifier
+limits:
+  max_usd: 3.00
+  concurrency: 8
+  max_turns: 6
+verify:
+  rerun_queries: true               # the verifier re-runs each `query`
+  vote: 0                           # set to 3 for majority-of-3 on flagged games

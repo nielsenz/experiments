@@ -1,0 +1,41 @@
+# One agent per Python file: find bare `except:` blocks and propose a fix.
+# Read-only: agents can read and grep inside `roots`, nothing else.
+name: bare-except-scan
+backend: maple
+model: deepseek-v4-1-flash-1214
+items:
+  glob: "nhl-revamp/**/*.py"        # expands to one item per file
+  exclude: ["nhl-revamp/nhl-revamp/**", "legacy/**"]
+roots: ["."]                        # file tools are confined here
+tools: [read_file, grep]
+shared_context: |                   # sent first in every prompt, so it caches
+  House style: never a bare `except:`. Catch specific exceptions and log the
+  type, message, context and impact, keeping graceful degradation.
+prompt: |
+  Read {item}. List every bare `except:` or over-broad `except Exception`
+  that swallows errors silently. For each, give the line number, a one-line
+  reason, and a replacement snippet that follows the house style.
+  Return an empty list if the file is clean.
+result_schema:
+  type: object
+  required: [file, findings]
+  properties:
+    file: {type: string}
+    findings:
+      type: array
+      items:
+        type: object
+        required: [line, reason, fix]
+        properties:
+          line: {type: integer}
+          quote: {type: string}     # verified against the file
+          reason: {type: string}
+          fix: {type: string}
+limits:
+  max_usd: 0.50
+  concurrency: 8
+  max_turns: 4
+  max_output_tokens: 1500
+  agent_timeout_s: 180
+verify:
+  quotes: true                      # every `quote` must appear at `line`
