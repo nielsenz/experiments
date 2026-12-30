@@ -1,0 +1,12 @@
+{
+  "fractal": {
+    "grid_size": 25600,
+    "pct_flipped_within_18s": 62.1,
+    "median_flip_time_s": 2.28
+  },
+  "twins": {
+    "initial_gap_deg": 0.001,
+    "time_to_10deg_divergence_s": 6.75,
+    "max_spread_deg": 781.5
+  }
+}

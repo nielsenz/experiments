@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curiosity Lab — Five Interactive Math, Physics & Music Explorations</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131924;
+      --card-2: #192231;
+      --border: #263244;
+      --text: #e6edf3;
+      --muted: #9aa7b8;
+      --accent: #58a6ff;
+      --green: #7ee787;
+      --orange: #ffa657;
+      --pink: #ff7b72;
+      --purple: #d2a8ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav .brand {
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      color: #fff;
+      margin-right: auto;
+      font-size: 1.05rem;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: background 0.15s, color 0.15s;
+    }
+    nav a:hover { background: var(--card-2); color: #fff; }
+    main { max-width: 1240px; margin: 0 auto; padding: 32px 22px 80px; }
+    .hero {
+      text-align: center;
+      padding: 28px 16px 38px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 42px;
+    }
+    .hero h1 {
+      font-size: 2.35rem;
+      margin: 0 0 12px;
+      background: linear-gradient(90deg, #58a6ff, #d2a8ff, #ffa657);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { max-width: 780px; margin: 0 auto; color: var(--muted); font-size: 1.06rem; }
+    section.lab {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 32px;
+      margin-bottom: 38px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      background: rgba(88, 166, 255, 0.14);
+      color: var(--accent);
+    }
+    .tag.music { background: rgba(210, 168, 255, 0.15); color: var(--purple); }
+    .tag.bio { background: rgba(255, 166, 87, 0.16); color: var(--orange); }
+    .tag.game { background: rgba(126, 231, 135, 0.15); color: var(--green); }
+    .tag.paradox { background: rgba(255, 123, 114, 0.16); color: var(--pink); }
+    h2 { margin: 2px 0 12px; font-size: 1.65rem; color: #fff; }
+    .eli5 {
+      background: var(--card-2);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0 22px;
+      font-size: 0.98rem;
+    }
+    .eli5 strong { color: #fff; }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 18px 0 24px;
+    }
+    .stat {
+      background: #0e131c;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stat .val { font-size: 1.3rem; font-weight: 800; color: var(--green); }
+    .stat .lbl { font-size: 0.83rem; color: var(--muted); margin-top: 2px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 16px; }
+    figure {
+      margin: 0;
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figure img {
+      width: 100%;
+      display: block;
+      cursor: zoom-in;
+      transition: transform 0.18s;
+    }
+    figure img:hover { opacity: 0.96; }
+    figcaption {
+      padding: 10px 14px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    figcaption strong { color: #e6edf3; }
+    .audio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 14px;
+      margin: 18px 0 24px;
+    }
+    .audio-card {
+      background: #0e1420;
+      border: 1px solid #2e3b52;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .audio-card h4 { margin: 0 0 6px; color: var(--purple); font-size: 0.98rem; }
+    .audio-card p { margin: 0 0 10px; font-size: 0.86rem; color: var(--muted); }
+    audio { width: 100%; height: 38px; }
+    /* Lightbox */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(5, 7, 11, 0.94);
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 95vw; max-height: 92vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.8); }
+    footer { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">Curiosity Lab · Dec 28–29, 2026</div>
+    <a href="#lab1">1. Digital Morphogenesis</a>
+    <a href="#lab3">2. Alien Music &amp; Audio</a>
+    <a href="#lab4">3. Game Theory &amp; Chaos</a>
+    <a href="#lab2">4. Markets &amp; Kelly</a>
+    <a href="#lab5">5. Paradox Engine</a>
+    <a href="../curiosity-lab-vol2-2026-12-29/index.html" style="color: #ffa657; font-weight: 700;">Vol. 2 →</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <h1>Five Computational Rabbit Holes</h1>
+      <p>
+        From two-line chemical equations that invent living cell division, to musical scales with no octaves you can actually listen to,
+        to extortion strategies that lose to kindness in 2D space. Click any chart to zoom, and hit play on the audio demos.
+      </p>
+    </div>
+
+    <!-- LAB 1 -->
+    <section class="lab" id="lab1">
+      <span class="tag bio">Lab 1 · Physics &amp; Emergence</span>
+      <h2>Gray-Scott Reaction-Diffusion: How Two Chemicals Invent Life-Like Patterns</h2>
+      <div class="eli5">
+        <strong>What am I looking at?</strong> Imagine two invisible chemicals, <em>U</em> (food) and <em>V</em> (activator), diffusing across a flat dish.
+        Whenever two molecules of <em>V</em> bump into one molecule of <em>U</em>, they convert it into more <em>V</em>. We drip fresh food in at rate <strong>F</strong> and drain activator out at rate <strong>k</strong>.
+        <br><br>
+        <strong>Why is it wild?</strong> There is zero biology programmed in — literally two lines of math — yet tiny tweaks to <em>F</em> and <em>k</em> spontaneously generate
+        <strong>self-replicating cells (mitosis)</strong>, zebra stripes, brain coral, spiral waves, and inverted Swiss-cheese holes. Below, we put the entire parameter universe onto <em>one single living canvas</em> and filmed the cells dividing.
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <figure>
+          <img src="01_gray_scott_emergence/mitosis_growth.gif" alt="Animated Mitosis" />
+          <figcaption><strong>Live Animation · Self-Replicating Mitosis (F=0.030, k=0.062):</strong> Starting from one square seed, spots stretch, pinch in half, and multiply from <strong>4 → 8 → 16 → 42 → 104 cells</strong>.</figcaption>
+        </figure>
+        <figure>
+          <img src="01_gray_scott_emergence/spiral_chaos.gif" alt="Animated Spiral Waves" />
+          <figcaption><strong>Live Animation · Turbulent Spiral Waves (F=0.018, k=0.051):</strong> At lower feed/kill rates, static patterns shatter into perpetual colliding chemical waves (the same math as cardiac arrhythmias!).</figcaption>
+        </figure>
+      </div>
+
+      <figure style="margin-bottom: 18px;">
+        <img src="01_gray_scott_emergence/living_phase_map.png" alt="Living Continuous Phase Map" />
+        <figcaption><strong>One Continuous Universe:</strong> Here <em>k</em> varies smoothly left-to-right and <em>F</em> bottom-to-top across a single 220×340 dish — letting you watch golden ocean morph through dark pores, coral labyrinths, and discrete mitosis cells in one frame.</figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure>
+          <img src="01_gray_scott_emergence/morphogenesis_zoo.png" alt="Morphogenesis Zoo" />
+          <figcaption><strong>The 9-Regime Morphogenesis Zoo:</strong> Notice the topological Euler number <strong>χ = (#spots − #holes)</strong> flip cleanly from <strong>+132</strong> (spots) to <strong>−99</strong> (inverted foam rosettes).</figcaption>
+        </figure>
+        <figure>
+          <img src="01_gray_scott_emergence/phase_diagram.png" alt="Phase Diagram" />
+          <figcaption><strong>Quantitative Phase Scan (121 Simulations):</strong> The right panel reveals a blue negative-χ ribbon (holes) pressed right against a crimson positive-χ ribbon (spots).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- LAB 3 -->
+    <section class="lab" id="lab3">
+      <span class="tag music">Lab 2 · Psychoacoustics &amp; Playable Audio</span>
+      <h2>The Hidden Math of Music: Why 12 Notes Exist — And How Alien Scales Sound</h2>
+      <div class="eli5">
+        <strong>What am I listening to?</strong> Every musical note is really a stack of overtones (<em>1f, 2f, 3f, 4f…</em>). Chords sound "sweet" when those overtones line up instead of rubbing against each other (roughness / beating).
+        Western music picked <strong>12 notes per octave</strong> because 12 is a lucky number-theory sweet spot — but <strong>31 notes per octave</strong> is vastly purer, unlocking a <em>consonant</em> 7th chord (4:5:6:7) that a normal piano can't play!
+        Even weirder: if you change an instrument's overtones (like a clarinet's odd harmonics or a stretched metallic bell), <strong>the 2:1 octave stops sounding consonant</strong> and completely alien scales become naturally harmonious.
+      </div>
+
+      <div class="audio-grid">
+        <div class="audio-card">
+          <h4>1. Tuning Showdown: Pure → 12 → 19 → 31 → Cursed 11-EDO</h4>
+          <p>Five C-major chords in a row. Hear pure Just Intonation, standard piano (12), 19-EDO, silky 31-EDO, and then a horrifying "non-magic" 11-tone scale at the end.</p>
+          <audio controls src="03_psychoacoustic_music_math/01_triad_comparison.wav"></audio>
+        </div>
+        <div class="audio-card">
+          <h4>2. The "Forbidden" 31-EDO Harmonic 7th (A/B vs Piano)</h4>
+          <p>First 13s: 4:5:6:7 chords in <strong>31-EDO</strong> (only 1.1¢ off pure — sounds calm and glassy!). After the pause: the exact same chords on a <strong>12-tone piano</strong> (31¢ sharp — suddenly tense and wobbly!).</p>
+          <audio controls src="03_psychoacoustic_music_math/04_31edo_harmonic_seventh_ambient.wav"></audio>
+        </div>
+        <div class="audio-card">
+          <h4>3. Alien Octave-Free Music (Bohlen-Pierce 3:1 Chorale)</h4>
+          <p>Built on odd harmonics (1, 3, 5, 7, 9) where the 2:1 octave disappears! Uses a 13-step scale inside a 3:1 "tritave." Haunting, strange, yet completely in-tune.</p>
+          <audio controls src="03_psychoacoustic_music_math/02_bohlen_pierce_alien_chorale.wav"></audio>
+        </div>
+        <div class="audio-card">
+          <h4>4. The Stretched Bell Illusion (−73.7% Dissonance!)</h4>
+          <p>Alternates a normal 2:1 chord on stretched bell partials (eerie beating) with a warped <strong>2<sup>1.12</sup> = 2.17×</strong> "pseudo-octave" chord that magically locks into shimmer.</p>
+          <audio controls src="03_psychoacoustic_music_math/03_stretched_timbre_illusion.wav"></audio>
+        </div>
+        <div class="audio-card">
+          <h4>5. Shepard-Risset Infinite Ascent</h4>
+          <p>An acoustic barber-pole illusion: three seamless loops climbing upward forever without ever actually rising in pitch.</p>
+          <audio controls src="03_psychoacoustic_music_math/05_shepard_infinite_ascent.wav"></audio>
+        </div>
+      </div>
+
+      <figure style="margin-bottom: 18px;">
+        <img src="03_psychoacoustic_music_math/dissonance_landscapes.png" alt="Plomp-Levelt Dissonance Landscapes" />
+        <figcaption><strong>Timbre Dictates Harmony:</strong> Top: harmonic overtones carve deep consonance valleys at 3:2 and 2:1. Middle: odd harmonics erase 2:1 and carve 3:1 (Bohlen-Pierce). Bottom: stretched bell partials make 2:1 a dissonant peak and open a canyon at 2.173!</figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure>
+          <img src="03_psychoacoustic_music_math/edo_diophantine_frontier.png" alt="N-EDO Diophantine Frontier" />
+          <figcaption><strong>Magic Numbers of Music (5 to 72 Notes):</strong> 12, 19, 31, and 53 pop out of pure Diophantine approximation. Adding the 7:4 harmonic seventh knocks 12-EDO off the frontier while <strong>31-EDO (3.1¢)</strong> dominates.</figcaption>
+        </figure>
+        <figure>
+          <img src="03_psychoacoustic_music_math/acoustic_illusions_spectrogram.png" alt="Beating and Shepard Spectrogram" />
+          <figcaption><strong>Acoustic Proofs:</strong> Left: a piano's 12-EDO major third beats violently at 10.4 Hz while 31-EDO glides smoothly at 0.6 Hz. Right: the Shepard barber-pole spectrogram.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- LAB 4 -->
+    <section class="lab" id="lab4">
+      <span class="tag game">Lab 3 · Evolutionary Game Theory</span>
+      <h2>Zero-Determinant Extortion, Spatial Fortresses &amp; Living Kaleidoscopes</h2>
+      <div class="eli5">
+        <strong>What is this?</strong> In 2012, physicists Press &amp; Dyson shocked game theory by discovering <strong>Zero-Determinant (ZD) Extortion</strong>: a simple Prisoner's Dilemma strategy that mathematically <em>forces</em> any opponent to give you 3× the surplus — no matter how smart they are.
+        <br><br>
+        <strong>The plot twist:</strong> When you drop extortioners into an evolving world (with 1% human error), <strong>extortion goes completely extinct</strong> because two extortioners starve each other! Instead, <strong>Generous-ZD</strong> and <strong>Pavlov (Win-Stay Lose-Shift)</strong> conquer the map. Meanwhile, even mindless Always-Cooperate players can survive Always-Defect on a 2D grid by forming hypnotic fractal kaleidoscopes — until you add long-range "social media" shortcuts!
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <figure>
+          <img src="04_evolutionary_game_theory/nowak_may_kaleidoscope.gif" alt="Nowak-May Kaleidoscope GIF" />
+          <figcaption><strong>Live Animation · Nowak-May Spatial Kaleidoscope (b = 1.85):</strong> Starting from ONE single defector in the center of a cooperative ocean, pure imitation spawns an endless fractal Persian rug (Blue=Coop, Red=Defect, Green/Yellow=Switching).</figcaption>
+        </figure>
+        <figure>
+          <img src="04_evolutionary_game_theory/evolutionary_games_dashboard.png" alt="Evolutionary Games Dashboard" />
+          <figcaption><strong>From Exact Algebra to Small-World Collapse:</strong> Panel A verifies ZD pinning to 2×10⁻¹⁵ precision; Panel B shows Generous-ZD sweeping a 55% All-D world; Panel D shows random shortcuts cutting spatial cooperation in half (26% → 14%).</figcaption>
+        </figure>
+      </div>
+
+      <figure>
+        <img src="04_evolutionary_game_theory/spatial_zd_ecosystem.png" alt="2D Spatial ZD Ecosystem" />
+        <figcaption><strong>Two-Act 2D Territory War (90×90 Grid):</strong> Act 1 (Gen 0–35): Generous-ZD (green) wipes out All-D (red) and ZD-Extortion (gold), taking 78% of the map. Act 2 (Gen 35–120): Pavlov (purple) slowly expands out of tiny islands to claim <strong>70.6%</strong> because it recovers faster from 1% mistakes.</figcaption>
+      </figure>
+    </section>
+
+    <!-- LAB 2 -->
+    <section class="lab" id="lab2">
+      <span class="tag">Lab 4 · Probability, Markets &amp; Ergodicity</span>
+      <h2>Prediction Market Ecology: Why 2× Kelly Ruins You &amp; Why Half-Kelly Is Optimal</h2>
+      <div class="eli5">
+        <strong>What is this?</strong> Four experiments on how markets aggregate hidden knowledge and why compounding wealth behaves totally differently from "average expected value."
+        Even with a <strong>huge 56% edge on even-money coin flips</strong>, overbetting at 2× Kelly makes the <em>average</em> wealth across parallel universes hit <strong>713,343×</strong> — yet the <em>typical person</em> actually <strong>loses money (0.865×)</strong>! And when your estimated edge has estimation noise (like every real model in the world), the exact optimal bet fraction obeys <strong>c* = SNR / (1 + SNR)</strong> — proving why Half-Kelly is the universal quant rule of thumb when signal ≈ noise.
+      </div>
+      <div class="stats-row">
+        <div class="stat"><div class="val">713,343× vs 0.87×</div><div class="lbl">2× Kelly mean vs median wealth (500 bets)</div></div>
+        <div class="stat"><div class="val">50–60% Herders</div><div class="lbl">Critical tipping point where markets break</div></div>
+        <div class="stat"><div class="val">c* = SNR / (1 + SNR)</div><div class="lbl">Exact optimal Kelly shrinkage under model noise</div></div>
+        <div class="stat"><div class="val">+15.2 vs −1.7 bps</div><div class="lbl">Half-Kelly vs Full Kelly at SNR = 1.0</div></div>
+      </div>
+      <figure>
+        <img src="02_prediction_market_ecology/market_ecology_dashboard.png" alt="Prediction Market Ecology Dashboard" />
+        <figcaption><strong>Four Laws of Uncertain Markets:</strong> (A) Noise traders pay informed traders' profits while nudging prices off the oracle; (B) Ergodicity breaking in multiplicative wealth; (C) Herding cascades worse than a coin flip; (D) Exact Bayesian Kelly shrinkage.</figcaption>
+      </figure>
+    </section>
+
+    <!-- LAB 5 -->
+    <section class="lab" id="lab5">
+      <span class="tag paradox">Lab 5 · Mathematical Paradoxes</span>
+      <h2>The Paradox Engine: Reversing Dice, Winning From Two Losing Games &amp; Traffic Bridges</h2>
+      <div class="eli5">
+        <strong>Three things that feel impossible until you prove them:</strong>
+        (1) Dice where <strong>A beats B, B beats C, and C beats A</strong> — and when you roll <em>two</em> copies of each die and add them, the entire rock-paper-scissors circle <strong>reverses direction</strong>!
+        (2) <strong>Parrondo's Paradox:</strong> two casino games that both lose money individually, yet alternating between them 50/50 produces steady guaranteed profit!
+        (3) <strong>Braess's Paradox:</strong> building a brand-new <em>zero-minute teleportation bridge</em> in a road network makes <strong>every single commuter's drive 33% slower</strong>!
+      </div>
+      <figure>
+        <img src="05_paradox_engine/paradox_engine_dashboard.png" alt="Paradox Engine Dashboard" />
+        <figcaption><strong>Computational Proofs:</strong> (A) Our simulated annealer discovered a brand-new reversing triple A=[3,4,4,4,4,9], B=[0,1,1,7,8,9], C=[0,3,5,5,6,7]; (B–C) Parrondo's ratchet turning −1.0% and −0.87% losing games into +1.57%/play profit; (D) Exact Braess slowdown window D ∈ (2/3, 2).</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      Built locally in <code>/Users/znielsen/projects/python/experiments/curiosity-lab-2026-12-28/</code> · Every figure, GIF, and WAV is generated directly from first-principles Python code.
+    </footer>
+  </main>
+
+  <div id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lb-img" src="" alt="Expanded view" />
+  </div>
+  <script>
+    document.querySelectorAll('figure img').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('lb-img').src = img.src;
+        document.getElementById('lightbox').classList.add('open');
+      });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+    });
+  </script>
+</body>
+</html>

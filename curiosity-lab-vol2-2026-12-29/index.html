@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curiosity Lab Vol. 2 — Cryptanalysis, Double-Pendulum Fractals &amp; Quantum Drums</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131924;
+      --card-2: #192231;
+      --border: #263244;
+      --text: #e6edf3;
+      --muted: #9aa7b8;
+      --accent: #58a6ff;
+      --green: #7ee787;
+      --orange: #ffa657;
+      --pink: #ff7b72;
+      --purple: #d2a8ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav .brand { font-weight: 800; color: #fff; margin-right: auto; font-size: 1.05rem; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; padding: 5px 10px; border-radius: 6px; }
+    nav a:hover { background: var(--card-2); color: #fff; }
+    main { max-width: 1240px; margin: 0 auto; padding: 32px 22px 80px; }
+    .hero { text-align: center; padding: 26px 16px 36px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+    .hero h1 {
+      font-size: 2.3rem;
+      margin: 0 0 12px;
+      background: linear-gradient(90deg, #ffa657, #ff7b72, #d2a8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { max-width: 780px; margin: 0 auto; color: var(--muted); font-size: 1.05rem; }
+    section.lab {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 32px;
+      margin-bottom: 38px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    .tag {
+      display: inline-block; font-size: 0.76rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; padding: 3px 9px; border-radius: 999px; margin-bottom: 8px;
+      background: rgba(88, 166, 255, 0.14); color: var(--accent);
+    }
+    .tag.chaos { background: rgba(255, 123, 114, 0.16); color: var(--pink); }
+    .tag.drum { background: rgba(255, 166, 87, 0.16); color: var(--orange); }
+    .tag.code { background: rgba(126, 231, 135, 0.15); color: var(--green); }
+    h2 { margin: 2px 0 12px; font-size: 1.65rem; color: #fff; }
+    .eli5 {
+      background: var(--card-2);
+      border-left: 4px solid var(--orange);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0 22px;
+      font-size: 0.98rem;
+    }
+    .eli5 strong { color: #fff; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 16px; }
+    figure { margin: 0; background: #0d1117; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    figure img { width: 100%; display: block; cursor: zoom-in; }
+    figcaption { padding: 10px 14px; font-size: 0.86rem; color: var(--muted); border-top: 1px solid var(--border); }
+    figcaption strong { color: #e6edf3; }
+    .audio-card {
+      background: #0e1420; border: 1px solid #2e3b52; border-radius: 12px;
+      padding: 16px 18px; margin: 16px 0 22px;
+    }
+    .audio-card h4 { margin: 0 0 6px; color: var(--orange); font-size: 1.02rem; }
+    .audio-card p { margin: 0 0 10px; font-size: 0.9rem; color: var(--muted); }
+    audio { width: 100%; height: 40px; }
+    #lightbox {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: rgba(5, 7, 11, 0.94); align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 95vw; max-height: 92vh; border-radius: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">Curiosity Lab · Vol. 2 (Dec 29, 2026)</div>
+    <a href="#lab6">Lab 6 · MCMC Decipherment</a>
+    <a href="#lab7">Lab 7 · Double-Pendulum Fractal</a>
+    <a href="#lab8">Lab 8 · Chladni &amp; Quantum Drums</a>
+    <a href="../curiosity-lab-2026-12-28/index.html">← Vol. 1</a>
+    <a href="../real-data-info-theory-2026-12-29/index.html" style="color: #7ee787; font-weight: 700;">Vol. 3 (Real Data) →</a>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <h1>Curiosity Lab · Volume 2</h1>
+      <p>
+        Cracking a 400-septillion-key cipher with zero dictionary, watching five identical pendulums explode into five universes,
+        and literally <em>hearing</em> the difference between a square drum, a circular drum, and a chaotic quantum stadium.
+      </p>
+    </div>
+
+    <!-- LAB 6 -->
+    <section class="lab" id="lab6">
+      <span class="tag code">Lab 6 · Statistical Cryptanalysis &amp; Information Theory</span>
+      <h2>Breaking a 4 × 10²⁶-Key Cipher With Zero Dictionary (Metropolis-Hastings MCMC)</h2>
+      <div class="eli5">
+        <strong>What is this?</strong> Suppose someone scrambles every letter of English into a random secret alphabet — there are <strong>26! ≈ 403,000,000,000,000,000,000,000,000</strong> possible keys (way too many to brute-force in the age of the universe).
+        <br><br>
+        <strong>How does it crack it?</strong> Following Persi Diaconis's famous MCMC cryptanalysis method, we give a tiny random walker <strong>zero dictionary and zero grammar</strong> — only a table of how often two letters appear next to each other (like <em>th, he, in, er</em>). It swaps two letters at random, keeping swaps that make the text look more "English-like" and occasionally taking small uphill steps to escape traps. Within a few thousand swaps, pure gibberish suddenly <strong>snaps into 99.6% exact readable English</strong>!
+      </div>
+      <figure>
+        <img src="01_mcmc_cryptanalysis/mcmc_decipherment_dashboard.png" alt="MCMC Decipherment Dashboard" />
+        <figcaption><strong>Watch Gibberish Melt Into English:</strong> Panel A tracks the sudden phase transition from random noise to <strong>99.6% accuracy</strong>; Panel B shows the literal text decoding step by step; Panels C–D compare real English's Zipf power law and cross-entropy against synthetic Markov babble.</figcaption>
+      </figure>
+    </section>
+
+    <!-- LAB 7 -->
+    <section class="lab" id="lab7">
+      <span class="tag chaos">Lab 7 · Classical Chaos &amp; Fractals</span>
+      <h2>The Double Pendulum Flip-Time Fractal &amp; Twin Butterfly Effect</h2>
+      <div class="eli5">
+        <strong>What am I looking at?</strong> Two hinged metal rods swinging under pure gravity — zero friction, zero randomness, 100% deterministic Newtonian physics.
+        On the left, we dropped <strong>25,600 double pendulums</strong> from every possible starting angle pair (θ₁, θ₂) and colored each pixel by the exact second it first flips upside-down. Inside the dark blue dashed peanut, energy conservation proves it can <em>never</em> flip. Outside that barrier, the boundary explodes into an <strong>infinitely intricate fractal</strong> where a 0.001° nudge changes everything!
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <figure>
+          <img src="02_double_pendulum_chaos/twin_pendulums.gif" alt="5 Twin Pendulums Diverging" />
+          <figcaption><strong>Live Animation · 5 Twin Pendulums Starting 0.001° Apart:</strong> Watch them swing in uncanny visual lockstep for the first several seconds — and then suddenly explode into five completely different worlds!</figcaption>
+        </figure>
+        <figure>
+          <img src="02_double_pendulum_chaos/flip_time_fractal.png" alt="Double Pendulum Flip-Time Fractal" />
+          <figcaption><strong>25,600 Exact RK4 Worlds + High-Res Fractal Zoom:</strong> Bright yellow = flips instantly (&lt;1s); deep purple = survives 10+ seconds before flipping; obsidian = never flips within 18 seconds.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- LAB 8 -->
+    <section class="lab" id="lab8">
+      <span class="tag drum">Lab 8 · Acoustics, Chladni Plates &amp; Quantum Chaos</span>
+      <h2>Chladni Sand Patterns &amp; "Can You Hear the Shape of a Drum?"</h2>
+      <div class="eli5">
+        <strong>What is this?</strong> When you vibrate a metal plate sprinkled with sand at a resonant frequency, the sand bounces off moving areas and collects along silent "nodal lines" — creating luminous geometric art (<strong>Chladni figures</strong>).
+        The exact same math (<em>−∇²ψ = λψ</em>) governs both <strong>vibrating drumheads</strong> and <strong>quantum particles trapped in a box</strong>! Below, we solved the exact eigenmodes of a Square drum, a Circular drum, and a classically chaotic <strong>Bunimovich Stadium</strong> (watch the glowing "quantum scar" appear in Mode #27!) — and synthesized their real acoustic sounds from their exact eigenvalues.
+      </div>
+
+      <div class="audio-card">
+        <h4>▶ Playable Audio: Hear the Shape of a Drum (String → Square → Circle → Chaotic Stadium)</h4>
+        <p>Four pairs of mallet strikes (D3 then F#3) synthesized strictly from each shape's exact mathematical eigenfrequencies: first an ideal <strong>1D guitar string</strong> (pure harmonic overtones), then a <strong>Square drum</strong>, a <strong>Circular drum</strong> (timpani-like Bessel overtones), and finally a <strong>Chaotic Bunimovich Stadium drum</strong>!</p>
+        <audio controls src="03_chladni_quantum_drums/hear_the_shape_of_a_drum.wav"></audio>
+      </div>
+
+      <div class="grid-2" style="margin-bottom: 18px;">
+        <figure>
+          <img src="03_chladni_quantum_drums/chladni_morph.gif" alt="Chladni Morph Animation" />
+          <figcaption><strong>Live Animation · Morphing Chladni Sand Resonance:</strong> Watching sand-grain nodal lines glide continuously across five vibrating plate eigenmodes.</figcaption>
+        </figure>
+        <figure>
+          <img src="03_chladni_quantum_drums/chladni_sand_atlas.png" alt="Chladni Sand Atlas" />
+          <figcaption><strong>9 Chladni Plate Resonances:</strong> Pure trigonometric standing waves where sand settles along zero-vibration contours.</figcaption>
+        </figure>
+      </div>
+
+      <figure>
+        <img src="03_chladni_quantum_drums/quantum_drums_comparison.png" alt="Quantum Drums Comparison" />
+        <figcaption><strong>Integrable Symmetry vs Quantum Chaos:</strong> Top: Square checkerboards. Middle: Circular whispering-gallery flower rings. Bottom: The Bunimovich Stadium — look at Mode #27's dual-eye <strong>quantum scar</strong> tracing an unstable bouncing orbit!</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      Built locally in <code>/Users/znielsen/projects/python/experiments/curiosity-lab-vol2-2026-12-29/</code> · Linked seamlessly with Vol. 1.
+    </footer>
+  </main>
+
+  <div id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lb-img" src="" alt="Expanded view" />
+  </div>
+  <script>
+    document.querySelectorAll('figure img').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('lb-img').src = img.src;
+        document.getElementById('lightbox').classList.add('open');
+      });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+{
+  "zd_verification": {
+    "extortion_p": [
+      0.7169,
+      0.08,
+      0.4954,
+      0.0
+    ],
+    "generous_p": [
+      1.0,
+      0.2125,
+      0.9,
+      0.225
+    ],
+    "extortion_max_line_error": 2.220446049250313e-15,
+    "generous_max_line_error": 1.3322676295501878e-15
+  },
+  "replicator_1pct_noise": {
+    "names": [
+      "All-D",
+      "All-C",
+      "TFT",
+      "Pavlov (WSLS)",
+      "Grim",
+      "ZD-Extortion (\u03c7=3)",
+      "Generous-ZD (\u03c7=2)"
+    ],
+    "payoff_matrix": [
+      [
+        1.03,
+        4.94,
+        1.069,
+        2.985,
+        1.03,
+        1.054,
+        1.926
+      ],
+      [
+        0.04,
+        2.99,
+        2.96,
+        1.515,
+        1.02,
+        1.893,
+        2.961
+      ],
+      [
+        1.02,
+        3.009,
+        2.25,
+        2.25,
+        1.039,
+        1.09,
+        2.887
+      ],
+      [
+        0.535,
+        3.965,
+        2.25,
+        2.951,
+        1.028,
+        1.486,
+        2.843
+      ],
+      [
+        1.03,
+        4.292,
+        1.087,
+        2.978,
+        1.04,
+        1.055,
+        2.034
+      ],
+      [
+        1.024,
+        3.715,
+        1.136,
+        2.379,
+        1.025,
+        1.069,
+        2.226
+      ],
+      [
+        0.803,
+        3.009,
+        2.846,
+        2.755,
+        1.034,
+        1.433,
+        2.92
+      ]
+    ],
+    "hostile_start_peak_extortion_pct": 7.5,
+    "hostile_start_final_pct": {
+      "All-D": 0.0,
+      "All-C": 10.63,
+      "TFT": 0.59,
+      "Pavlov (WSLS)": 0.13,
+      "Grim": 0.0,
+      "ZD-Extortion (\u03c7=3)": 0.0,
+      "Generous-ZD (\u03c7=2)": 88.65
+    },
+    "uniform_start_final_pct": {
+      "All-D": 0.21,
+      "All-C": 0.0,
+      "TFT": 0.0,
+      "Pavlov (WSLS)": 99.56,
+      "Grim": 0.23,
+      "ZD-Extortion (\u03c7=3)": 0.0,
+      "Generous-ZD (\u03c7=2)": 0.0
+    }
+  },
+  "nowak_may_temptation_sweep": [
+    {
+      "b": 1.55,
+      "coop_end_pct": 82.5
+    },
+    {
+      "b": 1.65,
+      "coop_end_pct": 78.4
+    },
+    {
+      "b": 1.75,
+      "coop_end_pct": 83.7
+    },
+    {
+      "b": 1.82,
+      "coop_end_pct": 31.9
+    },
+    {
+      "b": 1.85,
+      "coop_end_pct": 31.9
+    },
+    {
+      "b": 1.9,
+      "coop_end_pct": 31.9
+    },
+    {
+      "b": 1.95,
+      "coop_end_pct": 31.9
+    },
+    {
+      "b": 2.02,
+      "coop_end_pct": 0.2
+    },
+    {
+      "b": 2.1,
+      "coop_end_pct": 0.2
+    }
+  ],
+  "small_world_collapse_b185": [
+    {
+      "p_rewire": 0.0,
+      "mean_coop_pct": 26.3,
+      "std_coop_pct": 11.7
+    },
+    {
+      "p_rewire": 0.01,
+      "mean_coop_pct": 28.7,
+      "std_coop_pct": 2.3
+    },
+    {
+      "p_rewire": 0.02,
+      "mean_coop_pct": 22.9,
+      "std_coop_pct": 10.7
+    },
+    {
+      "p_rewire": 0.04,
+      "mean_coop_pct": 22.9,
+      "std_coop_pct": 3.4
+    },
+    {
+      "p_rewire": 0.07,
+      "mean_coop_pct": 20.3,
+      "std_coop_pct": 2.8
+    },
+    {
+      "p_rewire": 0.1,
+      "mean_coop_pct": 20.1,
+      "std_coop_pct": 2.3
+    },
+    {
+      "p_rewire": 0.15,
+      "mean_coop_pct": 16.0,
+      "std_coop_pct": 2.3
+    },
+    {
+      "p_rewire": 0.25,
+      "mean_coop_pct": 14.0,
+      "std_coop_pct": 1.4
+    },
+    {
+      "p_rewire": 0.4,
+      "mean_coop_pct": 14.2,
+      "std_coop_pct": 2.3
+    }
+  ],
+  "spatial_zd_ecosystem": {
+    "final_shares_pct": {
+      "All-D": 0.0,
+      "TFT": 0.0,
+      "Pavlov (WSLS)": 70.6,
+      "ZD-Extortion (\u03c7=3)": 0.0,
+      "Generous-ZD (\u03c7=2)": 29.4
+    },
+    "peak_extortion_pct": 15.37,
+    "peak_all_d_pct": 39.68
+  }
+}

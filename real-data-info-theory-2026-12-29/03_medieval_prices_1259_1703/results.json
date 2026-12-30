@@ -1,0 +1,109 @@
+{
+  "total_valid_records": 188931,
+  "wheat_records": 17226,
+  "labor_records": 20302,
+  "eras": {
+    "Pre_Black_Death_1260_1347": {
+      "n_wheat": 5549,
+      "median_wheat_pence": 64.0,
+      "median_wage_pence": 2.5,
+      "days_labor_per_quarter_wheat": 25.6
+    },
+    "Great_Famine_1315_1317": {
+      "n_wheat": 210,
+      "median_wheat_pence": 127.0,
+      "median_wage_pence": 3.0,
+      "days_labor_per_quarter_wheat": 42.3
+    },
+    "Post_Plague_Golden_Age_1380_1490": {
+      "n_wheat": 3383,
+      "median_wheat_pence": 64.0,
+      "median_wage_pence": 5.0,
+      "days_labor_per_quarter_wheat": 12.8
+    },
+    "Tudor_Price_Revolution_1550_1600": {
+      "n_wheat": 1404,
+      "median_wheat_pence": 208.0,
+      "median_wage_pence": 12.0,
+      "days_labor_per_quarter_wheat": 17.3
+    },
+    "17th_Century_1601_1700": {
+      "n_wheat": 3811,
+      "median_wheat_pence": 456.0,
+      "median_wage_pence": 14.0,
+      "days_labor_per_quarter_wheat": 32.6
+    }
+  },
+  "benford_mad_pp": 1.68,
+  "benford_observed_pct": [
+    26.51,
+    17.05,
+    13.14,
+    13.45,
+    6.92,
+    8.82,
+    4.58,
+    6.13,
+    3.39
+  ],
+  "mod12_shilling_pct": [
+    41.59,
+    1.98,
+    5.19,
+    2.28,
+    16.31,
+    1.24,
+    10.05,
+    1.13,
+    15.05,
+    1.4,
+    2.97,
+    0.79
+  ],
+  "wheat_dispersion_by_era": [
+    {
+      "period": "1260-1299",
+      "med_iqr_ratio": 22.6
+    },
+    {
+      "period": "1300-1339",
+      "med_iqr_ratio": 25.0
+    },
+    {
+      "period": "1340-1379",
+      "med_iqr_ratio": 24.3
+    },
+    {
+      "period": "1380-1419",
+      "med_iqr_ratio": 24.0
+    },
+    {
+      "period": "1420-1459",
+      "med_iqr_ratio": 23.1
+    },
+    {
+      "period": "1460-1499",
+      "med_iqr_ratio": 15.8
+    },
+    {
+      "period": "1500-1539",
+      "med_iqr_ratio": 22.2
+    },
+    {
+      "period": "1540-1579",
+      "med_iqr_ratio": 33.1
+    },
+    {
+      "period": "1580-1619",
+      "med_iqr_ratio": 24.8
+    },
+    {
+      "period": "1620-1659",
+      "med_iqr_ratio": 20.7
+    },
+    {
+      "period": "1660-1699",
+      "med_iqr_ratio": 23.4
+    }
+  ]
+}

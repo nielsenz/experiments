@@ -1,0 +1,138 @@
+{
+  "dice": {
+    "grime_classic": {
+      "dice": {
+        "Red": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          9
+        ],
+        "Blue": [
+          2,
+          2,
+          2,
+          7,
+          7,
+          7
+        ],
+        "Olive": [
+          0,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "one_roll": {
+        "Red>Blue": 0.5833,
+        "Blue>Olive": 0.5833,
+        "Olive>Red": 0.6944
+      },
+      "two_roll": {
+        "2xRed>2xBlue": 0.4097,
+        "2xBlue>2xOlive": 0.4097,
+        "2xOlive>2xRed": 0.4823
+      }
+    },
+    "annealed_max_3cycle": {
+      "dice": [
+        [
+          5,
+          5,
+          6,
+          7,
+          8,
+          12
+        ],
+        [
+          2,
+          2,
+          4,
+          10,
+          10,
+          11
+        ],
+        [
+          1,
+          6,
+          8,
+          8,
+          9,
+          9
+        ]
+      ],
+      "min_win_prob": 0.5833,
+      "probs": [
+        0.5833,
+        0.5833,
+        0.5972
+      ],
+      "continuous_golden_bound": 0.618
+    },
+    "discovered_reversal_triple": {
+      "dice": [
+        [
+          3,
+          4,
+          4,
+          4,
+          4,
+          9
+        ],
+        [
+          0,
+          1,
+          1,
+          7,
+          8,
+          9
+        ],
+        [
+          0,
+          3,
+          5,
+          5,
+          6,
+          7
+        ]
+      ],
+      "min_edge_both_ways": 0.5185,
+      "one_roll_A_B_C": [
+        0.5694,
+        0.5556,
+        0.5694
+      ],
+      "two_roll_A_B_C": [
+        0.4772,
+        0.4815,
+        0.468
+      ]
+    }
+  },
+  "parrondo": {
+    "eps": 0.005,
+    "exact_drift_A": -0.01,
+    "exact_drift_B": -0.0087,
+    "exact_drift_50_50": 0.0157,
+    "optimal_gamma_A": 0.41,
+    "max_exact_drift": 0.01664,
+    "mc_final_capital_600steps": {
+      "Game A only (Losing)": -4.64,
+      "Game B only (Losing)": -6.7,
+      "Random 50/50 A+B (Winning!)": 9.73,
+      "Periodic AABB (Winning!)": 8.28
+    }
+  },
+  "braess": {
+    "paradox_window": [
+      0.6667,
+      2.0
+    ],
+    "peak_slowdown_at_D1_pct": 33.33,
+    "agent_sim_D1_converged_time": 1.7698
+  }
+}

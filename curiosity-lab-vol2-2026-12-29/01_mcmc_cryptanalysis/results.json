@@ -1,0 +1,37 @@
+{
+  "cipher": "nwq squhqn fp snenysnyueo rquytwqhiqzn ys nwen oezkjekq oqeaqs e rqqt pyzkqhthyzn yz nwq hwgnwi fp oqnnqh teyhs qaqz xwqz qaqhg sgilfo ys suheiloqr euhfss nxqzng syv peunfhyeo mqgs e syitoq hezrfi xeomqh kjyrqr fzog lg lykhei thflelyoynyqs uez uoyil fjn fp tjhq kyllqhysw ezr szet snheykwn yznf hqereloq qzkoysw xynwfjn e ryunyfzehg",
+  "plaintext": "the secret of statistical decipherment is that language leaves a deep fingerprint in the rhythm of letter pairs even when every symbol is scrambled across twenty six factorial keys a simple random walker guided only by bigram probabilities can climb out of pure gibberish and snap straight into readable english without a dictionary",
+  "decoded_best": "the secret of statistical decipherment is that language leaves a deep fingerprint in the rhythm of letter pairs even when every symbol is scrambled across twenty siz factorial keys a simple random walker guided only by bigram probabilities can climb out of pure gibberish and snap straight into readable english without a dictionary",
+  "final_char_accuracy_pct": 99.64,
+  "best_ll": -839.2,
+  "true_ll": -839.81,
+  "snapshots": {
+    "0": "wie mexhew zk mwlwomwoxlc bexoriehjeuw om wilw clundlne celaem l beer kounehrhouw ou wie higwij zk cewweh rlohm eaeu tieu eaehg mgjfzc om mxhljfceb lxhzmm wteuwg mov klxwzholc yegm l mojrce hlubzj tlcyeh ndobeb zucg fg fonhlj rhzflfocowoem xlu xcojf zdw zk rdhe noffehomi lub mulr mwhloniw ouwz helblfce euncomi towizdw l boxwozulhg",
+    "300": "sie meunes cy mstsomsoutr leuofiengeas om sits rtabqtbe retvem t leef yoabenfnoas oa sie nidsig cy ressen ftonm evea piea evend mdghcr om muntghrel tuncmm speasd mok ytuscnotr zedm t mogfre ntalcg ptrzen bqolel card hd hobntg fnchthorosoem uta urogh cqs cy fqne bohhenomi tal matf msntobis oasc netlthre eabromi posicqs t lousocatnd",
+    "1000": "sue meanes cy mstsimsiatr leaifuengeos im suts rtobktbe retvem t leef yiobenfnios io sue nudsug cy ressen ftinm eveo pueo evend mdghcr im mantghrel tancmm speosd mix ytascnitr wedm t migfre ntolcg ptrwen bkilel cord hd hibntg fnchthirisiem ato arigh cks cy fkne bihhenimu tol motf msntibus iosc netlthre eobrimu pisucks t liasicotnd",
+    "2500": "sue meanes cd mstsimsiatr leaifuengeos im suts rtobktbe retvem t leef diobenfnios io sue nuysug cd ressen ftinm eveo pueo eveny myghcr im mantghrel tancmm speosy miz dtascnitr weym t migfre ntolcg ptrwen bkilel cory hy hibntg fnchthirisiem ato arigh cks cd fkne bihhenimu tol motf msntibus iosc netlthre eobrimu pisucks t liasicotny",
+    "5000": "sue leanes cy lstsilsiatr meaifuengeos il suts rtobktbe retvel t meef yiobenfnios io sue nudsug cy ressen ftinl eveo pueo evend ldghcr il lantghrem tancll speosd lix ytascnitr wedl t ligfre ntomcg ptrwen bkimem cord hd hibntg fnchthirisiel ato arigh cks cy fkne bihhenilu tom lotf lsntibus iosc netmthre eobrilu pisucks t miasicotnd",
+    "10000": "the sepret ow statistipal depicherment is that language leaves a deec wingercrint in the rhythm ow letter cairs even fhen every symbol is sprambled apross tfenty siz waptorial keys a simcle random falker guided only by bigram crobabilities pan plimb out ow cure gibberish and snac straight into readable english fithout a diptionary",
+    "12000": "the secret of statistical decipherment is that language leaves a deep fingerprint in the rhythm of letter pairs even when every symbol is scrambled across twenty siz factorial keys a simple random walker guided only by bigram probabilities can climb out of pure gibberish and snap straight into readable english without a dictionary"
+  },
+  "cond_entropy_bits": {
+    "Real English": [
+      4.157,
+      3.687,
+      3.723,
+      3.854
+    ],
+    "Order-1 Markov Babble": [
+      4.103,
+      3.434,
+      4.076,
+      4.701
+    ],
+    "Uniform Random (27 chars)": [
+      4.755,
+      4.755,
+      4.755,
+      4.755
+    ]
+  }
+}
